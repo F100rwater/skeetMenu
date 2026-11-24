@@ -1,0 +1,736 @@
+0x7ff88c7dc7a5  mov     rax, [rsp+2C8h+var_40]
+0x7ff88c7dc7ab  mov     [rsp+2C8h+var_38], rax
+0x7ff88c7dc7b3  mov     rax, [rsp+2C8h+arg_0]
+0x7ff88c7dc7bb  mov     rax, [rax+10h]
+0x7ff88c7dc7bf  mov     [rsp+2C8h+var_30], rax
+0x7ff88c7dc7c7  mov     [rsp+2C8h+var_298], 20000000h
+0x7ff88c7dc7cf  mov     [rsp+2C8h+var_2A0], 0
+0x7ff88c7dc7d8  movss   xmm0, cs:dword_7FF88CA771C0
+0x7ff88c7dc7e0  movss   [rsp+2C8h+var_2A8], xmm0
+0x7ff88c7dc7e6  movss   xmm3, cs:dword_7FF88CACAD30
+0x7ff88c7dc7ee  mov     r8, [rsp+2C8h+var_38]
+0x7ff88c7dc7f6  mov     rdx, [rsp+2C8h+var_30]
+0x7ff88c7dc7fe  lea     rcx, aSkinSort; "##skin_sort"
+0x7ff88c7dc805  call    sub_7FF88C7C0A00
+----
+0x7ff88c818516  call    sub_7FF88C5E8020
+0x7ff88c818518  mov     [rsp+488h+var_118], rax
+0x7ff88c818520  mov     rax, [rsp+488h+var_378]
+0x7ff88c818528  add     rax, 8
+0x7ff88c81852c  mov     rcx, rax
+0x7ff88c81852f  call    sub_7FF88C59A420
+0x7ff88c818534  mov     [rsp+488h+var_110], rax
+0x7ff88c81853c  mov     [rsp+488h+var_458], 0
+0x7ff88c818544  mov     [rsp+488h+var_460], 0
+0x7ff88c81854d  movss   xmm0, cs:dword_7FF88CA771C0
+0x7ff88c818555  movss   dword ptr [rsp+488h+var_468], xmm0
+0x7ff88c81855b  xorps   xmm3, xmm3
+0x7ff88c81855e  mov     r8, [rsp+488h+var_128]
+0x7ff88c818566  mov     rdx, [rsp+488h+var_118]
+0x7ff88c81856e  mov     rcx, [rsp+488h+var_110]
+0x7ff88c818576  call    sub_7FF88C7C0A00
+----
+0x7ff88c81ac6d  mov     rax, [rsp+9BE8h+var_12B8]
+0x7ff88c81ac70  mov     [rsp+9BE8h+var_12B0], rax
+0x7ff88c81ac78  lea     rdx, aRageAccuracyBo_0; "rage_accuracy_boost"
+0x7ff88c81ac7f  lea     rcx, [rsp+9BE8h+var_9980]
+0x7ff88c81ac87  call    sub_7FF88C82CB10
+0x7ff88c81ac8c  mov     [rsp+9BE8h+var_12A8], rax
+0x7ff88c81ac94  mov     dword ptr [rsp+9BE8h+var_9BB8], 0
+0x7ff88c81ac9c  mov     qword ptr [rsp+9BE8h+nShowCmd], 0
+0x7ff88c81aca5  movss   xmm0, cs:dword_7FF88CA771C0
+0x7ff88c81acad  movss   dword ptr [rsp+9BE8h+lpDirectory], xmm0
+0x7ff88c81acb3  xorps   xmm3, xmm3
+0x7ff88c81acb6  mov     r8, [rsp+9BE8h+var_12B0]
+0x7ff88c81acbe  mov     rdx, [rsp+9BE8h+var_12A8]
+0x7ff88c81acc6  lea     rcx, aRageAccboost; "##rage_accboost"
+0x7ff88c81accd  call    sub_7FF88C7C0A00
+----
+0x7ff88c81b01a  mov     rax, [rsp+9BE8h+var_1270]
+0x7ff88c81b01d  mov     [rsp+9BE8h+var_1268], rax
+0x7ff88c81b025  lea     rdx, aRageDoubleTapM; "rage_double_tap_mode"
+0x7ff88c81b02c  lea     rcx, [rsp+9BE8h+var_9980]
+0x7ff88c81b034  call    sub_7FF88C82CB10
+0x7ff88c81b039  mov     [rsp+9BE8h+var_1260], rax
+0x7ff88c81b041  mov     dword ptr [rsp+9BE8h+var_9BB8], 0
+0x7ff88c81b049  mov     qword ptr [rsp+9BE8h+nShowCmd], 0
+0x7ff88c81b052  movss   xmm0, cs:dword_7FF88CA771C0
+0x7ff88c81b05a  movss   dword ptr [rsp+9BE8h+lpDirectory], xmm0
+0x7ff88c81b060  xorps   xmm3, xmm3
+0x7ff88c81b063  mov     r8, [rsp+9BE8h+var_1268]
+0x7ff88c81b06b  mov     rdx, [rsp+9BE8h+var_1260]
+0x7ff88c81b073  lea     rcx, aRageDtMode; "##rage_dt_mode"
+0x7ff88c81b07a  call    sub_7FF88C7C0A00
+----
+0x7ff88c81ba14  lea     rcx, [rsp+9BE8h+var_96A0]
+0x7ff88c81ba18  call    sub_7FF88C591570
+0x7ff88c81ba1d  nop
+0x7ff88c81ba1e  lea     rdx, [rsp+9BE8h+var_96A0]
+0x7ff88c81ba26  mov     rcx, [rsp+9BE8h+var_11C0]
+0x7ff88c81ba2e  call    sub_7FF88C593880
+0x7ff88c81ba33  mov     [rsp+9BE8h+var_11B8], rax
+0x7ff88c81ba3b  mov     dword ptr [rsp+9BE8h+var_9BB8], 0
+0x7ff88c81ba43  mov     qword ptr [rsp+9BE8h+nShowCmd], 0
+0x7ff88c81ba4c  movss   xmm0, cs:dword_7FF88CA771C0
+0x7ff88c81ba54  movss   dword ptr [rsp+9BE8h+lpDirectory], xmm0
+0x7ff88c81ba5a  xorps   xmm3, xmm3
+0x7ff88c81ba5d  mov     r8, [rsp+9BE8h+var_11C8]
+0x7ff88c81ba65  mov     rdx, [rsp+9BE8h+var_11B8]
+0x7ff88c81ba6d  lea     rcx, aAaPitch_2; "##aa_pitch"
+0x7ff88c81ba74  call    sub_7FF88C7C0A00
+----
+0x7ff88c81bbc6  lea     rcx, [rsp+9BE8h+var_9640]
+0x7ff88c81bbca  call    sub_7FF88C591570
+0x7ff88c81bbcf  nop
+0x7ff88c81bbd0  lea     rdx, [rsp+9BE8h+var_9640]
+0x7ff88c81bbd8  mov     rcx, [rsp+9BE8h+var_1190]
+0x7ff88c81bbe0  call    sub_7FF88C593880
+0x7ff88c81bbe5  mov     [rsp+9BE8h+var_1188], rax
+0x7ff88c81bbed  mov     dword ptr [rsp+9BE8h+var_9BB8], 0
+0x7ff88c81bbf5  mov     qword ptr [rsp+9BE8h+nShowCmd], 0
+0x7ff88c81bbfe  movss   xmm0, cs:dword_7FF88CA771C0
+0x7ff88c81bc06  movss   dword ptr [rsp+9BE8h+lpDirectory], xmm0
+0x7ff88c81bc0c  xorps   xmm3, xmm3
+0x7ff88c81bc0f  mov     r8, [rsp+9BE8h+var_1198]
+0x7ff88c81bc17  mov     rdx, [rsp+9BE8h+var_1188]
+0x7ff88c81bc1f  lea     rcx, aAaYaw; "##aa_yaw"
+0x7ff88c81bc26  call    sub_7FF88C7C0A00
+----
+0x7ff88c81bde3  lea     rcx, [rsp+9BE8h+var_95C0]
+0x7ff88c81bde7  call    sub_7FF88C591570
+0x7ff88c81bdec  nop
+0x7ff88c81bded  lea     rdx, [rsp+9BE8h+var_95C0]
+0x7ff88c81bdf5  mov     rcx, [rsp+9BE8h+var_1158]
+0x7ff88c81bdfd  call    sub_7FF88C593880
+0x7ff88c81be02  mov     [rsp+9BE8h+var_1150], rax
+0x7ff88c81be0a  mov     dword ptr [rsp+9BE8h+var_9BB8], 0
+0x7ff88c81be12  mov     qword ptr [rsp+9BE8h+nShowCmd], 0
+0x7ff88c81be1b  movss   xmm0, cs:dword_7FF88CA771C0
+0x7ff88c81be23  movss   dword ptr [rsp+9BE8h+lpDirectory], xmm0
+0x7ff88c81be29  xorps   xmm3, xmm3
+0x7ff88c81be2c  mov     r8, [rsp+9BE8h+var_1160]
+0x7ff88c81be34  mov     rdx, [rsp+9BE8h+var_1150]
+0x7ff88c81be3c  lea     rcx, aAaYawAuto_2; "##aa_yaw_auto"
+0x7ff88c81be43  call    sub_7FF88C7C0A00
+----
+0x7ff88c81c786  lea     rcx, [rsp+9BE8h+var_9318]
+0x7ff88c81c78a  call    sub_7FF88C591570
+0x7ff88c81c78f  nop
+0x7ff88c81c790  lea     rdx, [rsp+9BE8h+var_9318]
+0x7ff88c81c798  mov     rcx, [rsp+9BE8h+var_1030]
+0x7ff88c81c7a0  call    sub_7FF88C593880
+0x7ff88c81c7a5  mov     [rsp+9BE8h+var_1028], rax
+0x7ff88c81c7ad  mov     dword ptr [rsp+9BE8h+var_9BB8], 0
+0x7ff88c81c7b5  mov     qword ptr [rsp+9BE8h+nShowCmd], 0
+0x7ff88c81c7be  movss   xmm0, cs:dword_7FF88CA771C0
+0x7ff88c81c7c6  movss   dword ptr [rsp+9BE8h+lpDirectory], xmm0
+0x7ff88c81c7cc  xorps   xmm3, xmm3
+0x7ff88c81c7cf  mov     r8, [rsp+9BE8h+var_1038]
+0x7ff88c81c7d7  mov     rdx, [rsp+9BE8h+var_1028]
+0x7ff88c81c7df  lea     rcx, aAaJitterMode_2; "##aa_jitter_mode"
+0x7ff88c81c7e6  call    sub_7FF88C7C0A00
+----
+0x7ff88c81cedc  lea     rcx, [rsp+9BE8h+var_9150]
+0x7ff88c81cee0  call    sub_7FF88C591570
+0x7ff88c81cee5  nop
+0x7ff88c81cee6  lea     rdx, [rsp+9BE8h+var_9150]
+0x7ff88c81ceee  mov     rcx, [rsp+9BE8h+var_F78]
+0x7ff88c81cef6  call    sub_7FF88C593880
+0x7ff88c81cefb  mov     [rsp+9BE8h+var_F70], rax
+0x7ff88c81cf03  mov     dword ptr [rsp+9BE8h+var_9BB8], 0
+0x7ff88c81cf0b  mov     qword ptr [rsp+9BE8h+nShowCmd], 0
+0x7ff88c81cf14  movss   xmm0, cs:dword_7FF88CA771C0
+0x7ff88c81cf1c  movss   dword ptr [rsp+9BE8h+lpDirectory], xmm0
+0x7ff88c81cf22  xorps   xmm3, xmm3
+0x7ff88c81cf25  mov     r8, [rsp+9BE8h+var_F80]
+0x7ff88c81cf2d  mov     rdx, [rsp+9BE8h+var_F70]
+0x7ff88c81cf35  lea     rcx, aAaLegMovement_2; "##aa_leg_movement"
+0x7ff88c81cf3c  call    sub_7FF88C7C0A00
+----
+0x7ff88c81edbe  lea     rcx, [rsp+9BE8h+var_8D68]
+0x7ff88c81edc2  call    sub_7FF88C591570
+0x7ff88c81edc7  nop
+0x7ff88c81edc8  lea     rdx, [rsp+9BE8h+var_8D68]
+0x7ff88c81edd0  mov     rcx, [rsp+9BE8h+var_E58]
+0x7ff88c81edd8  call    sub_7FF88C593880
+0x7ff88c81eddd  mov     [rsp+9BE8h+var_E50], rax
+0x7ff88c81ede5  mov     dword ptr [rsp+9BE8h+var_9BB8], 0
+0x7ff88c81eded  mov     qword ptr [rsp+9BE8h+nShowCmd], 0
+0x7ff88c81edf6  movss   xmm0, cs:dword_7FF88CA771C0
+0x7ff88c81edfe  movss   dword ptr [rsp+9BE8h+lpDirectory], xmm0
+0x7ff88c81ee04  xorps   xmm3, xmm3
+0x7ff88c81ee07  mov     r8, [rsp+9BE8h+var_E60]
+0x7ff88c81ee0f  mov     rdx, [rsp+9BE8h+var_E50]
+0x7ff88c81ee17  lea     rcx, aNewRoundAlertM; "##new_round_alert_mode"
+0x7ff88c81ee1e  call    sub_7FF88C7C0A00
+----
+0x7ff88c81f2cb  lea     rcx, [rsp+9BE8h+var_8B78]
+0x7ff88c81f2cf  call    sub_7FF88C591570
+0x7ff88c81f2d4  nop
+0x7ff88c81f2d5  lea     rdx, [rsp+9BE8h+var_8B78]
+0x7ff88c81f2dd  mov     rcx, [rsp+9BE8h+var_DD8]
+0x7ff88c81f2e5  call    sub_7FF88C593880
+0x7ff88c81f2ea  mov     [rsp+9BE8h+var_DD0], rax
+0x7ff88c81f2f2  mov     dword ptr [rsp+9BE8h+var_9BB8], 0
+0x7ff88c81f2fa  mov     qword ptr [rsp+9BE8h+nShowCmd], 0
+0x7ff88c81f303  movss   xmm0, cs:dword_7FF88CA771C0
+0x7ff88c81f30b  movss   dword ptr [rsp+9BE8h+lpDirectory], xmm0
+0x7ff88c81f311  xorps   xmm3, xmm3
+0x7ff88c81f314  mov     r8, [rsp+9BE8h+var_DE0]
+0x7ff88c81f31c  mov     rdx, [rsp+9BE8h+var_DD0]
+0x7ff88c81f324  lea     rcx, aKnifebotMode; "##knifebot_mode"
+0x7ff88c81f32b  call    sub_7FF88C7C0A00
+----
+0x7ff88c820136  lea     rcx, [rsp+9BE8h+var_8558]
+0x7ff88c82013a  call    sub_7FF88C591570
+0x7ff88c82013f  nop
+0x7ff88c820140  lea     rdx, [rsp+9BE8h+var_8558]
+0x7ff88c820148  mov     rcx, [rsp+9BE8h+var_C90]
+0x7ff88c820150  call    sub_7FF88C593880
+0x7ff88c820155  mov     [rsp+9BE8h+var_C88], rax
+0x7ff88c82015d  mov     dword ptr [rsp+9BE8h+var_9BB8], 0
+0x7ff88c820165  mov     qword ptr [rsp+9BE8h+nShowCmd], 0
+0x7ff88c82016e  movss   xmm0, cs:dword_7FF88CA771C0
+0x7ff88c820176  movss   dword ptr [rsp+9BE8h+lpDirectory], xmm0
+0x7ff88c82017c  xorps   xmm3, xmm3
+0x7ff88c82017f  mov     r8, [rsp+9BE8h+var_C98]
+0x7ff88c820187  mov     rdx, [rsp+9BE8h+var_C88]
+0x7ff88c82018f  lea     rcx, aHitSoundType; "##hit_sound_type"
+0x7ff88c820196  call    sub_7FF88C7C0A00
+----
+0x7ff88c820464  lea     rcx, [rsp+9BE8h+var_8428]
+0x7ff88c820468  call    sub_7FF88C591570
+0x7ff88c82046d  nop
+0x7ff88c82046e  lea     rdx, [rsp+9BE8h+var_8428]
+0x7ff88c820476  mov     rcx, [rsp+9BE8h+var_C48]
+0x7ff88c82047e  call    sub_7FF88C593880
+0x7ff88c820483  mov     [rsp+9BE8h+var_C40], rax
+0x7ff88c82048b  mov     dword ptr [rsp+9BE8h+var_9BB8], 0
+0x7ff88c820493  mov     qword ptr [rsp+9BE8h+nShowCmd], 0
+0x7ff88c82049c  movss   xmm0, cs:dword_7FF88CA771C0
+0x7ff88c8204a4  movss   dword ptr [rsp+9BE8h+lpDirectory], xmm0
+0x7ff88c8204aa  xorps   xmm3, xmm3
+0x7ff88c8204ad  mov     r8, [rsp+9BE8h+var_C50]
+0x7ff88c8204b5  mov     rdx, [rsp+9BE8h+var_C40]
+0x7ff88c8204bd  lea     rcx, aHsSoundType; "##hs_sound_type"
+0x7ff88c8204c4  call    sub_7FF88C7C0A00
+----
+0x7ff88c820792  lea     rcx, [rsp+9BE8h+var_82F8]
+0x7ff88c820796  call    sub_7FF88C591570
+0x7ff88c82079b  nop
+0x7ff88c82079c  lea     rdx, [rsp+9BE8h+var_82F8]
+0x7ff88c8207a4  mov     rcx, [rsp+9BE8h+var_C00]
+0x7ff88c8207ac  call    sub_7FF88C593880
+0x7ff88c8207b1  mov     [rsp+9BE8h+var_BF8], rax
+0x7ff88c8207b9  mov     dword ptr [rsp+9BE8h+var_9BB8], 0
+0x7ff88c8207c1  mov     qword ptr [rsp+9BE8h+nShowCmd], 0
+0x7ff88c8207ca  movss   xmm0, cs:dword_7FF88CA771C0
+0x7ff88c8207d2  movss   dword ptr [rsp+9BE8h+lpDirectory], xmm0
+0x7ff88c8207d8  xorps   xmm3, xmm3
+0x7ff88c8207db  mov     r8, [rsp+9BE8h+var_C08]
+0x7ff88c8207e3  mov     rdx, [rsp+9BE8h+var_BF8]
+0x7ff88c8207eb  lea     rcx, aKillSoundType; "##kill_sound_type"
+0x7ff88c8207f2  call    sub_7FF88C7C0A00
+----
+0x7ff88c820ac0  lea     rcx, [rsp+9BE8h+var_81C8]
+0x7ff88c820ac4  call    sub_7FF88C591570
+0x7ff88c820ac9  nop
+0x7ff88c820aca  lea     rdx, [rsp+9BE8h+var_81C8]
+0x7ff88c820ad2  mov     rcx, [rsp+9BE8h+var_BB8]
+0x7ff88c820ada  call    sub_7FF88C593880
+0x7ff88c820adf  mov     [rsp+9BE8h+var_BB0], rax
+0x7ff88c820ae7  mov     dword ptr [rsp+9BE8h+var_9BB8], 0
+0x7ff88c820aef  mov     qword ptr [rsp+9BE8h+nShowCmd], 0
+0x7ff88c820af8  movss   xmm0, cs:dword_7FF88CA771C0
+0x7ff88c820b00  movss   dword ptr [rsp+9BE8h+lpDirectory], xmm0
+0x7ff88c820b06  xorps   xmm3, xmm3
+0x7ff88c820b09  mov     r8, [rsp+9BE8h+var_BC0]
+0x7ff88c820b11  mov     rdx, [rsp+9BE8h+var_BB0]
+0x7ff88c820b19  lea     rcx, aAutobuyPrimary; "##autobuy_primary"
+0x7ff88c820b20  call    sub_7FF88C7C0A00
+----
+0x7ff88c820c42  lea     rcx, [rsp+9BE8h+var_8178]
+0x7ff88c820c46  call    sub_7FF88C591570
+0x7ff88c820c4b  nop
+0x7ff88c820c4c  lea     rdx, [rsp+9BE8h+var_8178]
+0x7ff88c820c54  mov     rcx, [rsp+9BE8h+var_B88]
+0x7ff88c820c5c  call    sub_7FF88C593880
+0x7ff88c820c61  mov     [rsp+9BE8h+var_B80], rax
+0x7ff88c820c69  mov     dword ptr [rsp+9BE8h+var_9BB8], 0
+0x7ff88c820c71  mov     qword ptr [rsp+9BE8h+nShowCmd], 0
+0x7ff88c820c7a  movss   xmm0, cs:dword_7FF88CA771C0
+0x7ff88c820c82  movss   dword ptr [rsp+9BE8h+lpDirectory], xmm0
+0x7ff88c820c88  xorps   xmm3, xmm3
+0x7ff88c820c8b  mov     r8, [rsp+9BE8h+var_B90]
+0x7ff88c820c93  mov     rdx, [rsp+9BE8h+var_B80]
+0x7ff88c820c9b  lea     rcx, aAutobuySeconda; "##autobuy_secondary"
+0x7ff88c820ca2  call    sub_7FF88C7C0A00
+----
+0x7ff88c8216d1  lea     rcx, [rsp+9BE8h+var_7DF8]
+0x7ff88c8216d5  call    sub_7FF88C591570
+0x7ff88c8216da  nop
+0x7ff88c8216db  lea     rdx, [rsp+9BE8h+var_7DF8]
+0x7ff88c8216e3  mov     rcx, [rsp+9BE8h+var_A90]
+0x7ff88c8216eb  call    sub_7FF88C593880
+0x7ff88c8216f0  mov     [rsp+9BE8h+var_A88], rax
+0x7ff88c8216f8  mov     dword ptr [rsp+9BE8h+var_9BB8], 0
+0x7ff88c821700  mov     qword ptr [rsp+9BE8h+nShowCmd], 0
+0x7ff88c821709  movss   xmm0, cs:dword_7FF88CA771C0
+0x7ff88c821711  movss   dword ptr [rsp+9BE8h+lpDirectory], xmm0
+0x7ff88c821717  xorps   xmm3, xmm3
+0x7ff88c82171a  mov     r8, [rsp+9BE8h+var_A98]
+0x7ff88c821722  mov     rdx, [rsp+9BE8h+var_A88]
+0x7ff88c82172a  lea     rcx, aStrafermode; "##strafermode"
+0x7ff88c821731  call    sub_7FF88C7C0A00
+----
+0x7ff88c822b22  lea     rcx, [rsp+9BE8h+var_7638]
+0x7ff88c822b26  call    sub_7FF88C591570
+0x7ff88c822b2b  nop
+0x7ff88c822b2c  lea     rdx, [rsp+9BE8h+var_7638]
+0x7ff88c822b34  mov     rcx, [rsp+9BE8h+var_880]
+0x7ff88c822b3c  call    sub_7FF88C593880
+0x7ff88c822b41  mov     [rsp+9BE8h+var_878], rax
+0x7ff88c822b49  mov     dword ptr [rsp+9BE8h+var_9BB8], 0
+0x7ff88c822b51  mov     qword ptr [rsp+9BE8h+nShowCmd], 0
+0x7ff88c822b5a  movss   xmm0, cs:dword_7FF88CA771C0
+0x7ff88c822b62  movss   dword ptr [rsp+9BE8h+lpDirectory], xmm0
+0x7ff88c822b68  xorps   xmm3, xmm3
+0x7ff88c822b6b  mov     r8, [rsp+9BE8h+var_888]
+0x7ff88c822b73  mov     rdx, [rsp+9BE8h+var_878]
+0x7ff88c822b7b  lea     rcx, aMmAcceptMode; "##mm_accept_mode"
+0x7ff88c822b82  call    sub_7FF88C7C0A00
+----
+0x7ff88c822de8  lea     rcx, [rsp+9BE8h+var_7538]
+0x7ff88c822dec  call    sub_7FF88C591570
+0x7ff88c822df1  nop
+0x7ff88c822df2  lea     rdx, [rsp+9BE8h+var_7538]
+0x7ff88c822dfa  mov     rcx, [rsp+9BE8h+var_840]
+0x7ff88c822e02  call    sub_7FF88C593880
+0x7ff88c822e07  mov     [rsp+9BE8h+var_838], rax
+0x7ff88c822e0f  mov     dword ptr [rsp+9BE8h+var_9BB8], 0
+0x7ff88c822e17  mov     qword ptr [rsp+9BE8h+nShowCmd], 0
+0x7ff88c822e20  movss   xmm0, cs:dword_7FF88CA771C0
+0x7ff88c822e28  movss   dword ptr [rsp+9BE8h+lpDirectory], xmm0
+0x7ff88c822e2e  xorps   xmm3, xmm3
+0x7ff88c822e31  mov     r8, [rsp+9BE8h+var_848]
+0x7ff88c822e39  mov     rdx, [rsp+9BE8h+var_838]
+0x7ff88c822e41  lea     rcx, aMmRegion; "##mm_region"
+0x7ff88c822e48  call    sub_7FF88C7C0A00
+----
+0x7ff88c823fae  lea     rax, [rsp+9BE8h+var_1EF0]
+0x7ff88c823fb1  mov     [rsp+9BE8h+var_1ED0], rax
+0x7ff88c823fb9  lea     rdx, unk_7FF88CE15D20
+0x7ff88c823fc0  mov     rcx, [rsp+9BE8h+var_1ED0]
+0x7ff88c823fc8  call    sub_7FF88C7F52B0
+0x7ff88c823fcd  mov     [rsp+9BE8h+var_710], rax
+0x7ff88c823fd5  mov     dword ptr [rsp+9BE8h+var_9BB8], 0
+0x7ff88c823fdd  mov     qword ptr [rsp+9BE8h+nShowCmd], 0
+0x7ff88c823fe6  movss   xmm0, cs:dword_7FF88CA771C0
+0x7ff88c823fee  movss   dword ptr [rsp+9BE8h+lpDirectory], xmm0
+0x7ff88c823ff4  xorps   xmm3, xmm3
+0x7ff88c823ff7  mov     r8, [rsp+9BE8h+var_710]
+0x7ff88c823fff  lea     rdx, [rsp+9BE8h+var_6EE4]
+0x7ff88c824007  lea     rcx, aGloveSel; "##glove_sel"
+0x7ff88c82400e  call    sub_7FF88C7C0A00
+----
+0x7ff88c8241af  mov     rax, [rsp+9BE8h+var_6E8]
+0x7ff88c8241b4  mov     [rsp+9BE8h+var_6E0], rax
+0x7ff88c8241bc  lea     rcx, unk_7FF88CC5A2E0
+0x7ff88c8241c3  call    sub_7FF88C5E84A0
+0x7ff88c8241c8  add     rax, 180h
+0x7ff88c8241ce  mov     [rsp+9BE8h+var_6D8], rax
+0x7ff88c8241d6  mov     dword ptr [rsp+9BE8h+var_9BB8], 0
+0x7ff88c8241de  mov     qword ptr [rsp+9BE8h+nShowCmd], 0
+0x7ff88c8241e7  movss   xmm0, cs:dword_7FF88CA771C0
+0x7ff88c8241ef  movss   dword ptr [rsp+9BE8h+lpDirectory], xmm0
+0x7ff88c8241f5  xorps   xmm3, xmm3
+0x7ff88c8241f8  mov     r8, [rsp+9BE8h+var_6E0]
+0x7ff88c824200  mov     rdx, [rsp+9BE8h+var_6D8]
+0x7ff88c824208  lea     rcx, aGlovePaint; "##glove_paint"
+0x7ff88c82420f  call    sub_7FF88C7C0A00
+----
+0x7ff88c8244e9  mov     rax, [rsp+9BE8h+var_6C8]
+0x7ff88c8244f0  mov     [rsp+9BE8h+var_6C0], rax
+0x7ff88c8244f8  lea     rcx, unk_7FF88CC5A2E0
+0x7ff88c8244ff  call    sub_7FF88C5E84A0
+0x7ff88c824504  add     rax, 4
+0x7ff88c824508  mov     [rsp+9BE8h+var_6B8], rax
+0x7ff88c824510  mov     dword ptr [rsp+9BE8h+var_9BB8], 0
+0x7ff88c824518  mov     qword ptr [rsp+9BE8h+nShowCmd], 0
+0x7ff88c824521  movss   xmm0, cs:dword_7FF88CA771C0
+0x7ff88c824529  movss   dword ptr [rsp+9BE8h+lpDirectory], xmm0
+0x7ff88c82452f  xorps   xmm3, xmm3
+0x7ff88c824532  mov     r8, [rsp+9BE8h+var_6C0]
+0x7ff88c82453a  mov     rdx, [rsp+9BE8h+var_6B8]
+0x7ff88c824542  lea     rcx, aKnifeSel; "##knife_sel"
+0x7ff88c824549  call    sub_7FF88C7C0A00
+----
+0x7ff88c8247c5  lea     rcx, [rsp+9BE8h+var_6DD8]
+0x7ff88c8247c9  call    sub_7FF88C591570
+0x7ff88c8247ce  nop
+0x7ff88c8247cf  lea     rdx, [rsp+9BE8h+var_6DD8]
+0x7ff88c8247d7  mov     rcx, [rsp+9BE8h+var_678]
+0x7ff88c8247df  call    sub_7FF88C593880
+0x7ff88c8247e4  mov     [rsp+9BE8h+var_670], rax
+0x7ff88c8247ec  mov     dword ptr [rsp+9BE8h+var_9BB8], 0
+0x7ff88c8247f4  mov     qword ptr [rsp+9BE8h+nShowCmd], 0
+0x7ff88c8247fd  movss   xmm0, cs:dword_7FF88CA771C0
+0x7ff88c824805  movss   dword ptr [rsp+9BE8h+lpDirectory], xmm0
+0x7ff88c82480b  xorps   xmm3, xmm3
+0x7ff88c82480e  mov     r8, [rsp+9BE8h+var_680]
+0x7ff88c824816  mov     rdx, [rsp+9BE8h+var_670]
+0x7ff88c82481e  lea     rcx, aScShared_0; "##sc_shared"
+0x7ff88c824825  call    sub_7FF88C7C0A00
+----
+0x7ff88c82652e  mov     rcx, [rsp+9BE8h+var_1CE0]
+0x7ff88c826535  call    sub_7FF88C7F52B0
+0x7ff88c82653a  mov     [rsp+9BE8h+var_4D0], rax
+0x7ff88c826542  mov     rax, [rsp+9BE8h+var_6D30]
+0x7ff88c82654a  add     rax, 12Ch
+0x7ff88c826550  mov     dword ptr [rsp+9BE8h+var_9BB8], 0
+0x7ff88c826558  lea     rcx, [rsp+9BE8h+var_69A0]
+0x7ff88c826560  mov     qword ptr [rsp+9BE8h+nShowCmd], rcx
+0x7ff88c826565  movss   xmm0, cs:dword_7FF88CA771C0
+0x7ff88c82656d  movss   dword ptr [rsp+9BE8h+lpDirectory], xmm0
+0x7ff88c826573  movss   xmm3, [rsp+9BE8h+var_6D64]
+0x7ff88c82657c  mov     r8, [rsp+9BE8h+var_4D0]
+0x7ff88c826584  mov     rdx, rax
+0x7ff88c826587  lea     rcx, aScKeychain; "##sc_keychain"
+0x7ff88c82658e  call    sub_7FF88C7C0A00
+----
+0x7ff88c82a36e  mov     rax, [rsp+9BE8h+var_190]
+0x7ff88c82a371  mov     [rsp+9BE8h+var_188], rax
+0x7ff88c82a379  mov     rax, [rsp+9BE8h+arg_0]
+0x7ff88c82a381  mov     rax, [rax]
+0x7ff88c82a384  mov     rax, [rax]
+0x7ff88c82a387  add     rax, 1E4h
+0x7ff88c82a38d  mov     [rsp+9BE8h+var_180], rax
+0x7ff88c82a395  mov     dword ptr [rsp+9BE8h+var_9BB8], 0
+0x7ff88c82a39d  mov     qword ptr [rsp+9BE8h+nShowCmd], 0
+0x7ff88c82a3a6  movss   xmm0, cs:dword_7FF88CA771C0
+0x7ff88c82a3ae  movss   dword ptr [rsp+9BE8h+lpDirectory], xmm0
+0x7ff88c82a3b4  xorps   xmm3, xmm3
+0x7ff88c82a3b7  mov     r8, [rsp+9BE8h+var_188]
+0x7ff88c82a3bf  mov     rdx, [rsp+9BE8h+var_180]
+0x7ff88c82a3c7  lea     rcx, aMenuDpi; "##menu_dpi"
+0x7ff88c82a3ce  call    sub_7FF88C7C0A00
+----
+0x7ff88c82a4f4  lea     rcx, [rsp+9BE8h+var_2DA8]
+0x7ff88c82a4f8  call    sub_7FF88C591570
+0x7ff88c82a4fd  nop
+0x7ff88c82a4fe  lea     rdx, [rsp+9BE8h+var_2DA8]
+0x7ff88c82a506  mov     rcx, [rsp+9BE8h+var_158]
+0x7ff88c82a50e  call    sub_7FF88C593880
+0x7ff88c82a513  mov     [rsp+9BE8h+var_150], rax
+0x7ff88c82a51b  mov     dword ptr [rsp+9BE8h+var_9BB8], 0
+0x7ff88c82a523  mov     qword ptr [rsp+9BE8h+nShowCmd], 0
+0x7ff88c82a52c  movss   xmm0, cs:dword_7FF88CA771C0
+0x7ff88c82a534  movss   dword ptr [rsp+9BE8h+lpDirectory], xmm0
+0x7ff88c82a53a  xorps   xmm3, xmm3
+0x7ff88c82a53d  mov     r8, [rsp+9BE8h+var_160]
+0x7ff88c82a545  mov     rdx, [rsp+9BE8h+var_150]
+0x7ff88c82a54d  lea     rcx, aAntiUntrusted_1; "##anti_untrusted"
+0x7ff88c82a554  call    sub_7FF88C7C0A00
+----
+0x7ff88c82d851  mov     [rsp+0FF8h+var_4F0], rax
+0x7ff88c82d854  lea     r8, aHitbox_2; "hitbox"
+0x7ff88c82d85b  lea     rdx, byte_7FF88CA69396
+0x7ff88c82d862  mov     rcx, [rsp+0FF8h+var_4F0]
+0x7ff88c82d86a  call    sub_7FF88C82D0A0
+0x7ff88c82d86f  mov     [rsp+0FF8h+var_4E8], rax
+0x7ff88c82d877  mov     [rsp+0FF8h+var_FC8], 0
+0x7ff88c82d87f  mov     [rsp+0FF8h+var_FD0], 0
+0x7ff88c82d888  movss   xmm0, cs:dword_7FF88CA771C0
+0x7ff88c82d890  movss   dword ptr [rsp+0FF8h+var_FD8], xmm0
+0x7ff88c82d896  xorps   xmm3, xmm3
+0x7ff88c82d899  mov     r8, [rsp+0FF8h+var_510]
+0x7ff88c82d8a1  mov     rdx, [rsp+0FF8h+var_4F8]
+0x7ff88c82d8a9  mov     rcx, [rsp+0FF8h+var_4E8]
+0x7ff88c82d8b1  call    sub_7FF88C7C0A00
+----
+0x7ff88c82e352  mov     [rsp+0FF8h+var_340], rax
+0x7ff88c82e355  lea     r8, aConditions_2; "conditions"
+0x7ff88c82e35c  lea     rdx, aAimConditions; "Aim conditions"
+0x7ff88c82e363  mov     rcx, [rsp+0FF8h+var_340]
+0x7ff88c82e36b  call    sub_7FF88C82D0A0
+0x7ff88c82e370  mov     [rsp+0FF8h+var_338], rax
+0x7ff88c82e378  mov     [rsp+0FF8h+var_FC8], 0
+0x7ff88c82e380  mov     [rsp+0FF8h+var_FD0], 0
+0x7ff88c82e389  movss   xmm0, cs:dword_7FF88CA771C0
+0x7ff88c82e391  movss   dword ptr [rsp+0FF8h+var_FD8], xmm0
+0x7ff88c82e397  xorps   xmm3, xmm3
+0x7ff88c82e39a  mov     r8, [rsp+0FF8h+var_360]
+0x7ff88c82e3a2  mov     rdx, [rsp+0FF8h+var_348]
+0x7ff88c82e3aa  mov     rcx, [rsp+0FF8h+var_338]
+0x7ff88c82e3b2  call    sub_7FF88C7C0A00
+----
+0x7ff88c82f6c6  mov     [rsp+0FF8h+var_88], rax
+0x7ff88c82f6c9  lea     r8, aTConditions; "t_conditions"
+0x7ff88c82f6d0  lea     rdx, aShootCondition; "Shoot conditions"
+0x7ff88c82f6d7  mov     rcx, [rsp+0FF8h+var_88]
+0x7ff88c82f6df  call    sub_7FF88C82D0A0
+0x7ff88c82f6e4  mov     [rsp+0FF8h+var_80], rax
+0x7ff88c82f6ec  mov     [rsp+0FF8h+var_FC8], 0
+0x7ff88c82f6f4  mov     [rsp+0FF8h+var_FD0], 0
+0x7ff88c82f6fd  movss   xmm0, cs:dword_7FF88CA771C0
+0x7ff88c82f705  movss   dword ptr [rsp+0FF8h+var_FD8], xmm0
+0x7ff88c82f70b  xorps   xmm3, xmm3
+0x7ff88c82f70e  mov     r8, [rsp+0FF8h+var_A8]
+0x7ff88c82f716  mov     rdx, [rsp+0FF8h+var_90]
+0x7ff88c82f71e  mov     rcx, [rsp+0FF8h+var_80]
+0x7ff88c82f726  call    sub_7FF88C7C0A00
+----
+0x7ff88c82f988  mov     [rsp+0FF8h+var_38], rax
+0x7ff88c82f98b  lea     r8, aAccboost; "accboost"
+0x7ff88c82f992  lea     rdx, aAccuracyBoost; "Accuracy boost"
+0x7ff88c82f999  mov     rcx, [rsp+0FF8h+var_38]
+0x7ff88c82f9a1  call    sub_7FF88C82D0A0
+0x7ff88c82f9a6  mov     [rsp+0FF8h+var_30], rax
+0x7ff88c82f9ae  mov     [rsp+0FF8h+var_FC8], 0
+0x7ff88c82f9b6  mov     [rsp+0FF8h+var_FD0], 0
+0x7ff88c82f9bf  movss   xmm0, cs:dword_7FF88CA771C0
+0x7ff88c82f9c7  movss   dword ptr [rsp+0FF8h+var_FD8], xmm0
+0x7ff88c82f9cd  xorps   xmm3, xmm3
+0x7ff88c82f9d0  mov     r8, [rsp+0FF8h+var_50]
+0x7ff88c82f9d8  mov     rdx, [rsp+0FF8h+var_40]
+0x7ff88c82f9e0  mov     rcx, [rsp+0FF8h+var_30]
+0x7ff88c82f9e8  call    sub_7FF88C7C0A00
+----
+0x7ff88c830226  lea     rcx, [rsp+5E68h+var_5BF0]
+0x7ff88c83022a  call    sub_7FF88C591570
+0x7ff88c83022f  nop
+0x7ff88c830230  lea     rdx, [rsp+5E68h+var_5BF0]
+0x7ff88c830238  mov     rcx, [rsp+5E68h+var_D58]
+0x7ff88c830240  call    sub_7FF88C593880
+0x7ff88c830245  mov     [rsp+5E68h+var_D50], rax
+0x7ff88c83024d  mov     [rsp+5E68h+var_5E38], 0
+0x7ff88c830255  mov     [rsp+5E68h+var_5E40], 0
+0x7ff88c83025e  movss   xmm0, cs:dword_7FF88CA771C0
+0x7ff88c830266  movss   dword ptr [rsp+5E68h+var_5E48], xmm0
+0x7ff88c83026c  xorps   xmm3, xmm3
+0x7ff88c83026f  mov     r8, [rsp+5E68h+var_D60]
+0x7ff88c830277  mov     rdx, [rsp+5E68h+var_D50]
+0x7ff88c83027f  lea     rcx, aVisEnemyHpbarS_2; "##vis_enemy_hpbar_style"
+0x7ff88c830286  call    sub_7FF88C7C0A00
+----
+0x7ff88c8316be  mov     ecx, 10h
+0x7ff88c8316bf  rep movsb
+0x7ff88c8316c1  mov     r8, [rsp+5E68h+var_BF0]
+0x7ff88c8316c9  lea     rdx, [rsp+5E68h+var_FC8]
+0x7ff88c8316d1  mov     rcx, [rsp+5E68h+var_19A0]
+0x7ff88c8316d9  call    sub_7FF88C7F5370
+0x7ff88c8316de  mov     [rsp+5E68h+var_BE8], rax
+0x7ff88c8316e6  mov     [rsp+5E68h+var_5E38], 0
+0x7ff88c8316ee  mov     [rsp+5E68h+var_5E40], 0
+0x7ff88c8316f7  movss   xmm0, cs:dword_7FF88CA771C0
+0x7ff88c8316ff  movss   dword ptr [rsp+5E68h+var_5E48], xmm0
+0x7ff88c831705  xorps   xmm3, xmm3
+0x7ff88c831708  mov     r8, [rsp+5E68h+var_BE8]
+0x7ff88c831710  lea     rdx, dword_7FF88CE33988
+0x7ff88c831717  lea     rcx, aVisEnemyChamsM; "##vis_enemy_chams_material"
+0x7ff88c83171e  call    sub_7FF88C7C0A00
+----
+0x7ff88c8318e8  mov     ecx, 10h
+0x7ff88c8318e9  rep movsb
+0x7ff88c8318eb  mov     r8, [rsp+5E68h+var_BE0]
+0x7ff88c8318f3  lea     rdx, [rsp+5E68h+var_FB8]
+0x7ff88c8318fb  mov     rcx, [rsp+5E68h+var_1950]
+0x7ff88c831903  call    sub_7FF88C7F5370
+0x7ff88c831908  mov     [rsp+5E68h+var_BD8], rax
+0x7ff88c831910  mov     [rsp+5E68h+var_5E38], 0
+0x7ff88c831918  mov     [rsp+5E68h+var_5E40], 0
+0x7ff88c831921  movss   xmm0, cs:dword_7FF88CA771C0
+0x7ff88c831929  movss   dword ptr [rsp+5E68h+var_5E48], xmm0
+0x7ff88c83192f  xorps   xmm3, xmm3
+0x7ff88c831932  mov     r8, [rsp+5E68h+var_BD8]
+0x7ff88c83193a  lea     rdx, dword_7FF88CE3398C
+0x7ff88c831941  lea     rcx, aVisEnemyChamsM_0; "##vis_enemy_chams_material_invis"
+0x7ff88c831948  call    sub_7FF88C7C0A00
+----
+0x7ff88c831d37  lea     rcx, [rsp+5E68h+var_50E8]
+0x7ff88c831d3b  call    sub_7FF88C591570
+0x7ff88c831d40  nop
+0x7ff88c831d41  lea     rdx, [rsp+5E68h+var_50E8]
+0x7ff88c831d49  mov     rcx, [rsp+5E68h+var_B88]
+0x7ff88c831d51  call    sub_7FF88C593880
+0x7ff88c831d56  mov     [rsp+5E68h+var_B80], rax
+0x7ff88c831d5e  mov     [rsp+5E68h+var_5E38], 0
+0x7ff88c831d66  mov     [rsp+5E68h+var_5E40], 0
+0x7ff88c831d6f  movss   xmm0, cs:dword_7FF88CA771C0
+0x7ff88c831d77  movss   dword ptr [rsp+5E68h+var_5E48], xmm0
+0x7ff88c831d7d  xorps   xmm3, xmm3
+0x7ff88c831d80  mov     r8, [rsp+5E68h+var_B90]
+0x7ff88c831d88  mov     rdx, [rsp+5E68h+var_B80]
+0x7ff88c831d90  lea     rcx, aVisEnemyShadow_11; "##vis_enemy_shadow_material"
+0x7ff88c831d97  call    sub_7FF88C7C0A00
+----
+0x7ff88c83212a  lea     rcx, [rsp+5E68h+var_4F38]
+0x7ff88c83212e  call    sub_7FF88C591570
+0x7ff88c832133  nop
+0x7ff88c832134  lea     rdx, [rsp+5E68h+var_4F38]
+0x7ff88c83213c  mov     rcx, [rsp+5E68h+var_B38]
+0x7ff88c832144  call    sub_7FF88C593880
+0x7ff88c832149  mov     [rsp+5E68h+var_B30], rax
+0x7ff88c832151  mov     [rsp+5E68h+var_5E38], 0
+0x7ff88c832159  mov     [rsp+5E68h+var_5E40], 0
+0x7ff88c832162  movss   xmm0, cs:dword_7FF88CA771C0
+0x7ff88c83216a  movss   dword ptr [rsp+5E68h+var_5E48], xmm0
+0x7ff88c832170  xorps   xmm3, xmm3
+0x7ff88c832173  mov     r8, [rsp+5E68h+var_B40]
+0x7ff88c83217b  mov     rdx, [rsp+5E68h+var_B30]
+0x7ff88c832183  lea     rcx, aVisEnemyOnshot_7; "##vis_enemy_onshot_material"
+0x7ff88c83218a  call    sub_7FF88C7C0A00
+----
+0x7ff88c832be9  lea     rcx, [rsp+5E68h+var_4B80]
+0x7ff88c832bed  call    sub_7FF88C591570
+0x7ff88c832bf2  nop
+0x7ff88c832bf3  lea     rdx, [rsp+5E68h+var_4B80]
+0x7ff88c832bfb  mov     rcx, [rsp+5E68h+var_A48]
+0x7ff88c832c03  call    sub_7FF88C593880
+0x7ff88c832c08  mov     [rsp+5E68h+var_A40], rax
+0x7ff88c832c10  mov     [rsp+5E68h+var_5E38], 0
+0x7ff88c832c18  mov     [rsp+5E68h+var_5E40], 0
+0x7ff88c832c21  movss   xmm0, cs:dword_7FF88CA771C0
+0x7ff88c832c29  movss   dword ptr [rsp+5E68h+var_5E48], xmm0
+0x7ff88c832c2f  xorps   xmm3, xmm3
+0x7ff88c832c32  mov     r8, [rsp+5E68h+var_A50]
+0x7ff88c832c3a  mov     rdx, [rsp+5E68h+var_A40]
+0x7ff88c832c42  lea     rcx, aVisTeamHpbarSt_2; "##vis_team_hpbar_style"
+0x7ff88c832c49  call    sub_7FF88C7C0A00
+----
+0x7ff88c833eea  lea     rcx, [rsp+5E68h+var_4408]
+0x7ff88c833eee  call    sub_7FF88C591570
+0x7ff88c833ef3  nop
+0x7ff88c833ef4  lea     rdx, [rsp+5E68h+var_4408]
+0x7ff88c833efc  mov     rcx, [rsp+5E68h+var_8D8]
+0x7ff88c833f04  call    sub_7FF88C593880
+0x7ff88c833f09  mov     [rsp+5E68h+var_8D0], rax
+0x7ff88c833f11  mov     [rsp+5E68h+var_5E38], 0
+0x7ff88c833f19  mov     [rsp+5E68h+var_5E40], 0
+0x7ff88c833f22  movss   xmm0, cs:dword_7FF88CA771C0
+0x7ff88c833f2a  movss   dword ptr [rsp+5E68h+var_5E48], xmm0
+0x7ff88c833f30  xorps   xmm3, xmm3
+0x7ff88c833f33  mov     r8, [rsp+5E68h+var_8E0]
+0x7ff88c833f3b  mov     rdx, [rsp+5E68h+var_8D0]
+0x7ff88c833f43  lea     rcx, aVisTeamChamsMa_2; "##vis_team_chams_material"
+0x7ff88c833f4a  call    sub_7FF88C7C0A00
+----
+0x7ff88c834274  lea     rcx, [rsp+5E68h+var_4288]
+0x7ff88c834278  call    sub_7FF88C591570
+0x7ff88c83427d  nop
+0x7ff88c83427e  lea     rdx, [rsp+5E68h+var_4288]
+0x7ff88c834286  mov     rcx, [rsp+5E68h+var_890]
+0x7ff88c83428e  call    sub_7FF88C593880
+0x7ff88c834293  mov     [rsp+5E68h+var_888], rax
+0x7ff88c83429b  mov     [rsp+5E68h+var_5E38], 0
+0x7ff88c8342a3  mov     [rsp+5E68h+var_5E40], 0
+0x7ff88c8342ac  movss   xmm0, cs:dword_7FF88CA771C0
+0x7ff88c8342b4  movss   dword ptr [rsp+5E68h+var_5E48], xmm0
+0x7ff88c8342ba  xorps   xmm3, xmm3
+0x7ff88c8342bd  mov     r8, [rsp+5E68h+var_898]
+0x7ff88c8342c5  mov     rdx, [rsp+5E68h+var_888]
+0x7ff88c8342cd  lea     rcx, aVisTeamChamsMa_4; "##vis_team_chams_material_invis"
+0x7ff88c8342d4  call    sub_7FF88C7C0A00
+----
+0x7ff88c834b31  mov     ecx, 10h
+0x7ff88c834b32  rep movsb
+0x7ff88c834b34  mov     r8, [rsp+5E68h+var_800]
+0x7ff88c834b3c  lea     rdx, [rsp+5E68h+var_EF8]
+0x7ff88c834b44  mov     rcx, [rsp+5E68h+var_15A8]
+0x7ff88c834b4c  call    sub_7FF88C7F5370
+0x7ff88c834b51  mov     [rsp+5E68h+var_7F8], rax
+0x7ff88c834b59  mov     [rsp+5E68h+var_5E38], 0
+0x7ff88c834b61  mov     [rsp+5E68h+var_5E40], 0
+0x7ff88c834b6a  movss   xmm0, cs:dword_7FF88CA771C0
+0x7ff88c834b72  movss   dword ptr [rsp+5E68h+var_5E48], xmm0
+0x7ff88c834b78  xorps   xmm3, xmm3
+0x7ff88c834b7b  mov     r8, [rsp+5E68h+var_7F8]
+0x7ff88c834b83  lea     rdx, dword_7FF88CE33A00
+0x7ff88c834b8a  lea     rcx, aVisLocalChamsM; "##vis_local_chams_material"
+0x7ff88c834b91  call    sub_7FF88C7C0A00
+----
+0x7ff88c834fe6  mov     ecx, 10h
+0x7ff88c834fe7  rep movsb
+0x7ff88c834fe9  mov     r8, [rsp+5E68h+var_7B8]
+0x7ff88c834ff1  lea     rdx, [rsp+5E68h+var_EE8]
+0x7ff88c834ff9  mov     rcx, [rsp+5E68h+var_1558]
+0x7ff88c835001  call    sub_7FF88C7F5370
+0x7ff88c835006  mov     [rsp+5E68h+var_7B0], rax
+0x7ff88c83500e  mov     [rsp+5E68h+var_5E38], 0
+0x7ff88c835016  mov     [rsp+5E68h+var_5E40], 0
+0x7ff88c83501f  movss   xmm0, cs:dword_7FF88CA771C0
+0x7ff88c835027  movss   dword ptr [rsp+5E68h+var_5E48], xmm0
+0x7ff88c83502d  xorps   xmm3, xmm3
+0x7ff88c835030  mov     r8, [rsp+5E68h+var_7B0]
+0x7ff88c835038  lea     rdx, dword_7FF88CE33A08
+0x7ff88c83503f  lea     rcx, aVisWeaponChams_0; "##vis_weapon_chams_material"
+0x7ff88c835046  call    sub_7FF88C7C0A00
+----
+0x7ff88c835489  mov     ecx, 10h
+0x7ff88c83548a  rep movsb
+0x7ff88c83548c  mov     r8, [rsp+5E68h+var_770]
+0x7ff88c835494  lea     rdx, [rsp+5E68h+var_ED8]
+0x7ff88c83549c  mov     rcx, [rsp+5E68h+var_1508]
+0x7ff88c8354a4  call    sub_7FF88C7F5370
+0x7ff88c8354a9  mov     [rsp+5E68h+var_768], rax
+0x7ff88c8354b1  mov     [rsp+5E68h+var_5E38], 0
+0x7ff88c8354b9  mov     [rsp+5E68h+var_5E40], 0
+0x7ff88c8354c2  movss   xmm0, cs:dword_7FF88CA771C0
+0x7ff88c8354ca  movss   dword ptr [rsp+5E68h+var_5E48], xmm0
+0x7ff88c8354d0  xorps   xmm3, xmm3
+0x7ff88c8354d3  mov     r8, [rsp+5E68h+var_768]
+0x7ff88c8354db  lea     rdx, dword_7FF88CE33A10
+0x7ff88c8354e2  lea     rcx, aVisArmsChamsMa; "##vis_arms_chams_material"
+0x7ff88c8354e9  call    sub_7FF88C7C0A00
+----
+0x7ff88c83561d  lea     rcx, [rsp+5E68h+var_3B68]
+0x7ff88c835621  call    sub_7FF88C591570
+0x7ff88c835626  nop
+0x7ff88c835627  lea     rdx, [rsp+5E68h+var_3B68]
+0x7ff88c83562f  mov     rcx, [rsp+5E68h+var_740]
+0x7ff88c835637  call    sub_7FF88C593880
+0x7ff88c83563c  mov     [rsp+5E68h+var_738], rax
+0x7ff88c835644  mov     [rsp+5E68h+var_5E38], 0
+0x7ff88c83564c  mov     [rsp+5E68h+var_5E40], 0
+0x7ff88c835655  movss   xmm0, cs:dword_7FF88CA771C0
+0x7ff88c83565d  movss   dword ptr [rsp+5E68h+var_5E48], xmm0
+0x7ff88c835663  xorps   xmm3, xmm3
+0x7ff88c835666  mov     r8, [rsp+5E68h+var_748]
+0x7ff88c83566e  mov     rdx, [rsp+5E68h+var_738]
+0x7ff88c835676  lea     rcx, asc_7FF88CADF7E4; "##"
+0x7ff88c83567d  call    sub_7FF88C7C0A00
+----
+0x7ff88c837e77  lea     rcx, [rsp+5E68h+var_2D70]
+0x7ff88c837e7b  call    sub_7FF88C591570
+0x7ff88c837e80  nop
+0x7ff88c837e81  lea     rdx, [rsp+5E68h+var_2D70]
+0x7ff88c837e89  mov     rcx, [rsp+5E68h+var_3F8]
+0x7ff88c837e91  call    sub_7FF88C593880
+0x7ff88c837e96  mov     [rsp+5E68h+var_3F0], rax
+0x7ff88c837e9e  mov     [rsp+5E68h+var_5E38], 0
+0x7ff88c837ea6  mov     [rsp+5E68h+var_5E40], 0
+0x7ff88c837eaf  movss   xmm0, cs:dword_7FF88CA771C0
+0x7ff88c837eb7  movss   dword ptr [rsp+5E68h+var_5E48], xmm0
+0x7ff88c837ebd  xorps   xmm3, xmm3
+0x7ff88c837ec0  mov     r8, [rsp+5E68h+var_400]
+0x7ff88c837ec8  mov     rdx, [rsp+5E68h+var_3F0]
+0x7ff88c837ed0  lea     rcx, aSkybox; "##skybox"
+0x7ff88c837ed7  call    sub_7FF88C7C0A00
+----
+0x7ff88c83929c  lea     rcx, [rsp+5E68h+var_2570]
+0x7ff88c8392a0  call    sub_7FF88C591570
+0x7ff88c8392a5  nop
+0x7ff88c8392a6  lea     rdx, [rsp+5E68h+var_2570]
+0x7ff88c8392ae  mov     rcx, [rsp+5E68h+var_290]
+0x7ff88c8392b6  call    sub_7FF88C593880
+0x7ff88c8392bb  mov     [rsp+5E68h+var_288], rax
+0x7ff88c8392c3  mov     [rsp+5E68h+var_5E38], 0
+0x7ff88c8392cb  mov     [rsp+5E68h+var_5E40], 0
+0x7ff88c8392d4  movss   xmm0, cs:dword_7FF88CA771C0
+0x7ff88c8392dc  movss   dword ptr [rsp+5E68h+var_5E48], xmm0
+0x7ff88c8392e2  xorps   xmm3, xmm3
+0x7ff88c8392e5  mov     r8, [rsp+5E68h+var_298]
+0x7ff88c8392ed  mov     rdx, [rsp+5E68h+var_288]
+0x7ff88c8392f5  lea     rcx, aVisRecoilAdjus_0; "##vis_recoil_adjust"
+0x7ff88c8392fc  call    sub_7FF88C7C0A00
+----

@@ -1,0 +1,67 @@
+0x7ff88c819f60  mov     [rsp+9BE8h+var_9B30], rax
+0x7ff88c819f61  lea     rax, aR8Revolver_0; "R8 Revolver"
+0x7ff88c819f68  mov     [rsp+9BE8h+var_9B28], rax
+0x7ff88c819f70  lea     rax, aDesertEagle; "Desert Eagle"
+0x7ff88c819f77  mov     [rsp+9BE8h+var_9B20], rax
+0x7ff88c819f7f  lea     rax, aPistol_0; "Pistol"
+0x7ff88c819f86  mov     [rsp+9BE8h+var_9B18], rax
+0x7ff88c819f8e  lea     rax, aZeus_0; "Zeus"
+0x7ff88c819f95  mov     [rsp+9BE8h+var_9B10], rax
+0x7ff88c819f9d  lea     rax, [rsp+9BE8h+var_9B08]
+0x7ff88c819fa5  mov     r8, rax
+0x7ff88c819fa8  lea     rdx, [rsp+9BE8h+var_9B48]
+0x7ff88c819fb0  lea     rcx, [rsp+9BE8h+var_28E8]
+0x7ff88c819fb8  call    sub_7FF88C5E0EC0
+0x7ff88c819fbd  lea     rcx, [rsp+9BE8h+var_28D8]
+0x7ff88c819fc5  mov     rdi, rcx
+0x7ff88c819fc8  mov     rsi, rax
+0x7ff88c819fcb  mov     ecx, 10h
+0x7ff88c819fd0  rep movsb
+0x7ff88c819fd2  lea     rax, [rsp+9BE8h+var_1678]
+0x7ff88c819fda  lea     rcx, [rsp+9BE8h+var_28D8]
+0x7ff88c819fe2  mov     rdi, rax
+0x7ff88c819fe5  mov     rsi, rcx
+0x7ff88c819fe8  mov     ecx, 10h
+0x7ff88c819fed  rep movsb
+0x7ff88c819fef  mov     r8, [rsp+9BE8h+var_1368]
+0x7ff88c819ff7  lea     rdx, [rsp+9BE8h+var_1678]
+0x7ff88c819fff  mov     rcx, [rsp+9BE8h+var_28F8]
+0x7ff88c81a007  call    sub_7FF88C7F5370
+0x7ff88c81a00c  mov     [rsp+9BE8h+var_1360], rax
+0x7ff88c81a014  mov     rax, [rsp+9BE8h+var_1360]
+0x7ff88c81a01c  mov     [rsp+9BE8h+var_1358], rax
+0x7ff88c81a024  mov     rax, [rsp+9BE8h+var_1358]
+0x7ff88c81a02c  mov     [rsp+9BE8h+var_1350], rax
+0x7ff88c81a034  mov     rax, [rsp+9BE8h+arg_0]
+0x7ff88c81a03c  mov     rax, [rax]
+0x7ff88c81a03f  mov     rax, [rax]
+0x7ff88c81a042  add     rax, 140h
+0x7ff88c81a048  mov     [rsp+9BE8h+var_1348], rax
+0x7ff88c81a050  lea     rdx, aRageActiveWeap_2; "rage_active_weapon_cfg"
+0x7ff88c81a057  lea     rcx, [rsp+9BE8h+var_9B70]
+0x7ff88c81a05c  call    sub_7FF88C591570
+0x7ff88c81a061  nop
+0x7ff88c81a062  lea     rdx, [rsp+9BE8h+var_9B70]
+0x7ff88c81a067  mov     rcx, [rsp+9BE8h+var_1348]
+0x7ff88c81a06f  call    sub_7FF88C5E8120
+0x7ff88c81a074  mov     [rsp+9BE8h+var_1340], rax
+0x7ff88c81a07c  mov     rax, [rsp+9BE8h+arg_0]
+0x7ff88c81a084  mov     rax, [rax]
+0x7ff88c81a087  mov     rax, [rax]
+0x7ff88c81a08a  add     rax, 50h ; 'P'
+0x7ff88c81a08e  mov     [rsp+9BE8h+var_1338], rax
+0x7ff88c81a096  lea     rdx, aRageActiveWeap_2; "rage_active_weapon_cfg"
+0x7ff88c81a09d  lea     rcx, [rsp+9BE8h+var_9B98]
+0x7ff88c81a0a2  call    sub_7FF88C591570
+0x7ff88c81a0a7  nop
+0x7ff88c81a0a8  lea     rdx, [rsp+9BE8h+var_9B98]
+0x7ff88c81a0ad  mov     rcx, [rsp+9BE8h+var_1338]
+0x7ff88c81a0b5  call    sub_7FF88C593880
+0x7ff88c81a0ba  mov     [rsp+9BE8h+var_1330], rax
+0x7ff88c81a0c2  mov     rax, [rsp+9BE8h+var_1370]
+0x7ff88c81a0ca  mov     [rsp+9BE8h+lpDirectory], rax
+0x7ff88c81a0cf  mov     r9, [rsp+9BE8h+var_1350]
+0x7ff88c81a0d7  mov     r8, [rsp+9BE8h+var_1340]
+0x7ff88c81a0df  mov     rdx, [rsp+9BE8h+var_1330]
+0x7ff88c81a0e7  lea     rcx, aRageWeaponType_0; "Rage_Weapon_Type"
+0x7ff88c81a0ee  call    sub_7FF88C7D3DB0

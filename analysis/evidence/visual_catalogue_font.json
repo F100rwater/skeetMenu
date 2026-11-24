@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "38632b7d39d0",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\61233b0d5f42.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\"size_ea\": \"0x7ff88cabc210\", \"size\": 16376, \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\extracted\\\\visual_catalogue.ttf\", \"head\": \"00010000000b0080000300304f532f32\"}\n",
+    "stderr": ""
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "a83c1693cc19",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\bd3d99deb9b1.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\n \"strings\": {\n  \"0x7ff88cabd144\": \"##\\u0000\\u0000%d\\u0000\\u0000, \\u0000\\u0000%f\\u0000\\u0000-\\u0000\\u0000\\u0000##co\",\n  \"0x7ff88cabd14c\": \", \\u0000\\u0000%f\\u0000\\u0000-\\u0000\\u0000\\u0000##colctx_\\u0000\\u0000\\u0000\",\n  \"0x7ff88cabd150\": \"%f\\u0000\\u0000-\\u0000\\u0000\\u0000##colctx_\\u0000\\u0000\\u0000Copy\",\n  \"0x7ff88cabd154\": \"-\\u0000\\u0000\\u0000##colctx_\\u0000\\u0000\\u0000Copy\\u0000\\u0000\\u0000\\u0000\",\n  \"0x7ff88cabd140\": \"%f\\u0000\\u0000##\\u0000\\u0000%d\\u0000\\u0000, \\u0000\\u0000%f\\u0000\\u0000-\\u0000\\u0000\\u0000\",\n  \"0x7ff88cabd158\": \"##colctx_\\u0000\\u0000\\u0000Copy\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\"\n },\n \"writes\": [\n  {\n   \"at\": \"0x7ff88c7e20a5\",\n   \"line\": \"lea     rcx, [rsp+0AF8h+var_62C]\"\n  }\n ]\n}\n",
+    "stderr": ""
+  }
+}

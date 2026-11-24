@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "b9766dd1a8a8",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\07cd720207a7.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "114\n",
+    "stderr": ""
+  }
+}

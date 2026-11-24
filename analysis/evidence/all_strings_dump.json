@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "34a6c732922f",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\05da02476cd1.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\"all\": 21722, \"kept\": 10520, \"with_space\": 1953, \"sample_space\": [\"\\u0007 ;+C/\", \"\\u0007# E\\u0007\", \"\\u0007- E4\", \"\\u00070 EX\", \"\\u0007lXof,@\\u001b \", \"\\b. EfziB\", \"\\bE ~QB\", \"\\bQ E\\u000bbtB\", \"\\t\\b%N* @\", \"\\t\\u001b S)\", \"\\t ? +V)\", \"\\t5K,I \", \"\\t@ ETJxB\", \"\\tA E!YnB\", \"\\u000b) EA\", \"\\u000b, z*K\", \"\\u000ba Ey\", \"\\u000b~ E9\", \"\\u001b{ C#<\", \" \\u000b\\b6/\", \" \\u000bc={\", \" \\u001b@8yM\", \" \\u001bR%r\", \"   |   \", \"  %.0fm\", \"  Rank %d\", \"  Rank ?\", \" !\\\"#$%&'()\", \" \\\"=5e\", \" ## vis_local_transparency_mode Scoped Always Never\", \" ##aa_pitch aa_pitch Off Default Up Down Minimal Zero\", \" ##aa_spin_speed aa_spin_speed %d°\", \" ##aa_yaw aa_yaw_base Off Local view At targets Backwards Spin\", \" ##aa_yaw_auto aa_yaw_auto Off On\", \" ##anti_untrusted anti_untrusted_mode Automatic On Off\", \" ##glove_quality %d%%\", \" ##glove_seed %d\", \" ##plr_override_name plr_override_name Custom player name\", \" ##rage_accboost rage_accuracy_boost Off Low Medium High\", \" ##rage_maxfov rage_fov %d°\"]}\n",
+    "stderr": ""
+  }
+}

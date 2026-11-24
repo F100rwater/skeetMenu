@@ -1,0 +1,19 @@
+{
+    "exited":  true,
+    "before":  {
+                   "rage_enabled":  "0",
+                   "rage_hitchance":  "50",
+                   "rage_enabled_key":  "0"
+               },
+    "steps":  [
+                  "checkbox_click",
+                  "keybind_capture_M",
+                  "slider_drag",
+                  "insert_hide"
+              ],
+    "after":  {
+                  "rage_enabled":  "1",
+                  "rage_hitchance":  "80",
+                  "rage_enabled_key":  "77"
+              }
+}

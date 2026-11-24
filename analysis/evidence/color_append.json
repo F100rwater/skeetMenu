@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "e1143cf3482c",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\051e00fffa94.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\color_append_5CC430.c\", \"len\": 225, \"head\": \"__int64 __fastcall sub_7FF88C5CC430(__int64 a1, __int64 a2, __int64 a3)\\n{\\n  __int64 v3; // rax\\n\\n  _CheckForDebuggerJustMyCode(byte_7FF88CEAD2DB);\\n  v3 = sub_7FF88C5FF4B0(a3, 0, a2);\\n  sub_7FF88C5914D0(a1, v3);\\n  return a1;\\n}\\n\"}\n",
+    "stderr": ""
+  }
+}

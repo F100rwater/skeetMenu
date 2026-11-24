@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "842e5711602c",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\f353bbe89c76.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\n \"consts\": {\n  \"A771F8\": 200.0,\n  \"ACACE8\": 61.0,\n  \"ACAD1C\": 101.0,\n  \"ACAC94\": 19.0,\n  \"A771A4\": 4.0\n },\n \"fill_89DB20\": \"// Hidden C++ exception states: #wind=1\\n__int64 sub_7FF88C89DB20(__int64 a1, __int64 a2, _DWORD a3, int a4, int a5, char a6, ...)\\n{\\n  char *v6; // rdi\\n  __int64 i; // rcx\\n  char v9; // [rsp+20h] [rbp-1C8h] BYREF\\n  _QWORD v10[4]; // [rsp+28h] [rbp-1C0h] BYREF\\n  _BYTE v11[32]; // [rsp+48h] [rbp-1A0h] BYREF\\n  _BYTE v12[32]; // [rsp+68h] [rbp-180h] BYREF\\n  _BYTE v13[28]; // [rsp+88h] [rbp-160h] BYREF\\n  _DWORD v14[8]; // [rsp+A4h] [rbp-144h] BYREF\\n  _DWORD v15[8]; // [rsp+C4h] [rbp-124h] BYREF\\n  _DWORD v16[8]; // [rsp+E4h] [rbp-104h] BYREF\\n  _DWORD v17[5]; // [rsp+104h] [rbp-E4h] BYREF\\n  _BYTE v18[12]; // [rsp+118h] [rbp-D0h] BYREF\\n  _BYTE v19[12]; // [rsp+124h] [rbp-C4h] BYREF\\n  _BYTE v20[12]; // [rsp+130h] [rbp-B8h] BYREF\\n  _BYTE v21[12]; // [rsp+13Ch] [rbp-ACh] BYREF\\n  _BYTE v22[16]; // [rsp+148h] [rbp-A0h] BYREF\\n  _BYTE v23[32]; // [rsp+158h] [rbp-90h] BYREF\\n  _BYTE v24[8]; // [rsp+178h] \",\n \"outline_89D270\": \"double __fastcall sub_7FF88C89D270(__int64 a1, __int64 a2, __int64 a3, float a4, unsigned int a5)\\n{\\n  _QWORD *v5; // rax\\n  __int64 *v6; // rax\\n  __int64 *v7; // rax\\n  __int64 *v8; // rax\\n  __int64 *v9; // rax\\n  __int64 *v10; // rax\\n  _QWORD *v11; // rax\\n  _QWORD *v13; // rax\\n  __int64 *v14; // rax\\n  __int64 *v15; // rax\\n  __int64 *v16; // rax\\n  __int64 *v17; // rax\\n  __int64 *v18; // rax\\n  _QWORD *v19; // rax\\n  _BYTE v20[8]; // [rsp+30h] [rbp-148h] BYREF\\n  _BYTE *v21; // [rsp+38h] [rbp-140h]\\n  _BYTE v22[8]; // [rsp+40h] [rbp-138h] BYREF\\n  _BYTE *v23; // [rsp+48h] [rbp-130h]\\n  _BYTE v24[8]; // [rsp+50h] [rbp-128h] BYREF\\n  _BYTE *v25; // [rsp+58h] [rbp-120h]\\n  __int64 v26; // [rsp+60h] [rbp-118h]\\n  __int64 v27; // [rsp+68h] [rbp-110h]\\n  _BYTE v28[8]; // [rsp+70h] [rbp-108h] BYREF\\n  _BYTE *v29; // [rsp+78h] [rbp-100h]\\n  _BYTE v30[8]; // [rsp+80h] [rbp-F8h] BYREF\\n  _BYTE *v31; // [rsp+88h] [\"\n}\n",
+    "stderr": ""
+  }
+}

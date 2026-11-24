@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "90e4df720334",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\d6f752aca6fd.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\n \"h_588FB0\": {\n  \"len\": 192,\n  \"head\": \"char __fastcall sub_7FF88C588FB0(int a1, __int64 a2)\\n{\\n  _CheckForDebuggerJustMyCode(byte_7FF88CEAD1F6);\\n  if ( a1 != 275 || a2 != nIDEvent )\\n    return 0;\\n  sub_7FF88C588F30();\\n  return 1;\\n}\\n\"\n },\n \"h_75D9D0\": {\n  \"len\": 223,\n  \"head\": \"__int64 __fastcall sub_7FF88C75D9D0(__int64 a1)\\n{\\n  bool v2; // [rsp+20h] [rbp-18h]\\n\\n  _CheckForDebuggerJustMyCode(byte_7FF88CEAF58C);\\n  v2 = (unsigned __int8)sub_7FF88C816140(a1) == 0;\\n  return sub_7FF88C8162F0(a1, v2);\\n}\\n\"\n },\n \"h_80AFC0\": {\n  \"len\": 4250,\n  \"head\": \"// Hidden C++ exception states: #wind=1\\nchar __fastcall sub_7FF88C80AFC0(HWND a1, UINT a2, WPARAM a3, LPARAM a4, LRESULT *a5)\\n{\\n  HIMC *v5; // rdi\\n  __int64 i; // rcx\\n  char result; // al\\n  unsigned int *v8; // rax\\n  void *v9; // rax\\n  LONG CompositionStringW; // eax\\n  HIMC Context; // [rsp+20h] [rbp-B8h] BYREF\\n  unsigned int j; // [rsp+28h] [rbp-B0h]\\n  HIMC v13; // [rsp+30h] [rbp-A8h]\\n  DWORD dwBufLen; // [rsp+38h] [rbp-A0h]\\n  _BYTE v15[48]; // [rsp+48h] [rbp-90h] BYREF\\n  _BYTE *v16; // [rsp+78h] [rbp-60h]\\n  unsigned __int16 *v17; // [rsp+80h] [rbp-58h]\\n  __int64 v18; // [rsp+88h] [rbp-50h]\\n  unsigned __int16 v19; // [rsp+90h] [rbp-48h]\\n  int v20; // [rsp+A0h] [rbp-38h] BYREF\\n  int v21; // [rsp+A4h] [rbp-34h] BYREF\\n  int v22; // [rsp+A8h] [rbp-30h] BYREF\\n  _BYTE v23[4]; // [rsp+ACh] [rbp-2Ch] BYREF\\n  UINT v24; // [rsp+B0h] [rbp-28h]\\n  __int64 v25; // [rsp+B8h] [rbp-20h]\\n  BOOL v26; // [rsp+C0h] [rbp-18h]\\n\\n  v5 = &Context;\\n  for ( i = 44; i != 0; --i )\\n  {\\n    *(_DWORD *)v5 = -858993460;\\n    v5 = (HIMC *)((char *)v5 + 4);\\n  }\\n  _CheckForDebuggerJustMyCode(byte_7FF88CEB0FF3);\\n  *a5 = \"\n },\n \"h_816170\": {\n  \"len\": 142,\n  \"head\": \"__int64 __fastcall sub_7FF88C816170(__int64 a1)\\n{\\n  _CheckForDebuggerJustMyCode(byte_7FF88CEB102E);\\n  return *(unsigned __int8 *)(a1 + 65);\\n}\\n\"\n }\n}\n",
+    "stderr": ""
+  }
+}

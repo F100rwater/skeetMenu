@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "a435a44c811b",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\9f3e6881758f.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\menu_rect_init.disasm.txt\", \"lines\": 110}\n",
+    "stderr": ""
+  }
+}

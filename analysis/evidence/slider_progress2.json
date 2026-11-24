@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "7aeb733325b9",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\8c239ae056a7.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\slider_progress2.disasm.txt\", \"lines\": 56}\n",
+    "stderr": ""
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "10d91b5990ae",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\48cdf4b25670.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\n \"7AD860\": \"// Hidden C++ exception states: #wind=1\\n__int64 __fastcall sub_7FF88C7AD860(int a1, int a2, int a3)\\n{\\n  __int64 result; // rax\\n  __int64 v4; // [rsp+70h] [rbp-48h]\\n  void *v5; // [rsp+80h] [rbp-38h]\\n  float v6; // [rsp+88h] [rbp-30h] BYREF\\n  __int64 v7; // [rsp+90h] [rbp-28h]\\n  __int64 v8; // [rsp+98h] [rbp-20h]\\n  __int64 v9; // [rsp+A0h] [rbp-18h]\\n\\n  _CheckForDebuggerJustMyCode(byte_7FF88CEB0EEE);\\n  v5 = operator new(0x78u);\\n  if ( v5 != nullptr )\\n  {\\n    v7 = *(_QWORD *)sub_7FF88C6306F0(&v6, 0.0, 0.0);\\n    v9 = sub_7FF88C7F5FB0((_DWORD)v5, 1, a1, a2, a3, 0, 0, 0, 0, 0, v7, 0, 0, 0);\\n  }\\n  else\\n  {\\n    v9 = 0;\\n  }\\n  v4 = v9;\\n  sub_7FF88C7AD5F0(v9);\\n  sub_7FF88C80A0D0(&unk_7FF88CE0D3C8, v4);\\n  result = v4;\\n  v8 = v4;\\n  if ( v4 != 0 )\\n    return sub_7FF88C7F9D10(v8, 1);\\n  return result;\\n}\\n\",\n \"7ADE50\": \"// Hidden C++ exception states: #wind=1\\n__int64 __fastcall sub_7FF88C7ADE50(int a1, int a2, int a3, int a4, char a5, char a6)\\n{\\n  __int64 result; // rax\\n  __int64 v7; // [rsp+70h] [rbp-48h]\\n  void *v8; // [rsp+80h] [rbp-38h]\\n  float v9; // [rsp+88h] [rbp-30h] BYREF\\n  __int64 v10; // [rsp+90h] [rbp-28h]\\n  __int64 v11; // [rsp+98h] [rbp-20h]\\n  __int64 v12; // [rsp+A0h] [rbp-18h]\\n\\n  _CheckForDebuggerJustMyCode(byte_7FF88CEB0EEE);\\n  v8 = operator new(0x78u);\\n  if ( v8 != nullptr )\\n  {\\n    v10 = *(_QWORD *)sub_7FF88C6306F0(&v9, 0.0, 0.0);\\n    v12 = sub_7FF88C7F5FB0((_DWORD)v8, 3, a1, a2, a3, a4, 0, 0, 0, a5, v10, a6, 0, 0);\\n  }\\n  else\\n  {\\n    v12 = 0;\\n  }\\n  v7 = v12;\\n  sub_7FF88C7AD5F0(v12);\\n  sub_7FF88C80A0D0(&unk_7FF88CE0D3C8, v7);\\n  result = v7;\\n  v11 = v7;\\n  if ( v7 != 0 )\\n    return sub_7FF88C7F9D10(v11, 1);\\n  return result;\\n}\\n\",\n \"7ADCD0\": \"// Hidden C++ exception states: #wind=1\\n__int64 __fastcall sub_7FF88C7ADCD0(int a1, int a2, int a3, char a4)\\n{\\n  __int64 result; // rax\\n  __int64 v5; // [rsp+70h] [rbp-48h]\\n  void *v6; // [rsp+80h] [rbp-38h]\\n  float v7; // [rsp+88h] [rbp-30h] BYREF\\n  __int64 v8; // [rsp+90h] [rbp-28h]\\n  __int64 v9; // [rsp+98h] [rbp-20h]\\n  __int64 v10; // [rsp+A0h] [rbp-18h]\\n\\n  _CheckForDebuggerJustMyCode(byte_7FF88CEB0EEE);\\n  v6 = operator new(0x78u);\\n  if ( v6 != nullptr )\\n  {\\n    v8 = *(_QWORD *)sub_7FF88C6306F0(&v7, 0.0, 0.0);\\n    v10 = sub_7FF88C7F5FB0((_DWORD)v6, 2, a1, a2, a3, 0, 0, 0, 0, 0, v8, a4, 0, 0);\\n  }\\n  else\\n  {\\n    v10 = 0;\\n  }\\n  v5 = v10;\\n  sub_7FF88C7AD5F0(v10);\\n  sub_7FF88C80A0D0(&unk_7FF88CE0D3C8, v5);\\n  result = v5;\\n  v9 = v5;\\n  if ( v5 != 0 )\\n    return sub_7FF88C7F9D10(v9, 1);\\n  return result;\\n}\\n\"\n}\n",
+    "stderr": ""
+  }
+}

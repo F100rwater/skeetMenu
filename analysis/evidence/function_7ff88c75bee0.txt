@@ -1,0 +1,31 @@
+
+/sessions/trusting-gallant-babbage/mnt/gs_imgui/gs (1)_dump.dll:     file format pei-x86-64
+
+
+Disassembly of section .text:
+
+00007ff88c75bee0 <.text+0x1daee0>:
+    7ff88c75bee0:	48 89 54 24 10       	mov    QWORD PTR [rsp+0x10],rdx
+    7ff88c75bee5:	48 89 4c 24 08       	mov    QWORD PTR [rsp+0x8],rcx
+    7ff88c75beea:	57                   	push   rdi
+    7ff88c75beeb:	48 83 ec 30          	sub    rsp,0x30
+    7ff88c75beef:	48 8d 0d 25 36 75 00 	lea    rcx,[rip+0x753625]        # 0x7ff88ceaf51b
+    7ff88c75bef6:	e8 b5 a8 22 00       	call   0x7ff88c9867b0
+    7ff88c75befb:	90                   	nop
+    7ff88c75befc:	48 8b 44 24 48       	mov    rax,QWORD PTR [rsp+0x48]
+    7ff88c75bf01:	48 89 44 24 20       	mov    QWORD PTR [rsp+0x20],rax
+    7ff88c75bf06:	ba 30 00 00 00       	mov    edx,0x30
+    7ff88c75bf0b:	48 8b 4c 24 20       	mov    rcx,QWORD PTR [rsp+0x20]
+    7ff88c75bf10:	e8 eb ae 22 00       	call   0x7ff88c986e00
+    7ff88c75bf15:	48 83 7c 24 20 00    	cmp    QWORD PTR [rsp+0x20],0x0
+    7ff88c75bf1b:	75 0b                	jne    0x7ff88c75bf28
+    7ff88c75bf1d:	48 c7 44 24 28 00 00 	mov    QWORD PTR [rsp+0x28],0x0
+    7ff88c75bf24:	00 00 
+    7ff88c75bf26:	eb 13                	jmp    0x7ff88c75bf3b
+    7ff88c75bf28:	48 c7 44 24 48 23 81 	mov    QWORD PTR [rsp+0x48],0x8123
+    7ff88c75bf2f:	00 00 
+    7ff88c75bf31:	48 8b 44 24 48       	mov    rax,QWORD PTR [rsp+0x48]
+    7ff88c75bf36:	48 89 44 24 28       	mov    QWORD PTR [rsp+0x28],rax
+    7ff88c75bf3b:	48 83 c4 30          	add    rsp,0x30
+    7ff88c75bf3f:	5f                   	pop    rdi
+    7ff88c75bf40:	c3                   	ret    

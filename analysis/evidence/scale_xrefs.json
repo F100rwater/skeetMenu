@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "29d5fc71cf90",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\5bd91509f8be.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\n \"xrefs\": [\n  {\n   \"base\": \"0x7ff88caf49f8\",\n   \"from\": \"0x7ff88c8aa013\",\n   \"func\": \"0x7ff88c8a9f60\"\n  },\n  {\n   \"base\": \"0x7ff88caf4a00\",\n   \"from\": \"0x7ff88c8959e5\",\n   \"func\": \"0x7ff88c8959b0\"\n  }\n ],\n \"around\": {\n  \"0x7ff88caf49e8\": 2.622149810604852e+20,\n  \"0x7ff88caf49ec\": 3.638331332772955e-41,\n  \"0x7ff88caf49f0\": 1.6989342581474082e-41,\n  \"0x7ff88caf49f4\": 1.6989342581474082e-41,\n  \"0x7ff88caf49f8\": 3.3067841161137033e-41,\n  \"0x7ff88caf49fc\": 0.0,\n  \"0x7ff88caf4a00\": 0.0,\n  \"0x7ff88caf4a04\": 1.0,\n  \"0x7ff88caf4a08\": 1.25,\n  \"0x7ff88caf4a0c\": 1.5,\n  \"0x7ff88caf4a10\": 1.75,\n  \"0x7ff88caf4a14\": 2.0,\n  \"0x7ff88caf4a18\": 2.5,\n  \"0x7ff88caf4a1c\": 0.0,\n  \"0x7ff88caf4a20\": 2.86979453335268e+32\n }\n}\n",
+    "stderr": ""
+  }
+}

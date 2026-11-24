@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "c0b23f527c0f",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\598008e38281.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\"counts\": {\"fill89D7C0\": 6, \"grad89DB20\": 3, \"outline89D270\": 1}, \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\slider_prims.disasm.txt\", \"lines\": 162}\n",
+    "stderr": ""
+  }
+}

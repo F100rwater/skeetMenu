@@ -1,0 +1,53 @@
+0x7ff88c7b9181  lea     rcx, unk_7FF88CE164C8
+0x7ff88c7b9188  call    sub_7FF88C635DC0
+0x7ff88c7b918d  mov     [rsp+0B68h+var_F8], rax
+0x7ff88c7b9195  movss   xmm2, cs:dword_7FF88CA57BA4
+0x7ff88c7b919d  movss   xmm1, cs:dword_7FF88CACAC7C
+0x7ff88c7b91a5  lea     rcx, [rsp+0B68h+var_460]
+0x7ff88c7b91ad  call    sub_7FF88C6306F0
+0x7ff88c7b91b2  mov     rax, [rax]
+0x7ff88c7b91b5  mov     [rsp+0B68h+var_440], rax
+0x7ff88c7b91bd  mov     rax, [rsp+0B68h+var_440]
+0x7ff88c7b91c5  mov     [rsp+0B68h+var_430], rax
+0x7ff88c7b91cd  mov     rax, [rsp+0B68h+var_8F0]
+0x7ff88c7b91d5  add     rax, 2Ch ; ','
+0x7ff88c7b91d9  mov     [rsp+0B68h+var_F0], rax
+0x7ff88c7b91e1  movss   xmm2, cs:dword_7FF88CA57BA4
+0x7ff88c7b91e9  movss   xmm1, cs:dword_7FF88CA57BA4
+0x7ff88c7b91f1  lea     rcx, [rsp+0B68h+var_458]
+0x7ff88c7b91f9  call    sub_7FF88C6306F0
+0x7ff88c7b91fe  mov     r8, rax
+0x7ff88c7b9201  lea     rdx, [rsp+0B68h+var_450]
+0x7ff88c7b9209  mov     rcx, [rsp+0B68h+var_F0]
+0x7ff88c7b9211  call    sub_7FF88C637480
+0x7ff88c7b9216  mov     rax, [rax]
+0x7ff88c7b9219  mov     [rsp+0B68h+var_448], rax
+0x7ff88c7b9221  mov     rax, [rsp+0B68h+var_448]
+0x7ff88c7b9229  mov     [rsp+0B68h+var_438], rax
+0x7ff88c7b9231  mov     byte ptr [rsp+0B68h+var_B48], 0
+0x7ff88c7b9236  mov     r9d, [rsp+0B68h+var_7DC]
+0x7ff88c7b923e  mov     r8, [rsp+0B68h+var_430]
+0x7ff88c7b9246  mov     rdx, [rsp+0B68h+var_438]
+0x7ff88c7b924e  mov     rcx, [rsp+0B68h+var_F8]
+0x7ff88c7b9256  call    sub_7FF88C89D7C0
+0x7ff88c7b925b  nop
+0x7ff88c7b925c  lea     rcx, unk_7FF88CE164C8
+0x7ff88c7b9263  call    sub_7FF88C635DC0
+0x7ff88c7b9268  mov     [rsp+0B68h+var_E8], rax
+0x7ff88c7b9270  mov     rax, [rsp+0B68h+var_8F0]
+0x7ff88c7b9278  movss   xmm0, dword ptr [rax+34h]
+0x7ff88c7b927d  subss   xmm0, cs:dword_7FF88CA57BA4
+0x7ff88c7b9285  subss   xmm0, [rsp+0B68h+var_774]
+0x7ff88c7b928e  movss   xmm2, cs:dword_7FF88CA57BA4
+0x7ff88c7b9296  movaps  xmm1, xmm0
+0x7ff88c7b9299  lea     rcx, [rsp+0B68h+var_428]
+0x7ff88c7b92a1  call    sub_7FF88C6306F0
+0x7ff88c7b92a6  mov     rax, [rax]
+0x7ff88c7b92a9  mov     [rsp+0B68h+var_408], rax
+0x7ff88c7b92b1  mov     rax, [rsp+0B68h+var_408]
+0x7ff88c7b92b9  mov     [rsp+0B68h+var_3F8], rax
+0x7ff88c7b92c1  mov     rax, [rsp+0B68h+var_8F0]
+0x7ff88c7b92c9  add     rax, 2Ch ; ','
+0x7ff88c7b92cd  mov     [rsp+0B68h+var_E0], rax
+0x7ff88c7b92d5  movss   xmm2, cs:dword_7FF88CA57BA4
+0x7ff88c7b92dd  movss   xmm1, [rsp+0B68h+var_774]

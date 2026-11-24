@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "2bbc42ff4d48",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\5443c23479fa.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\n \"maximum\": [\n  \"0x7ff88caded40\"\n ],\n \"neighbors\": {\n  \"0x7ff88caded40\": \"t_hitchance\\u0000\\u0000\\u0000\\u0000\\u0000mindamage\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000t_mindamage\\u0000\\u0000\\u0000\\u0000\\u0000t_reactiontime\\u0000\\u0000delay\\u0000\\u0000\\u0000t_delay\\u0000t_conditions\\u0000\\u0000\\u0000\\u0000triggerbot\\u0000\\u0000Low\\u0000Medium\\u0000\\u0000High\\u0000\\u0000\\u0000\\u0000Maximum\\u0000accuracyboost\\u0000\\u0000\\u0000accboost\\u0000\\u0000\\u0000\\u0000other\\u0000\\u0000\\u0000î \\u0000î¢\\u0000î¨\\u0000\\u0000\\u0000\\u0000\\u0000\\u0001\\u0000\\u0000\\u0000\\u0003\\u0000\\u0000\\u0000\\u0004\\u0000\\u0000\\u0000\\u0005\\u0000\\u0000\\u0000\\u0006\\u0000\\u0000\\u0000\\u0007\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\t\\u0000\\u0000\\u0000\\u0001\\u0000\\u0000\\u0000\\n\\u0000\\u0000\\u0000\\u0002\\u0000\\u0000\\u0000\\u0003\\u0000\\u0000\\u0000\\u0004\\u0000\\u0000\\u0000\\u0005\\u0000\\u0000\\u0000\\u0006\\u0000\\u0000\\u0000\\u0007\\u0000\\u0000\\u0000\"\n }\n}\n",
+    "stderr": ""
+  }
+}

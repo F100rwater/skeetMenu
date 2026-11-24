@@ -1,0 +1,130 @@
+
+************* Preparing the environment for Debugger Extensions Gallery repositories **************
+   ExtensionRepository : Implicit
+   UseExperimentalFeatureForNugetShare : true
+   AllowNugetExeUpdate : true
+   NonInteractiveNuget : true
+   AllowNugetMSCredentialProviderInstall : true
+   AllowParallelInitializationOfLocalRepositories : true
+
+   EnableRedirectToV8JsProvider : false
+
+   -- Configuring repositories
+      ----> Repository : LocalInstalled, Enabled: true
+      ----> Repository : UserExtensions, Enabled: true
+
+>>>>>>>>>>>>> Preparing the environment for Debugger Extensions Gallery repositories completed, duration 0.000 seconds
+
+************* Waiting for Debugger Extensions Gallery to Initialize **************
+
+>>>>>>>>>>>>> Waiting for Debugger Extensions Gallery to Initialize completed, duration 0.203 seconds
+   ----> Repository : UserExtensions, Enabled: true, Packages count: 0
+   ----> Repository : LocalInstalled, Enabled: true, Packages count: 29
+
+Microsoft (R) Windows Debugger Version 10.0.26100.6584 AMD64
+Copyright (c) Microsoft Corporation. All rights reserved.
+
+CommandLine: C:\work\gs_imgui\reconstructed\build\gs_ui.exe
+
+************* Path validation summary **************
+Response                         Time (ms)     Location
+Deferred                                       srv*
+Symbol search path is: srv*
+Executable search path is: 
+
++------------------------------------------------------------------------+
+| This target supports Hardware-enforced Stack Protection. A HW based    |
+| "Shadow Stack" may be available to assist in debugging and analysis.   |
+| See aka.ms/userhsp for more info.                                      |
+|                                                                        |
+| dps @ssp                                                               |
+|                                                                        |
++------------------------------------------------------------------------+
+
+ModLoad: 00007ff7`8d020000 00007ff7`8d061000   image00007ff7`8d020000
+ModLoad: 00007ff9`64550000 00007ff9`647bc000   ntdll.dll
+ModLoad: 00007ff9`64150000 00007ff9`6421b000   C:\WINDOWS\System32\KERNEL32.DLL
+ModLoad: 00007ff9`618b0000 00007ff9`61cb9000   C:\WINDOWS\System32\KERNELBASE.dll
+ModLoad: 00007ff9`63dc0000 00007ff9`63f9e000   C:\WINDOWS\System32\USER32.dll
+ModLoad: 00007ff9`5ed10000 00007ff9`5ef6f000   C:\WINDOWS\SYSTEM32\d3d11.dll
+ModLoad: 00007ff9`61880000 00007ff9`618a7000   C:\WINDOWS\System32\win32u.dll
+ModLoad: 00007ff9`5bef0000 00007ff9`5c36f000   C:\WINDOWS\SYSTEM32\D3DCOMPILER_47.dll
+ModLoad: 00007ff9`61e10000 00007ff9`61f5c000   C:\WINDOWS\System32\ucrtbase.dll
+ModLoad: 00007ff9`620a0000 00007ff9`62143000   C:\WINDOWS\System32\msvcp_win.dll
+ModLoad: 00007ff9`62380000 00007ff9`623ab000   C:\WINDOWS\System32\GDI32.dll
+ModLoad: 00007ff9`63990000 00007ff9`63aa8000   C:\WINDOWS\System32\RPCRT4.dll
+ModLoad: 00007ff9`61f70000 00007ff9`62099000   C:\WINDOWS\System32\gdi32full.dll
+ModLoad: 00007ff9`5ef80000 00007ff9`5f0c3000   C:\WINDOWS\SYSTEM32\dxgi.dll
+ModLoad: 00007ff9`60d20000 00007ff9`60d3b000   C:\WINDOWS\SYSTEM32\cryptsp.dll
+ModLoad: 00007ff9`61490000 00007ff9`614ee000   C:\WINDOWS\SYSTEM32\powrprof.dll
+ModLoad: 00007ff9`43510000 00007ff9`435ad000   C:\WINDOWS\SYSTEM32\MSVCP140.dll
+ModLoad: 00007ff9`43cf0000 00007ff9`43d1c000   C:\WINDOWS\SYSTEM32\VCRUNTIME140.dll
+ModLoad: 00007ff9`43800000 00007ff9`4380c000   C:\WINDOWS\SYSTEM32\VCRUNTIME140_1.dll
+ModLoad: 00007ff9`61470000 00007ff9`61485000   C:\WINDOWS\SYSTEM32\UMPDC.dll
+ModLoad: 00007ff9`63b40000 00007ff9`63b71000   C:\WINDOWS\System32\IMM32.DLL
+ModLoad: 00007ff9`5d800000 00007ff9`5d8aa000   C:\WINDOWS\system32\uxtheme.dll
+ModLoad: 00007ff9`634c0000 00007ff9`63865000   C:\WINDOWS\System32\combase.dll
+ModLoad: 00007ff9`63c50000 00007ff9`63dac000   C:\WINDOWS\System32\MSCTF.dll
+ModLoad: 00007ff9`63050000 00007ff9`630f9000   C:\WINDOWS\System32\msvcrt.dll
+ModLoad: 00007ff9`60350000 00007ff9`6036b000   C:\WINDOWS\SYSTEM32\kernel.appcore.dll
+ModLoad: 00007ff9`62150000 00007ff9`621fc000   C:\WINDOWS\System32\bcryptPrimitives.dll
+ModLoad: 00007ff9`64460000 00007ff9`64508000   C:\WINDOWS\System32\sechost.dll
+ModLoad: 00007ff9`633e0000 00007ff9`634ba000   C:\WINDOWS\System32\OLEAUT32.dll
+ModLoad: 00007ff9`301f0000 00007ff9`30336000   C:\WINDOWS\SYSTEM32\textinputframework.dll
+ModLoad: 00007ff9`5cb10000 00007ff9`5cc3d000   C:\WINDOWS\SYSTEM32\CoreMessaging.dll
+ModLoad: 00007ff9`5a8e0000 00007ff9`5abcd000   C:\WINDOWS\SYSTEM32\CoreUIComponents.dll
+ModLoad: 00007ff9`5a520000 00007ff9`5a68a000   C:\WINDOWS\SYSTEM32\wintypes.dll
+ModLoad: 00007ff9`63b80000 00007ff9`63c3c000   C:\WINDOWS\System32\advapi32.dll
+ModLoad: 00007ff9`60b50000 00007ff9`60b5c000   C:\WINDOWS\SYSTEM32\CRYPTBASE.DLL
+ModLoad: 00007ff9`5de00000 00007ff9`5de4a000   C:\WINDOWS\SYSTEM32\dxcore.dll
+ModLoad: 00007ff9`616f0000 00007ff9`6186e000   C:\WINDOWS\System32\CRYPT32.dll
+ModLoad: 00007ff9`5db80000 00007ff9`5db94000   C:\WINDOWS\SYSTEM32\resourcepolicyclient.dll
+ModLoad: 00007ff9`5afc0000 00007ff9`5b01f000   C:\WINDOWS\SYSTEM32\directxdatabasehelper.dll
+ModLoad: 00007ff9`61270000 00007ff9`612c2000   C:\WINDOWS\SYSTEM32\cfgmgr32.dll
+ModLoad: 00007ff9`59a50000 00007ff9`59b1a000   C:\WINDOWS\System32\DriverStore\FileRepository\nv_dispig.inf_amd64_cc526ccc3287f5cd\nvldumdx.dll
+ModLoad: 00007ff9`623d0000 00007ff9`62b80000   C:\WINDOWS\System32\SHELL32.dll
+ModLoad: 00007ff9`5a070000 00007ff9`5a07b000   C:\WINDOWS\SYSTEM32\VERSION.dll
+ModLoad: 00007ff9`60d90000 00007ff9`60da3000   C:\WINDOWS\SYSTEM32\msasn1.dll
+ModLoad: 00007ff9`593b0000 00007ff9`593eb000   C:\WINDOWS\SYSTEM32\cryptnet.dll
+ModLoad: 00007ff9`60c10000 00007ff9`60c80000   C:\WINDOWS\SYSTEM32\wldp.dll
+ModLoad: 00007ff9`59190000 00007ff9`5930b000   C:\WINDOWS\SYSTEM32\drvstore.dll
+ModLoad: 00007ff9`612d0000 00007ff9`612ff000   C:\WINDOWS\SYSTEM32\devobj.dll
+ModLoad: 00007ff9`61d80000 00007ff9`61e03000   C:\WINDOWS\System32\wintrust.dll
+ModLoad: 00007ff9`63020000 00007ff9`63040000   C:\WINDOWS\System32\imagehlp.dll
+ModLoad: 00007ff9`602b0000 00007ff9`602e9000   C:\WINDOWS\system32\rsaenh.dll
+ModLoad: 00007ff9`615d0000 00007ff9`615fa000   C:\WINDOWS\SYSTEM32\bcrypt.dll
+ModLoad: 00007ff9`525a0000 00007ff9`583ae000   C:\WINDOWS\System32\DriverStore\FileRepository\nv_dispig.inf_amd64_cc526ccc3287f5cd\nvgpucomp64.dll
+ModLoad: 00007ff9`63fb0000 00007ff9`64149000   C:\WINDOWS\System32\ole32.dll
+ModLoad: 00007ff9`4c7f0000 00007ff9`4c92b000   C:\WINDOWS\System32\DriverStore\FileRepository\nv_dispig.inf_amd64_cc526ccc3287f5cd\NvMemMapStoragex.dll
+ModLoad: 00007ff9`4db50000 00007ff9`4db86000   C:\WINDOWS\SYSTEM32\WINMM.dll
+ModLoad: 00007ff9`5f100000 00007ff9`5f9c0000   C:\WINDOWS\SYSTEM32\windows.storage.dll
+ModLoad: 00007ff9`62210000 00007ff9`62308000   C:\WINDOWS\System32\SHCORE.dll
+ModLoad: 00007ff9`62310000 00007ff9`62378000   C:\WINDOWS\System32\shlwapi.dll
+ModLoad: 00007ff9`456e0000 00007ff9`4ac85000   C:\WINDOWS\System32\DriverStore\FileRepository\nv_dispig.inf_amd64_cc526ccc3287f5cd\nvwgf2umx.dll
+ModLoad: 00007ff9`1c4a0000 00007ff9`1c604000   C:\WINDOWS\system32\nvspcap64.dll
+ModLoad: 00007ff9`61600000 00007ff9`61629000   C:\WINDOWS\SYSTEM32\profapi.dll
+ModLoad: 00007ff9`60480000 00007ff9`604b6000   C:\WINDOWS\SYSTEM32\ntmarta.dll
+ModLoad: 00007ff9`1f400000 00007ff9`1fb27000   C:\WINDOWS\System32\DriverStore\FileRepository\nv_dispig.inf_amd64_cc526ccc3287f5cd\nvppex.dll
+ModLoad: 00007ff9`5da00000 00007ff9`5da2e000   C:\WINDOWS\SYSTEM32\dwmapi.dll
+(3f74.80ec): Access violation - code c0000005 (first chance)
+First chance exceptions are reported before any exception handling.
+This exception may be expected and handled.
+*** WARNING: Unable to verify checksum for C:\work\gs_imgui\reconstructed\build\gs_ui.exe
+d3d11!CContext::TID3D11DeviceContext_SetShaderResources_<1,4>+0x139:
+00007ff9`5ee6c709 385004          cmp     byte ptr [rax+4],dl ds:feeefeee`feeefef2=??
+0:000> sxe -c "kb; q" av
+0:000> g
+(3f74.80ec): Access violation - code c0000005 (!!! second chance !!!)
+d3d11!CContext::TID3D11DeviceContext_SetShaderResources_<1,4>+0x139:
+00007ff9`5ee6c709 385004          cmp     byte ptr [rax+4],dl ds:feeefeee`feeefef2=??
+0:000> NatVis script unloaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\atlmfc.natvis'
+NatVis script unloaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\ObjectiveC.natvis'
+NatVis script unloaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\concurrency.natvis'
+NatVis script unloaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\cpp_rest.natvis'
+NatVis script unloaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\stl.natvis'
+NatVis script unloaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\Windows.Data.Json.natvis'
+NatVis script unloaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\Windows.Devices.Geolocation.natvis'
+NatVis script unloaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\Windows.Devices.Sensors.natvis'
+NatVis script unloaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\Windows.Media.natvis'
+NatVis script unloaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\windows.natvis'
+NatVis script unloaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\winrt.natvis'

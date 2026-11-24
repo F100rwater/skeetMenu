@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "c5fb5a695857",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\76e7ba34636e.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\n \"decompile_len\": 29542,\n \"disasm\": [\n  \"0x7FF88C7B7D20  call    sub_7FF88C7B36C0\",\n  \"0x7FF88C7B7D25  nop\",\n  \"0x7FF88C7B7D26  call    sub_7FF88C6689B0\",\n  \"0x7FF88C7B7D2B  movzx   eax, byte ptr [rax+14h]\",\n  \"0x7FF88C7B7D2F  test    eax, eax\",\n  \"0x7FF88C7B7D31  jz      short loc_7FF88C7B7D90\",\n  \"0x7FF88C7B7D33  call    sub_7FF88C6689B0\",\n  \"0x7FF88C7B7D38  movzx   eax, byte ptr [rax+15h]\",\n  \"0x7FF88C7B7D3C  test    eax, eax\",\n  \"0x7FF88C7B7D3E  jz      short loc_7FF88C7B7D55\",\n  \"0x7FF88C7B7D40  call    sub_7FF88C6689B0\",\n  \"0x7FF88C7B7D45  movss   xmm0, dword ptr [rax+10h]\",\n  \"0x7FF88C7B7D4A  movss   [rsp+0B68h+var_228], xmm0\",\n  \"0x7FF88C7B7D53  jmp     short loc_7FF88C7B7D68\",\n  \"0x7FF88C7B7D55  call    sub_7FF88C6689B0\",\n  \"0x7FF88C7B7D5A  movss   xmm0, dword ptr [rax+0Ch]\",\n  \"0x7FF88C7B7D5F  movss   [rsp+0B68h+var_228], xmm0\",\n  \"0x7FF88C7B7D68  cvttss2si eax, [rsp+0B68h+var_228]\",\n  \"0x7FF88C7B7D71  cvtsi2ss xmm0, eax\",\n  \"0x7FF88C7B7D75  mov     rax, [rsp+0B68h+var_B18]\",\n  \"0x7FF88C7B7D7A  movss   xmm1, dword ptr [rax+54h]\",\n  \"0x7FF88C7B7D7F  addss   xmm1, xmm0\",\n  \"0x7FF88C7B7D83  movaps  xmm0, xmm1\",\n  \"0x7FF88C7B7D86  mov     rax, [rsp+0B68h+var_B18]\",\n  \"0x7FF88C7B7D8B  movss   dword ptr [rax+54h], xmm0\",\n  \"0x7FF88C7B7D90  movss   xmm0, [rsp+0B68h+arg_18]\",\n  \"0x7FF88C7B7D99  ucomiss xmm0, cs:dword_7FF88CA69F60\",\n  \"0x7FF88C7B7DA0  jp      short loc_7FF88C7B7DA4\",\n  \"0x7FF88C7B7DA2  jz      short loc_7FF88C7B7DCC\",\n  \"0x7FF88C7B7DA4  cvttss2si eax, [rsp+0B68h+arg_18]\",\n  \"0x7FF88C7B7DAD  cvtsi2ss xmm0, eax\",\n  \"0x7FF88C7B7DB1  mov     rax, [rsp+0B68h+var_B18]\",\n  \"0x7FF88C7B7DB6  movss   xmm1, dword ptr [rax+50h]\",\n  \"0x7FF88C7B7DBB  addss   xmm1, xmm0\",\n  \"0x7FF88C7B7DBF  movaps  xmm0, xmm1\",\n  \"0x7FF88C7B7DC2  mov     rax, [rsp+0B68h+var_B18]\",\n  \"0x7FF88C7B7DC7  movss   dword ptr [rax+50h], xmm0\",\n  \"0x7FF88C7B7DCC  movss   xmm0, [rsp+0B68h+arg_20]\",\n  \"0x7FF88C7B7DD5  ucomiss xmm0, cs:dword_7FF88CA69F60\",\n  \"0x7FF88C7B7DDC  jp      short loc_7FF88C7B7DE0\",\n  \"0x7FF88C7B7DDE  jz      short loc_7FF88C7B7DFD\",\n  \"0x7FF88C7B7DE0  mov     rax, [rsp+0B68h+var_B18]\",\n  \"0x7FF88C7B7DE5  movss   xmm0, dword ptr [rax+54h]\",\n  \"0x7FF88C7B7DEA  addss   xmm0, [rsp+0B68h+arg_20]\",\n  \"0x7FF88C7B7DF3  mov     rax, [rsp+0B68h+var_B18]\",\n  \"0x7FF88C7B7DF8  movss   dword ptr [rax+54h], xmm0\",\n  \"0x7FF88C7B7DFD  mov     rax, [rsp+0B68h+var_B18]\",\n  \"0x7FF88C7B7E02  mov     byte ptr [rax+60h], 1\",\n  \"0x7FF88C7B7E06  lea     rcx, [rsp+0B68h+var_A20]\",\n  \"0x7FF88C7B7E0E  call    sub_7FF88C7F7560\",\n  \"0x7FF88C7B7E13  nop\",\n  \"0x7FF88C7B7E14  jmp     loc_7FF88C7B8367\",\n  \"0x7FF88C7B7E19  cmp     [rsp+0B68h+var_A40], 0\"\n ]\n}\n",
+    "stderr": ""
+  }
+}

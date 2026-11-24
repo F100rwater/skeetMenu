@@ -1,0 +1,27 @@
+
+/sessions/trusting-gallant-babbage/mnt/gs_imgui/gs (1)_dump.dll:     file format pei-x86-64
+
+
+Disassembly of section .text:
+
+00007ff88c75d9d0 <.text+0x1dc9d0>:
+    7ff88c75d9d0:	48 89 4c 24 08       	mov    QWORD PTR [rsp+0x8],rcx
+    7ff88c75d9d5:	57                   	push   rdi
+    7ff88c75d9d6:	48 83 ec 30          	sub    rsp,0x30
+    7ff88c75d9da:	48 8d 0d ab 1b 75 00 	lea    rcx,[rip+0x751bab]        # 0x7ff88ceaf58c
+    7ff88c75d9e1:	e8 ca 8d 22 00       	call   0x7ff88c9867b0
+    7ff88c75d9e6:	48 8b 4c 24 40       	mov    rcx,QWORD PTR [rsp+0x40]
+    7ff88c75d9eb:	e8 50 87 0b 00       	call   0x7ff88c816140
+    7ff88c75d9f0:	0f b6 c0             	movzx  eax,al
+    7ff88c75d9f3:	85 c0                	test   eax,eax
+    7ff88c75d9f5:	75 07                	jne    0x7ff88c75d9fe
+    7ff88c75d9f7:	c6 44 24 20 01       	mov    BYTE PTR [rsp+0x20],0x1
+    7ff88c75d9fc:	eb 05                	jmp    0x7ff88c75da03
+    7ff88c75d9fe:	c6 44 24 20 00       	mov    BYTE PTR [rsp+0x20],0x0
+    7ff88c75da03:	0f b6 54 24 20       	movzx  edx,BYTE PTR [rsp+0x20]
+    7ff88c75da08:	48 8b 4c 24 40       	mov    rcx,QWORD PTR [rsp+0x40]
+    7ff88c75da0d:	e8 de 88 0b 00       	call   0x7ff88c8162f0
+    7ff88c75da12:	90                   	nop
+    7ff88c75da13:	48 83 c4 30          	add    rsp,0x30
+    7ff88c75da17:	5f                   	pop    rdi
+    7ff88c75da18:	c3                   	ret    

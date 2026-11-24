@@ -1,0 +1,99 @@
+{
+  "database": {
+    "instance_id": "79b50bee4a19",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\19bc19dbd2b0.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": {
+      "database": {
+        "input_file": "C:\\Users\\hj4kleet\\Downloads\\gs (1)_dump.dll",
+        "root_filename": "gs (1)_dump.dll",
+        "image_base": "0x7ff88c580000",
+        "min_ea": "0x7ff88c581000",
+        "max_ea": "0x7ff88cf65000",
+        "is_64bit": true
+      },
+      "function_count": 29641,
+      "segment_count": 8,
+      "segments": [
+        {
+          "name": ".text",
+          "start": "0x7ff88c581000",
+          "end": "0x7ff88ca52000",
+          "size": 5050368,
+          "perm": 5
+        },
+        {
+          "name": ".idata",
+          "start": "0x7ff88ca52000",
+          "end": "0x7ff88ca53070",
+          "size": 4208,
+          "perm": 6
+        },
+        {
+          "name": ".rdata",
+          "start": "0x7ff88ca53070",
+          "end": "0x7ff88cba2000",
+          "size": 1372048,
+          "perm": 6
+        },
+        {
+          "name": ".data",
+          "start": "0x7ff88cba2000",
+          "end": "0x7ff88ce57000",
+          "size": 2838528,
+          "perm": 6
+        },
+        {
+          "name": ".pdata",
+          "start": "0x7ff88ce57000",
+          "end": "0x7ff88cead000",
+          "size": 352256,
+          "perm": 4
+        },
+        {
+          "name": ".msvcjmc",
+          "start": "0x7ff88cead000",
+          "end": "0x7ff88ceb5000",
+          "size": 32768,
+          "perm": 6
+        },
+        {
+          "name": "minATL",
+          "start": "0x7ff88ceb5000",
+          "end": "0x7ff88ceb6000",
+          "size": 4096,
+          "perm": 4
+        },
+        {
+          "name": ".ZHu",
+          "start": "0x7ff88ceb6000",
+          "end": "0x7ff88cf65000",
+          "size": 716800,
+          "perm": 5
+        }
+      ],
+      "entries": [
+        {
+          "ordinal": 140705487423472,
+          "address": "0x7ff88c9887f0",
+          "name": "DllEntryPoint"
+        }
+      ],
+      "sentinel": {
+        "ok": true,
+        "address": "0x7ff88c581260",
+        "name": "sub_7FF88C581260",
+        "instruction_count": 26,
+        "pseudocode_length": 360
+      }
+    },
+    "stdout": "",
+    "stderr": ""
+  }
+}

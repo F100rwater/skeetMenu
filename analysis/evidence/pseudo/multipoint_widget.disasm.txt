@@ -1,0 +1,42 @@
+0x7ff88c82bc60  mov     ecx, 10h
+0x7ff88c82bc62  rep movsb
+0x7ff88c82bc64  lea     rax, [rsp+538h+var_118]
+0x7ff88c82bc6c  lea     rcx, [rsp+538h+var_150]
+0x7ff88c82bc74  mov     rdi, rax
+0x7ff88c82bc77  mov     rsi, rcx
+0x7ff88c82bc7a  mov     ecx, 10h
+0x7ff88c82bc7f  rep movsb
+0x7ff88c82bc81  mov     r8, [rsp+538h+var_C0]
+0x7ff88c82bc89  lea     rdx, [rsp+538h+var_118]
+0x7ff88c82bc91  mov     rcx, [rsp+538h+var_170]
+0x7ff88c82bc99  call    sub_7FF88C7F5370
+0x7ff88c82bc9e  mov     [rsp+538h+var_B8], rax
+0x7ff88c82bca6  mov     rax, [rsp+538h+var_B8]
+0x7ff88c82bcae  mov     [rsp+538h+var_B0], rax
+0x7ff88c82bcb6  mov     rax, [rsp+538h+var_B0]
+0x7ff88c82bcbe  mov     [rsp+538h+var_A8], rax
+0x7ff88c82bcc6  lea     rdx, aRageMultipoint_4; "rage_multipoint_hitbox"
+0x7ff88c82bccd  lea     rcx, [rsp+538h+var_3F0]
+0x7ff88c82bcd5  call    sub_7FF88C82C980
+0x7ff88c82bcda  mov     [rsp+538h+var_A0], rax
+0x7ff88c82bce2  mov     r8, [rsp+538h+var_A8]
+0x7ff88c82bcea  mov     rdx, [rsp+538h+var_A0]
+0x7ff88c82bcf2  lea     rcx, aMultiPointRage; "Multi-point##rage_multipoint_hitboxes"
+0x7ff88c82bcf9  call    sub_7FF88C7C5C10
+0x7ff88c82bcfe  nop
+0x7ff88c82bcff  lea     rcx, aIncreasesAimbo; "Increases aimbot accuracy by scanning m"...
+0x7ff88c82bd06  call    sub_7FF88C7BF2B0
+0x7ff88c82bd0b  call    sub_7FF88C7B3380
+0x7ff88c82bd10  add     rax, 40h ; '@'
+0x7ff88c82bd14  mov     [rsp+538h+var_98], rax
+0x7ff88c82bd1c  mov     rax, [rsp+538h+var_98]
+0x7ff88c82bd24  movss   xmm0, dword ptr [rax]
+0x7ff88c82bd28  addss   xmm0, cs:dword_7FF88CA69F88
+0x7ff88c82bd30  mov     rax, [rsp+538h+var_98]
+0x7ff88c82bd38  movss   dword ptr [rax], xmm0
+0x7ff88c82bd3c  lea     rdx, aRageMultiPoint_2; "rage_multi_point_scale"
+0x7ff88c82bd43  lea     rcx, [rsp+538h+var_420]
+0x7ff88c82bd4b  call    sub_7FF88C82C8A0
+0x7ff88c82bd50  xorps   xmm0, xmm0
+0x7ff88c82bd53  movss   [rsp+538h+var_4F8], xmm0
+0x7ff88c82bd59  mov     [rsp+538h+var_500], 0

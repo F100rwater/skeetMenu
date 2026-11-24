@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "6dacad90d9e4",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\9b7977d01a6c.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "[\n {\n  \"from\": \"0x7ff88c7b082f\",\n  \"func\": \"0x7ff88c7b0020\",\n  \"name\": \"sub_7FF88C7B0020\"\n },\n {\n  \"from\": \"0x7ff88c7b84df\",\n  \"func\": \"0x7ff88c7b76d0\",\n  \"name\": \"sub_7FF88C7B76D0\"\n },\n {\n  \"from\": \"0x7ff88c7bd973\",\n  \"func\": \"0x7ff88c7bb3f0\",\n  \"name\": \"sub_7FF88C7BB3F0\"\n },\n {\n  \"from\": \"0x7ff88c7c6ced\",\n  \"func\": \"0x7ff88c7c6100\",\n  \"name\": \"sub_7FF88C7C6100\"\n },\n {\n  \"from\": \"0x7ff88c7c84c3\",\n  \"func\": \"0x7ff88c7c6100\",\n  \"name\": \"sub_7FF88C7C6100\"\n },\n {\n  \"from\": \"0x7ff88c7c968f\",\n  \"func\": \"0x7ff88c7c8cd0\",\n  \"name\": \"sub_7FF88C7C8CD0\"\n },\n {\n  \"from\": \"0x7ff88c7c9cbe\",\n  \"func\": \"0x7ff88c7c9930\",\n  \"name\": \"sub_7FF88C7C9930\"\n },\n {\n  \"from\": \"0x7ff88c7cbd45\",\n  \"func\": \"0x7ff88c7cb900\",\n  \"name\": \"sub_7FF88C7CB900\"\n },\n {\n  \"from\": \"0x7ff88c7cf5d9\",\n  \"func\": \"0x7ff88c7cd440\",\n  \"name\": \"sub_7FF88C7CD440\"\n },\n {\n  \"from\": \"0x7ff88c7d0c8f\",\n  \"func\": \"0x7ff88c7d0ad0\",\n  \"name\": \"sub_7FF88C7D0AD0\"\n },\n {\n  \"from\": \"0x7ff88c7d4198\",\n  \"func\": \"0x7ff88c7d3db0\",\n  \"name\": \"sub_7FF88C7D3DB0\"\n },\n {\n  \"from\": \"0x7ff88c7dcfac\",\n  \"func\": \"0x7ff88c7dcab0\",\n  \"name\": \"sub_7FF88C7DCAB0\"\n },\n {\n  \"from\": \"0x7ff88c80dfed\",\n  \"func\": \"0x7ff88c80d290\",\n  \"name\": \"sub_7FF88C80D290\"\n },\n {\n  \"from\": \"0x7ff88c8728f1\",\n  \"func\": \"0x7ff88c872440\",\n  \"name\": \"sub_7FF88C872440\"\n },\n {\n  \"from\": \"0x7ff88cf319f4\",\n  \"func\": null,\n  \"name\": null\n }\n]\n",
+    "stderr": ""
+  }
+}

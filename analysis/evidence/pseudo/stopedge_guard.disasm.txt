@@ -1,0 +1,49 @@
+0x7ff88c821f00  call    sub_7FF88C591570
+0x7ff88c821f02  nop
+0x7ff88c821f03  lea     rdx, [rsp+9BE8h+var_7B10]
+0x7ff88c821f0b  mov     rcx, [rsp+9BE8h+var_9A8]
+0x7ff88c821f13  call    sub_7FF88C593880
+0x7ff88c821f18  mov     [rsp+9BE8h+var_9A0], rax
+0x7ff88c821f20  xorps   xmm3, xmm3
+0x7ff88c821f23  mov     r8, [rsp+9BE8h+var_9B0]
+0x7ff88c821f2b  mov     rdx, [rsp+9BE8h+var_9A0]
+0x7ff88c821f33  lea     rcx, aEdgejumpKey; "edgejump_key"
+0x7ff88c821f3a  call    sub_7FF88C7C8CD0
+0x7ff88c821f3f  nop
+0x7ff88c821f40  lea     rcx, [rsp+9BE8h+var_7B10]
+0x7ff88c821f48  call    sub_7FF88C592D60
+0x7ff88c821f4d  nop
+0x7ff88c821f4e  lea     rcx, [rsp+9BE8h+var_7AE8]
+0x7ff88c821f56  call    sub_7FF88C592D60
+0x7ff88c821f5b  nop
+0x7ff88c821f5c  lea     rcx, aAutomaticallyJ; "Automatically jumps before leaving the "...
+0x7ff88c821f63  call    sub_7FF88C7BF2B0
+0x7ff88c821f68  nop
+0x7ff88c821f69  mov     rax, [rsp+9BE8h+arg_0]
+0x7ff88c821f71  mov     rax, [rax]
+0x7ff88c821f74  mov     rax, [rax]
+0x7ff88c821f77  mov     [rsp+9BE8h+var_998], rax
+0x7ff88c821f7f  lea     rdx, aMiscStopEdge_0; "misc_stop_edge"
+0x7ff88c821f86  lea     rcx, [rsp+9BE8h+var_7AC0]
+0x7ff88c821f8e  call    sub_7FF88C591570
+0x7ff88c821f93  nop
+0x7ff88c821f94  lea     rdx, [rsp+9BE8h+var_7AC0]
+0x7ff88c821f9c  mov     rcx, [rsp+9BE8h+var_998]
+0x7ff88c821fa4  call    sub_7FF88C5938C0
+0x7ff88c821fa9  movss   xmm3, cs:dword_7FF88CA771C0
+0x7ff88c821fb1  xor     r8d, r8d
+0x7ff88c821fb4  mov     rdx, rax
+0x7ff88c821fb7  lea     rcx, aStopAtEdge; "Stop at edge"
+0x7ff88c821fbe  call    sub_7FF88C7BE890
+0x7ff88c821fc3  nop
+0x7ff88c821fc4  lea     rcx, [rsp+9BE8h+var_7AC0]
+0x7ff88c821fcc  call    sub_7FF88C592D60
+0x7ff88c821fd1  nop
+0x7ff88c821fd2  mov     rax, [rsp+9BE8h+arg_0]
+0x7ff88c821fda  mov     rax, [rax]
+0x7ff88c821fdd  mov     rax, [rax]
+0x7ff88c821fe0  add     rax, 50h ; 'P'
+0x7ff88c821fe4  mov     [rsp+9BE8h+var_990], rax
+0x7ff88c821fec  lea     rdx, aMiscStopedgeKe_1; "misc_stopedge_key_style"
+0x7ff88c821ff3  lea     rcx, [rsp+9BE8h+var_7A70]
+0x7ff88c821ffb  call    sub_7FF88C591570

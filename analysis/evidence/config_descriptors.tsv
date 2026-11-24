@@ -1,0 +1,340 @@
+index	tab	default_subtab	name	group	key	parent	values
+0	0	4294967295	Weapon profile	Weapon type	Rage_Weapon_Type	Rage_Weapon_Type	rage_active_weapon_cfg rage_active_weapon_cfg Global Auto Sniper SSG 08 AWP R8 Revolver Desert Eagle Pistol Zeus
+1	0	4294967295	Enabled	Aimbot	Enabled	Enabled	rage_enabled
+2	0	4294967295	Target hitboxes	Aimbot	##rage_target_hitboxes	Enabled	rage_target_hitbox Head Chest Stomach Arms Legs Feet
+3	0	4294967295	Multi-point	Aimbot	Multi-point##rage_multipoint_hitboxes	Enabled	rage_multipoint_hitbox Head Chest Stomach Arms Legs Feet
+4	0	4294967295	Multi-point scale	Aimbot	##rage_multipoint_scale	Enabled	rage_multi_point_scale %d%%
+5	0	4294967295	Minimum hit chance	Aimbot	Minimum hit chance	Enabled	hitchance hit chance hc ##rage_hitchance rage_hitchance %d%%
+6	0	4294967295	Minimum damage	Aimbot	Minimum damage	Enabled	mindmg min damage md ##rage_mindmg rage_mindmg %d
+7	0	4294967295	Minimum hit chance override	Aimbot	Minimum hit chance override	Enabled	rage_hitchance_override
+8	0	4294967295	Hit chance override value	Aimbot	##rage_hc_override	Minimum hit chance override	rage_hitchance_override_val %d%%
+9	0	4294967295	Minimum damage override	Aimbot	Minimum damage override	Minimum hit chance override	rage_mindamage_override
+10	0	4294967295	Damage override value	Aimbot	##rage_dmg_override	Minimum damage override	rage_mindamage_override_val %d
+11	0	4294967295	Force lethal shot	Aimbot	Force lethal shot	Minimum damage override	
+12	0	4294967295	Force shoot	Aimbot	Force shoot	Minimum damage override	rage_force_shoot
+13	0	4294967295	Prefer body aim	Aimbot	Prefer body aim	Force shoot	rage_prefer_body
+14	0	4294967295	Force body aim	Aimbot	Force body aim	Prefer body aim	baim bodyaim
+15	0	4294967295	Delay shot	Aimbot	Delay shot	Prefer body aim	rage_delay_shot
+16	0	4294967295	Shot delay	Aimbot	##rage_delay	Delay shot	rage_delay_shot_val %d
+17	0	4294967295	Quick stop	Aimbot	Quick stop	Delay shot	rage_quickstop
+18	0	4294967295	Auto scope	Aimbot	Auto scope	Quick stop	rage_autoscope
+19	0	4294967295	Accuracy boost	Other	Accuracy boost	Accuracy boost	 ##rage_accboost rage_accuracy_boost Off Low Medium High
+20	0	4294967295	Refine shot	Other	Refine shot	Refine shot	rage_refine_shot
+21	0	4294967295	Automatic fire	Other	Automatic fire	Refine shot	rage_auto_fire
+22	0	4294967295	Aim through walls	Other	Aim through walls	Automatic fire	rage_aim_walls
+23	0	4294967295	Silent aim	Other	Silent aim	Aim through walls	rage_silent_aim
+24	0	4294967295	Remove recoil	Other	Remove recoil	Silent aim	rage_remove_recoil
+25	0	4294967295	Remove spread	Other	Remove spread	Remove recoil	rage_remove_spread
+26	0	4294967295	Double tap	Other	Double tap	Remove spread	rage_double_tap dt doubletap
+27	0	4294967295	Double tap mode	Other	##rage_dt_mode	Double tap	rage_double_tap_mode Aimbot only Always
+28	0	4294967295	Extrapolation	Other	Extrapolation	Double tap	rage_extrapolation
+29	0	4294967295	Maximum extrapolation	Other	Maximum extrapolation	Extrapolation	 ##rage_extrapolation_ticks rage_extrapolation_ticks rage_extrapolation_ticks 
+30	0	4294967295	Quick peek assist	Other	Quick peek assist	Extrapolation	rage_quick_peek
+31	0	4294967295	Duck peek assist	Other	Duck peek assist	Quick peek assist	rage_duck_peek
+32	0	4294967295	Log missed shots	Other	Log missed shots	Duck peek assist	rage_log_missed
+33	0	4294967295	Maximum FOV	Other	Maximum FOV	Log missed shots	 ##rage_maxfov rage_fov %d°
+34	0	4294967295	Matchmaking restrictions	Other	Matchmaking restrictions	Log missed shots	rage_matchmaking_restrictions
+35	0	4294967295	Limiters	Other	##rage_limiters	Matchmaking restrictions	
+36	1	4294967295	Enabled	Anti-aimbot angles	Enabled	Enabled	aa_enabled
+37	1	4294967295	Pitch	Anti-aimbot angles	Pitch	Enabled	 ##aa_pitch aa_pitch Off Default Up Down Minimal Zero
+38	1	4294967295	Yaw	Anti-aimbot angles	Yaw	Enabled	 ##aa_yaw aa_yaw_base Off Local view At targets Backwards Spin
+39	1	4294967295	Yaw offset	Anti-aimbot angles	##aa_yaw_offset	Enabled	aa_yaw_offset %d°
+40	1	4294967295	Yaw auto adjust	Anti-aimbot angles	Yaw auto adjust	Enabled	 ##aa_yaw_auto aa_yaw_auto Off On
+41	1	4294967295	Freestanding	Anti-aimbot angles	Freestanding	Enabled	aa_freestanding
+42	1	4294967295	Mouse override	Anti-aimbot angles	Mouse override	Freestanding	aa_mouse_override
+43	1	4294967295	Manual yaw (left / right)	Anti-aimbot angles	Manual yaw (left / right)	Mouse override	
+44	1	4294967295	Manual yaw (forward)	Anti-aimbot angles	Manual yaw (forward)	Mouse override	
+45	1	4294967295	Disablers	Anti-aimbot angles	Disablers	Mouse override	 ##aa_disablers aa_disablers On shot On peek Slow motion In air Crouching Freeze time
+46	1	4294967295	Jitter	Modifiers	Jitter	Jitter	aa_jitter
+47	1	4294967295	Jitter mode	Modifiers	##aa_jitter_mode	Jitter	aa_jitter_mode Off Center Edge Random Offset
+48	1	4294967295	Jitter range	Modifiers	##aa_jitter_range	Jitter	aa_jitter_range %d°
+49	1	4294967295	Jitter disablers	Modifiers	Jitter disablers	Jitter	 ##aa_jitter_disablers aa_jitter_disablers Freestanding Mouse override On shot On peek In air
+50	1	4294967295	Override pitch on jitter	Modifiers	Override pitch on jitter	Jitter	aa_jitter_override_pitch
+51	1	4294967295	Spin	Modifiers	Spin	Override pitch on jitter	aa_spin
+52	1	4294967295	Spin speed	Modifiers	Spin speed	Spin	 ##aa_spin_speed aa_spin_speed %d°
+53	1	4294967295	Override pitch on spin	Modifiers	Override pitch on spin	Spin	aa_spin_override_pitch
+54	1	4294967295	Leg movement	Other#AA	Leg movement	Leg movement	 ##aa_leg_movement aa_leg_movement Default Always slide Never slide
+55	1	4294967295	Remove breathing animation	Other#AA	Remove breathing animation	Remove breathing animation	aa_remove_breathing
+56	1	4294967295	Fast weapon animations	Other#AA	Fast weapon animations	Remove breathing animation	aa_cancel_switch
+57	2	4294967295	Enabled	Aimbot#Legit	Enabled	Enabled	enabled
+58	2	4294967295	Maximum FOV	Aimbot#Legit	Maximum FOV	Enabled	maxfov maxfov %.1f°
+59	2	4294967295	Speed	Aimbot#Legit	Speed	Enabled	speed speed %.2f
+60	2	4294967295	Speed (in attack)	Aimbot#Legit	Speed (in attack)	Enabled	speedatk speedatk %.2f
+61	2	4294967295	Speed scale - FOV	Aimbot#Legit	Speed scale - FOV	Enabled	speedscale speedscale %d%%
+62	2	4294967295	Reaction time	Aimbot#Legit	Reaction time	Enabled	reactiontime reactiontime %dms
+63	2	4294967295	Maximum lock-on time	Aimbot#Legit	Maximum lock-on time	Enabled	max_lockontime max_lockontime max_lockontime 
+64	2	4294967295	Recoil compensation	Aimbot#Legit	Recoil compensation	Enabled	
+65	2	4294967295	Quick stop	Aimbot#Legit	Quick stop	Enabled	quickstop
+66	2	4294967295	Aim conditions	Aimbot#Legit	Aim conditions	Quick stop	conditions conditions - In air Crouching Moving
+67	2	4294967295	Target switch delay	Aimbot#Legit	Target switch delay	Quick stop	switch_delay switch_delay %dms
+68	2	4294967295	Enabled	Triggerbot	Enabled	Enabled	enabled
+69	2	4294967295	Minimum hit chance	Triggerbot	Minimum hit chance	Enabled	t_hitchance hitchance %d%% hitchance hit chance hc
+70	2	4294967295	Minimum damage	Triggerbot	Minimum damage	Enabled	t_mindamage mindamage %d mindmg min damage md
+71	2	4294967295	Reaction time	Triggerbot	Reaction time	Enabled	t_reactiontime reactiontime %dms
+72	2	4294967295	Delay	Triggerbot	Delay	Enabled	t_delay delay %dms
+73	2	4294967295	Burst fire	Triggerbot	Burst fire	Enabled	burst
+74	2	4294967295	Shoot conditions	Triggerbot	Shoot conditions	Burst fire	t_conditions conditions - In air Crouching Moving
+75	2	4294967295	Accuracy boost	Other#Legit	Accuracy boost	Accuracy boost	accboost accuracyboost Off Low Medium High Maximum
+76	2	4294967295	Standalone recoil compensation	Other#Legit	Standalone recoil compensation	Standalone recoil compensation	stand_recoilcomp
+77	3	0	Enabled	Enemy ESP	Enabled	Enabled	vis_enemy_enabled  ESP keybind hotkey
+78	3	0	Bounding box	Enemy ESP	Bounding box	Enabled	vis_enemy_bbox
+79	3	0	Health bar	Enemy ESP	Health bar	Bounding box	vis_enemy_hpbar
+80	3	0	Enemy hpbar style	Enemy ESP	##vis_enemy_hpbar_style	Health bar	vis_enemy_hpbar_style Default Static Gradient
+81	3	0	Name	Enemy ESP	Name	Health bar	vis_enemy_name
+82	3	0	Avatar	Enemy ESP	Avatar	Name	vis_enemy_avatar
+83	3	0	Flags	Enemy ESP	Flags	Avatar	vis_enemy_flags
+84	3	0	Enemy flags style	Enemy ESP	##vis_enemy_flags_style	Flags	Money Kevlar / Helmet Scoped Flashed Reloading Vulnerable Slowed down Defusing
+85	3	0	Skeleton	Enemy ESP	Skeleton	Flags	vis_enemy_skeleton
+86	3	0	Weapon	Enemy ESP	Weapon	Skeleton	vis_enemy_weapon
+87	3	0	Grenade inventory	Enemy ESP	Grenade inventory	Weapon	vis_enemy_grenade_inv
+88	3	0	Ammo	Enemy ESP	Ammo	Grenade inventory	vis_enemy_ammo
+89	3	0	Enemy ammo style	Enemy ESP	##vis_enemy_ammo_style	Ammo	vis_enemy_ammo_style Text Bar
+90	3	0	Next shot	Enemy ESP	Next shot	Ammo	vis_enemy_nextshot
+91	3	0	Distance	Enemy ESP	Distance	Next shot	vis_enemy_distance
+92	3	0	Off-screen arrow	Enemy ESP	Off-screen arrow	Distance	vis_enemy_oof
+93	3	0	Off-screen arrow size	Enemy ESP	##oof_size	Off-screen arrow	oofsize %dpx
+94	3	0	Off-screen arrow radius	Enemy ESP	##oof_radius	Off-screen arrow	oofradius %d%%
+95	3	0	Visualize aimbot	Enemy ESP	Visualize aimbot	Off-screen arrow	vis_enemy_visaimbot
+96	3	0	Bullet tracers	Enemy ESP	Bullet tracers	Visualize aimbot	vis_enemy_tracers
+97	3	0	Player	Enemy models	Player	Player	chams material transparency
+98	3	0	Enemy chams material	Enemy models	##vis_enemy_chams_material	Player	Flat Glow Ghost Textured Metallic Overlay Latex Wireframe Pearlescent Glass Gold Character Generic
+99	3	0	Player through walls	Enemy models	Player through walls	Player	chams invisible xqz ignorez
+100	3	0	Enemy chams material invis	Enemy models	##vis_enemy_chams_material_invis	Player through walls	Flat Glow Ghost Textured Metallic Overlay Latex Wireframe Pearlescent Glass Gold Character Generic
+101	3	0	Glow	Enemy models	Glow	Player through walls	vis_enemy_glow
+102	3	0	Shadow	Enemy models	Shadow	Glow	vis_enemy_shadow
+103	3	0	Enemy shadow material	Enemy models	##vis_enemy_shadow_material	Shadow	vis_enemy_shadow_style Flat Glow Ghost Textured Metallic Overlay Latex Wireframe Pearlescent Glass Gold Character Generic
+104	3	0	Shadow through walls	Enemy models	Shadow through walls	Shadow	vis_enemy_shadow_ignorez
+105	3	0	On shot	Enemy models	On shot	Shadow through walls	vis_enemy_onshot
+106	3	0	Enemy onshot material	Enemy models	##vis_enemy_onshot_material	On shot	vis_enemy_onshot_style Flat Glow Ghost Textured Metallic Overlay Latex Wireframe Pearlescent Glass Gold Character Generic
+107	3	0	Fade time	Enemy models	Fade time	On shot	vis_enemy_onshot_fade %.1fs
+108	3	0	Ragdolls	Enemy models	Ragdolls	On shot	vis_enemy_ragdolls Flat Glow Ghost Textured Metallic Overlay Latex Wireframe Pearlescent Glass Gold Character Generic
+109	3	1	Enabled	Teammate ESP	Enabled	Enabled	vis_team_enabled
+110	3	1	Bounding box	Teammate ESP	Bounding box	Enabled	vis_team_bbox
+111	3	1	Health bar	Teammate ESP	Health bar	Bounding box	vis_team_hpbar
+112	3	1	Team hpbar style	Teammate ESP	##vis_team_hpbar_style	Health bar	vis_team_hpbar_style Default Static Gradient
+113	3	1	Name	Teammate ESP	Name	Health bar	vis_team_name
+114	3	1	Avatar	Teammate ESP	Avatar	Name	vis_team_avatar
+115	3	1	Flags	Teammate ESP	Flags	Avatar	vis_team_flags
+116	3	1	Team flags style	Teammate ESP	##vis_team_flags_style	Flags	Money Kevlar / Helmet Scoped Flashed Reloading Vulnerable Slowed down Defusing
+117	3	1	Skeleton	Teammate ESP	Skeleton	Flags	vis_team_skeleton
+118	3	1	Weapon	Teammate ESP	Weapon	Skeleton	vis_team_weapon
+119	3	1	Grenade inventory	Teammate ESP	Grenade inventory	Weapon	vis_team_grenade_inv
+120	3	1	Ammo	Teammate ESP	Ammo	Grenade inventory	vis_team_ammo
+121	3	1	Team ammo style	Teammate ESP	##vis_team_ammo_style	Ammo	vis_team_ammo_style Text Bar
+122	3	1	Next shot	Teammate ESP	Next shot	Ammo	vis_team_nextshot
+123	3	1	Distance	Teammate ESP	Distance	Next shot	vis_team_distance
+124	3	1	Bullet tracers	Teammate ESP	Bullet tracers	Distance	vis_team_tracers
+125	3	1	Player	Teammate models	Player	Player	vis_team_model_player chams material transparency
+126	3	1	Team chams material	Teammate models	##vis_team_chams_material	Player	vis_team_chams_material Flat Glow Ghost Textured Metallic Overlay Latex Wireframe Pearlescent Glass Gold Character Generic
+127	3	1	Player through walls	Teammate models	Player through walls	Player	vis_team_model_xqz chams invisible xqz ignorez
+128	3	1	Team chams material invis	Teammate models	##vis_team_chams_material_invis	Player through walls	vis_team_chams_material_invis Flat Glow Ghost Textured Metallic Overlay Latex Wireframe Pearlescent Glass Gold Character Generic
+129	3	1	Glow	Teammate models	Glow	Player through walls	vis_team_glow
+130	3	1	Player	Local player model	Player	Player	vis_local_model_player chams material transparency
+131	3	1	Local chams material	Local player model	##vis_local_chams_material	Player	Flat Glow Ghost Textured Metallic Overlay Latex Wireframe Pearlescent Glass Gold Character Generic
+132	3	1	Glow	Local player model	Glow	Player	vis_local_glow
+133	3	1	Inner glow	Local player model	Inner glow	Glow	vis_local_inner_glow
+134	3	1	Weapon	Local player model	Weapon	Inner glow	vis_local_weapon
+135	3	1	Weapon chams material	Local player model	##vis_weapon_chams_material	Weapon	Flat Glow Ghost Textured Metallic Overlay Latex Wireframe Pearlescent Glass Gold Character Generic
+136	3	1	Gloves	Local player model	Gloves	Weapon	vis_local_gloves
+137	3	1	Arms	Local player model	Arms	Gloves	vis_local_arms
+138	3	1	Arms chams material	Local player model	##vis_arms_chams_material	Arms	Flat Glow Ghost Textured Metallic Overlay Latex Wireframe Pearlescent Glass Gold Character Generic
+139	3	1	Local player transparency	Local player model	Local player transparency	Arms	 ## vis_local_transparency_mode Scoped Always Never
+140	3	1	Local player transparency amount	Local player model	##vis_local_transparency	Arms	vis_local_transparency %d%%
+141	3	2	Dropped weapons	Entity ESP	Dropped weapons	Dropped weapons	vis_dropped_weapons
+142	3	2	Dropped weapons elements	Entity ESP	##vis_dropped_weapons_elements	Dropped weapons	vis_dropped_weapons_elements Icon Name Ammo Distance
+143	3	2	Bomb	Entity ESP	Bomb	Dropped weapons	vis_bomb_esp
+144	3	2	Bomb elements	Entity ESP	##vis_bomb_elements	Bomb	vis_bomb_elements Icon Text Progress bar Time remaining Damage Distance Glow
+145	3	2	Bomb indicator	Entity ESP	Bomb indicator	Bomb	vis_bomb_indicator
+146	3	2	Defuse indicator	Entity ESP	Defuse indicator	Bomb indicator	vis_defuse_indicator
+147	3	2	Hostage	Entity ESP	Hostage	Defuse indicator	vis_hostage
+148	3	2	Hostage rescue indicator	Entity ESP	Hostage rescue indicator	Hostage	vis_hostage_rescue
+149	3	2	Grenades	Grenade ESP	Grenades	Grenades	vis_nades_in_air
+150	3	2	Grenade elements	Grenade ESP	##vis_grenade_elements	Grenades	Icon Text Damage Progress bar Time remaining Distance Glow
+151	3	2	Grenade trajectory	Grenade ESP	Grenade trajectory	Grenades	vis_grenade_trajectory
+152	3	2	Grenade proximity warnings	Grenade ESP	Grenade proximity warnings	Grenade trajectory	vis_nades_in_air_proximity
+153	3	2	Smoke grenade radius	Grenade ESP	Smoke grenade radius	Grenade proximity warnings	vis_smoke_radius
+154	3	2	Molotov radius	Grenade ESP	Molotov radius	Smoke grenade radius	vis_molotov_radius molly fire inferno area range
+155	3	2	Colorize molotovs	Grenade ESP	Colorize molotovs	Molotov radius	vis_colorize_molotovs
+156	3	2	Apply visuals in main menu	World effects	Apply visuals in main menu	Apply visuals in main menu	vis_apply_mainmenu
+157	3	2	Removals	World effects	Removals	Apply visuals in main menu	 ##vis_removals vis_removals Scope Local overhead Team overhead Smoke Flashbang overlay Legs Visual recoil Crosshair Skybox fog 3D skybox Decals
+158	3	2	Bullet impacts	World effects	Bullet impacts	Apply visuals in main menu	vis_bullet_impacts
+159	3	2	Bullet tracers	World effects	Bullet tracers	Bullet impacts	vis_world_tracers
+160	3	2	Tracer duration	World effects	Tracer duration	Bullet tracers	vis_tracers_duration %.1fs
+161	3	2	World hit markers	World effects	World hit markers	Bullet tracers	vis_world_hitmarkers
+162	3	2	Night mode	World effects	Night mode	World hit markers	vis_night_mode
+163	3	2	Override sky	World effects	Override sky	Night mode	visuals_skybox_changer skybox sun cloud changer
+164	3	2	Skybox selection	World effects	##skybox	Override sky	skybox_selected
+165	3	2	Override lighting	World effects	Override lighting	Override sky	visuals_light_modulation
+166	3	2	Light intensity	World effects	Light intensity	Override lighting	visuals_light_intensity %.2f
+167	3	2	Override fog	World effects	Override fog	Override lighting	visuals_fog_enabled
+168	3	2	Fog start	World effects	Fog start	Override fog	visuals_fog_start %.0f
+169	3	2	Fog end	World effects	Fog end	Override fog	visuals_fog_end %.0f
+170	3	2	Fog falloff	World effects	Fog falloff	Override fog	visuals_fog_falloff %.1f
+171	3	2	Fog strength	World effects	Fog strength	Override fog	visuals_fog_strength %.1f
+172	3	2	Colorize explosions	World effects	Colorize explosions	Override fog	vis_colorize_explosions
+173	3	2	Colorize weapon particles	World effects	Colorize weapon particles	Colorize explosions	vis_colorize_particles
+174	3	3	Force third person	View	Force third person	Force third person	visuals_thirdperson
+175	3	3	Third person distance	View	##tp_dist	Force third person	visuals_thirdperson_dist %.0fin
+176	3	3	Third person hull	View	##tp_hull	Force third person	visuals_thirdperson_hull hull %.0f
+177	3	3	Override FOV	View	Override FOV	Force third person	vis_override_fov
+178	3	3	FOV value	View	##ov_fov	Override FOV	vis_override_fov_val %d°
+179	3	3	Override aspect ratio	View	Override aspect ratio	Override FOV	vis_override_aspect
+180	3	3	Aspect ratio	View	##ov_aspect	Override aspect ratio	vis_override_aspect_val %.2f
+181	3	3	Override scoped FOV	View	Override scoped FOV	Override aspect ratio	vis_override_scoped_fov
+182	3	3	Scoped FOV 1x	View	##scoped_fov1	Override scoped FOV	vis_scoped_fov_1 %d%%
+183	3	3	Scoped FOV 2x	View	##scoped_fov2	Override scoped FOV	vis_scoped_fov_2 %d%%
+184	3	3	Instant scope	View	Instant scope	Override scoped FOV	vis_instant_scope
+185	3	3	Visual recoil adjustment	View	Visual recoil adjustment	Instant scope	 ##vis_recoil_adjust vis_recoil_adjust - Aim punch View punch Both
+186	3	3	Override viewmodel FOV	View	Override viewmodel FOV	Instant scope	vis_vm_fov
+187	3	3	Viewmodel FOV	View	##vm_fov	Override viewmodel FOV	vis_vm_fov_val %d°
+188	3	3	Override viewmodel angles	View	Override viewmodel angles	Override viewmodel FOV	vis_vm_angles
+189	3	3	Viewmodel pitch	View	##vm_x	Override viewmodel angles	vis_vm_x %d.0°
+190	3	3	Viewmodel yaw	View	##vm_y	Override viewmodel angles	vis_vm_y %d.0°
+191	3	3	Viewmodel roll	View	##vm_z	Override viewmodel angles	vis_vm_z %d.0°
+192	3	3	Override viewmodel position	View	Override viewmodel position	Override viewmodel angles	vis_vm_position
+193	3	3	Vm pos x	View	##vm_pos_x	Override viewmodel position	vis_vm_pos_x %.1f
+194	3	3	Vm pos y	View	##vm_pos_y	Override viewmodel position	vis_vm_pos_y %.1f
+195	3	3	Vm pos z	View	##vm_pos_z	Override viewmodel position	vis_vm_pos_z %.1f
+196	3	3	Unlock spectator camera	View	Unlock spectator camera	Override viewmodel position	vis_unlock_spec
+197	3	3	Free look	View	Free look	Unlock spectator camera	vis_free_look
+198	3	3	Free cam	View	Free cam	Free look	free camera freecam
+199	3	3	Watermark	HUD	Watermark	Watermark	misc_watermark gamesense fps delay server velocity time
+200	3	3	Watermark items	HUD	##hud_watermark_items	Watermark	Logo Active config FPS Frametime CPU GHz GPU Server Speed Time Delay
+201	3	3	Indicators	HUD	Indicators	Watermark	dt baim minimum damage hit chance safe point fake duck delay kills ##hud_indicators hud_indicators Minimum damage override Minimum hit chance override Force body aim Safe point Fake duck Anti-untrusted Double tap Delay between kills
+202	3	3	Spectators	HUD	Spectators	Watermark	hud_spectators
+203	3	3	Scope overlay	HUD	Scope overlay	Spectators	hud_scope_overlay
+204	3	3	Show viewmodel while scoped	HUD	Show viewmodel while scoped	Scope overlay	hud_vm_scoped
+205	3	3	Show crosshair while scoped	HUD	Show crosshair while scoped	Show viewmodel while scoped	hud_crosshair_scoped
+206	3	3	Inaccuracy overlay	HUD	Inaccuracy overlay	Show crosshair while scoped	hud_inaccuracy
+207	3	3	Recoil overlay	HUD	Recoil overlay	Inaccuracy overlay	hud_recoil_overlay
+208	3	3	Penetration crosshair	HUD	Penetration crosshair	Recoil overlay	hud_pen_crosshair
+209	3	3	Force crosshair	HUD	Force crosshair	Penetration crosshair	hud_force_crosshair
+210	3	3	Persistent kill feed	HUD	Persistent kill feed	Force crosshair	hud_persistent_killfeed
+211	3	3	Hide teammate assists	HUD	Hide teammate assists	Persistent kill feed	hud_hide_assists
+212	3	3	Hit marker	HUD	Hit marker	Hide teammate assists	hud_hitmarker
+213	3	3	Radar	HUD	Radar	Hit marker	hud_radar
+214	3	3	Scoreboard equipment	HUD	Scoreboard equipment	Radar	hud_scoreboard_equipment
+215	3	3	Scoreboard money	HUD	Scoreboard money	Scoreboard equipment	hud_scoreboard_money
+216	4	4294967295	Prevent AFK kick	Miscellaneous	Prevent AFK kick	Prevent AFK kick	misc_afk_kick
+217	4	4294967295	New round alert	Miscellaneous	New round alert	Prevent AFK kick	misc_new_round_alert taskbar flash windows focus window
+218	4	4294967295	New round alert mode	Miscellaneous	##new_round_alert_mode	New round alert	misc_new_round_alert_mode Flash windows Focus window
+219	4	4294967295	Unlock loadout	Miscellaneous	Unlock loadout	New round alert	misc_unlock_loadout
+220	4	4294967295	Disable profanity filter	Miscellaneous	Disable profanity filter	Unlock loadout	misc_disable_profanity
+221	4	4294967295	Panorama UI extensions	Miscellaneous	Panorama UI extensions	Disable profanity filter	misc_panorama_ext
+222	4	4294967295	Straight throw	Miscellaneous	Straight throw	Panorama UI extensions	misc_straight_throw
+223	4	4294967295	Knifebot	Miscellaneous	Knifebot	Straight throw	misc_Knifebot
+224	4	4294967295	Knifebot mode	Miscellaneous	##knifebot_mode	Knifebot	misc_knifebot_mode Swing Full stab
+225	4	4294967295	Knifebot FOV	Miscellaneous	###knifebot_fov	Knifebot	misc_knifebot_fov %d°
+226	4	4294967295	Zeusbot	Miscellaneous	Zeusbot	Knifebot	misc_zeusbot
+227	4	4294967295	Zeusbot FOV	Miscellaneous	###zeusbot_fov	Zeusbot	misc_zeusbot_fov %d°
+228	4	4294967295	Drop after	Miscellaneous	Drop after	Zeusbot	misc_zeusbot_drop
+229	4	4294967295	Blockbot	Miscellaneous	Blockbot	Drop after	misc_blockbot
+230	4	4294967295	Automatic weapons	Miscellaneous	Automatic weapons	Blockbot	misc_autowep
+231	4	4294967295	Automatic weapon delay	Miscellaneous	###autowep_delay	Automatic weapons	misc_autowep_delay %dms
+232	4	4294967295	Quick switch	Miscellaneous	Quick switch	Automatic weapons	misc_quick_switch
+233	4	4294967295	Quick plant	Miscellaneous	Quick plant	Quick switch	misc_quick_plant
+234	4	4294967295	Last second objective	Miscellaneous	Last second objective	Quick plant	misc_last_sec_obj
+235	4	4294967295	Super toss	Miscellaneous	Super toss	Last second objective	misc_super_toss
+236	4	4294967295	Automatic grenade release	Miscellaneous	Automatic grenade release	Super toss	misc_grenade_release
+237	4	4294967295	Grenade release damage	Miscellaneous	###grenade_release_dmg	Automatic grenade release	misc_grenade_release_damage %dHP
+238	4	4294967295	Switch knife viewmodel side	Miscellaneous	Switch knife viewmodel side	Automatic grenade release	misc_knife_side
+239	4	4294967295	Hit sound	Miscellaneous	Hit sound	Switch knife viewmodel side	misc_hit_sound
+240	4	4294967295	Hit sound type	Miscellaneous	##hit_sound_type	Hit sound	misc_hit_sound_type Default Skeet Ding ESX
+241	4	4294967295	Hit sound volume	Miscellaneous	###hit_sound_vol	Hit sound	misc_hit_sound_vol %d%%
+242	4	4294967295	Headshot sound	Miscellaneous	Headshot sound	Hit sound	misc_hs_sound
+243	4	4294967295	Headshot sound type	Miscellaneous	##hs_sound_type	Headshot sound	misc_hs_sound_type Default Skeet Ding ESX
+244	4	4294967295	Headshot sound volume	Miscellaneous	###hs_sound_vol	Headshot sound	misc_hs_sound_vol %d%%
+245	4	4294967295	Kill sound	Miscellaneous	Kill sound	Headshot sound	misc_kill_sound
+246	4	4294967295	Kill sound type	Miscellaneous	##kill_sound_type	Kill sound	misc_kill_sound_type Default Skeet Ding ESX
+247	4	4294967295	Kill sound volume	Miscellaneous	###kill_sound_vol	Kill sound	misc_kill_sound_vol %d%%
+248	4	4294967295	Auto buy	Miscellaneous	Auto buy	Kill sound	misc_auto_buy autobuy buybot
+249	4	4294967295	Auto buy primary weapon	Miscellaneous	##autobuy_primary	Auto buy	misc_autobuy_primary AWP AK-47 / M4A4 AK-47 / M4A1-S SG 553 / AUG
+250	4	4294967295	Auto buy secondary weapon	Miscellaneous	##autobuy_secondary	Auto buy	misc_autobuy_secondary R8 Revolver Desert Eagle USP-S / Glock-18
+251	4	4294967295	Auto buy utility	Miscellaneous	##autobuy_util	Auto buy	misc_autobuy_util Kevlar Helmet Zeus x27 Defuse Kit Flashbang HE Grenade Smoke Molotov
+252	4	4294967295	Clan tag spammer	Miscellaneous	Clan tag spammer	Auto buy	misc_clantag
+253	4	4294967295	Log damage dealt	Miscellaneous	Log damage dealt	Clan tag spammer	misc_log_dam
+254	4	4294967295	Log damage taken	Miscellaneous	Log damage taken	Log damage dealt	misc_log_dam_taken
+255	4	4294967295	Log misses	Miscellaneous	Log misses	Log damage taken	misc_log_miss
+256	4	4294967295	Log weapon purchases	Miscellaneous	Log weapon purchases	Log misses	misc_log_wep
+257	4	4294967295	Log votes	Miscellaneous	Log votes	Log weapon purchases	misc_log_votes
+258	4	4294967295	Draw logs	Miscellaneous	Draw logs	Log votes	misc_draw_logs
+259	4	4294967295	Bunny hop	Movement	Bunny hop	Bunny hop	bhop bhop bunnyhop auto jump
+260	4	4294967295	Air strafe	Movement	Air strafe	Bunny hop	air_starfe autostrafe airstrafe
+261	4	4294967295	Air strafe mode	Movement	##strafermode	Air strafe	strafermode_sel Viewangles Movement keys
+262	4	4294967295	Avoid collisions	Movement	Avoid collisions	Air strafe	misc_avoid_collisions
+263	4	4294967295	Sub-tick air strafe	Movement	Sub-tick air strafe	Avoid collisions	misc_test_strafer subtick strafer
+264	4	4294967295	Jump bug	Movement	Jump bug	Sub-tick air strafe	misc_jump_bug
+265	4	4294967295	No fall damage	Movement	No fall damage	Jump bug	no fall
+266	4	4294967295	No land inaccuracy	Movement	No land inaccuracy	No fall damage	misc_no_land_inaccuracy
+267	4	4294967295	Crouch in air	Movement	Crouch in air	No land inaccuracy	misc_crouch_in_air
+268	4	4294967295	Air duck	Movement	Air duck	Crouch in air	misc_air_duck
+269	4	4294967295	Ramp boost	Movement	Ramp boost	Air duck	misc_ramp_boost
+270	4	4294967295	Jump at edge	Movement	Jump at edge	Ramp boost	edgejump
+271	4	4294967295	Stop at edge	Movement	Stop at edge	Jump at edge	misc_stop_edge
+272	4	4294967295	Easy strafe	Movement	Easy strafe	Stop at edge	ez_strafe snap tap socd
+273	4	4294967295	Fast walk	Movement	Fast walk	Easy strafe	fwalk
+274	4	4294967295	Slow walk	Movement	Slow walk	Fast walk	misc_slowwalk
+275	4	4294967295	Slow walk speed	Movement	###slowwalk_speed	Slow walk	misc_slowwalk_speed %.0f%%
+276	4	4294967295	Fast ladder	Movement	Fast ladder	Slow walk	misc_fast_ladder
+277	4	4294967295	Standalone quick stop	Movement	Standalone quick stop	Fast ladder	stand_quick_stop
+278	4	4294967295	Slow motion	Movement	Slow motion	Standalone quick stop	misc_slow_motion
+279	4	4294967295	Slow motion speed	Movement	###slow_motion_val	Slow motion	misc_slow_motion_val %d%%
+280	4	4294967295	Auto-accept matchmaking	Matchmaking	Auto-accept matchmaking	Auto-accept matchmaking	misc_auto_accept
+281	4	4294967295	Matchmaking accept mode	Matchmaking	##mm_accept_mode	Auto-accept matchmaking	misc_auto_accept_mode Instant Delayed
+282	4	4294967295	Override matchmaking region	Matchmaking	Override matchmaking region	Auto-accept matchmaking	misc_mm_region
+283	4	4294967295	Matchmaking region	Matchmaking	##mm_region	Override matchmaking region	misc_mm_region_sel - US East US West EU West EU North Asia Australia
+284	4	4294967295	Reveal matchmaking ranks	Matchmaking	Reveal matchmaking ranks	Override matchmaking region	misc_rev_comp
+285	5	4294967295	Player model	Model customization	Player model	Player model	agent agents custom models model changer
+286	5	4294967295	Gloves	Model customization	Gloves	Player model	
+287	5	4294967295	Glove model	Model customization	##glove_sel	Gloves	
+288	5	4294967295	Glove paint kit	Model customization	##glove_paint	Gloves	
+289	5	4294967295	Quality	Model customization	Quality	Gloves	 ##glove_quality %d%%
+290	5	4294967295	Seed	Model customization	Seed	Gloves	 ##glove_seed %d
+291	5	4294967295	Knife	Model customization	Knife	Gloves	
+292	5	4294967295	Knife model	Model customization	##knife_sel	Knife	
+293	5	4294967295	Apply skins to picked up weapons	Settings##skins	Apply skins to picked up weapons	Apply skins to picked up weapons	sc_apply_pickup
+294	5	4294967295	Shared skin changer	Settings##skins	Shared skin changer	Apply skins to picked up weapons	 ##sc_shared sc_shared Off On
+295	5	4294967295	Enabled	Weapon skin	Enabled	Enabled	
+296	5	4294967295	StatTrak	Weapon skin	StatTrak	Enabled	
+297	5	4294967295	StatTrak kills	Weapon skin	##sc_st_kills	StatTrak	%d kills
+298	5	4294967295	Quality	Weapon skin	Quality	StatTrak	 ##sc_quality sc_quality %d%%
+299	5	4294967295	Seed	Weapon skin	Seed	StatTrak	 ##sc_seed %d
+300	5	4294967295	Override skin colors	Weapon skin	Override skin colors	StatTrak	
+301	5	4294967295	Apply to both teams	Weapon skin	Apply to both teams	Override skin colors	sc_both_teams
+302	5	4294967295	Skin search and filters	Weapon skin	##skin_search	Enabled	sc_filter_weapon sc_sort_mode paint kit filter by weapon alphabetical rarity collection
+303	5	4294967295	Custom name tag	Weapon skin	##weapon_name	Apply to both teams	Custom name tag
+304	5	4294967295	Keychain	Weapon skin	Keychain	Apply to both teams	 ##sc_keychain
+305	5	4294967295	Stickers	Weapon skin	Stickers	Apply to both teams	
+306	6	4294967295	Player search	Players##pl_tab_left	##plr_search	##plr_search	Search...
+307	6	4294967295	Reset all	Players##pl_tab_left	Reset all	Reset all	
+308	6	4294967295	Override player name	Adjustments##pl_tab	Override player name	Override player name	 ##plr_override_name plr_override_name Custom player name
+309	6	4294967295	Add to whitelist	Adjustments##pl_tab	Add to whitelist	Add to whitelist	
+310	6	4294967295	High priority	Adjustments##pl_tab	High priority	Add to whitelist	
+311	6	4294967295	Disable visuals	Adjustments##pl_tab	Disable visuals	High priority	
+312	6	4294967295	Disable model rendering	Adjustments##pl_tab	Disable model rendering	Disable visuals	
+313	6	4294967295	Prefer body aim	Adjustments##pl_tab	Prefer body aim	Disable model rendering	
+314	6	4294967295	Override hitbox selection	Adjustments##pl_tab	Override hitbox selection	Prefer body aim	
+315	6	4294967295	Player hitboxes	Adjustments##pl_tab	##player_hitboxes	Override hitbox selection	Head Neck Chest Stomach Pelvis Arms Legs Feet
+316	6	4294967295	Disable force remove spread	Adjustments##pl_tab	Disable force remove spread	Override hitbox selection	plr_disablespread
+317	6	4294967295	Steal player name	Actions##pl_tab	Steal player name	Steal player name	
+318	6	4294967295	Vote kick	Actions##pl_tab	Vote kick	Vote kick	
+319	7	4294967295	Config name	Presets	##config_name	##config_name	config_name
+320	7	4294967295	Load	Presets	Load	Load	
+321	7	4294967295	Save	Presets	Save	Save	
+322	7	4294967295	Delete	Presets	Delete	Delete	
+323	7	4294967295	Reset	Presets	Reset	Reset	
+324	7	4294967295	Import from clipboard	Presets	Import from clipboard	Import from clipboard	
+325	7	4294967295	Export to clipboard	Presets	Export to clipboard	Export to clipboard	
+326	7	4294967295	Menu key	Settings##cfg	Menu key	Menu key	
+327	7	4294967295	Menu color	Settings##cfg	Menu color	Menu color	
+328	7	4294967295	Menu animation speed	Settings##cfg	Menu animation speed	Menu animation speed	Off %d%%
+329	7	4294967295	Menu confirmations	Settings##cfg	Menu confirmations	Menu confirmations	menu_confirmations
+330	7	4294967295	DPI scale	Settings##cfg	DPI scale	Menu confirmations	dpi size scaling font ##menu_dpi Automatic 100% 125% 150% 175% 200% 250%
+331	7	4294967295	Anti-untrusted	Settings##cfg	Anti-untrusted	Menu confirmations	 ##anti_untrusted anti_untrusted_mode Automatic On Off
+332	7	4294967295	Streamer mode	Settings##cfg	Streamer mode	Menu confirmations	streamer_mode
+333	7	4294967295	3D Dimension	Settings##cfg	3D Dimension	Streamer mode	3d menu world menu dimensions
+334	8	4294967295	Load / unload script	Lua scripts##lua_tab	Unload	Load	Load
+335	8	4294967295	Refresh	Other##lua_tab	Refresh	Refresh	
+336	8	4294967295	Open file	Other##lua_tab	Open file	Open file	
+337	0	4294967295	Max kills per round	Other	##rage_limiters	Matchmaking restrictions	limit kills restrictions
+338	0	4294967295	Delay between kills	Other	##rage_limiters	Matchmaking restrictions	kill delay timer seconds

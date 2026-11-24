@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "c69402082378",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\1f88dfef4e0c.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\"strings\": {\"Anti-aim\": [\"0x7ff88cade090\"], \"Legit\": [\"0x7ff88cade09c\"], \"Visuals\": [\"0x7ff88cade0a8\"], \"Skins\": [\"0x7ff88cade0b8\"], \"Players\": [\"0x7ff88cade0c0\"]}, \"rows\": [{\"text\": \"Anti-aim\", \"string_ea\": \"0x7ff88cade090\", \"xrefs\": [{\"insn\": \"0x7ff88c85b380\", \"func\": \"0x7ff88c85b320\", \"func_name\": \"sub_7FF88C85B320\", \"type\": 1}]}, {\"text\": \"Legit\", \"string_ea\": \"0x7ff88cade09c\", \"xrefs\": [{\"insn\": \"0x7ff88c85b38c\", \"func\": \"0x7ff88c85b320\", \"func_name\": \"sub_7FF88C85B320\", \"type\": 1}]}, {\"text\": \"Visuals\", \"string_ea\": \"0x7ff88cade0a8\", \"xrefs\": [{\"insn\": \"0x7ff88c85b398\", \"func\": \"0x7ff88c85b320\", \"func_name\": \"sub_7FF88C85B320\", \"type\": 1}]}, {\"text\": \"Skins\", \"string_ea\": \"0x7ff88cade0b8\", \"xrefs\": [{\"insn\": \"0x7ff88c85b3b0\", \"func\": \"0x7ff88c85b320\", \"func_name\": \"sub_7FF88C85B320\", \"type\": 1}]}, {\"text\": \"Players\", \"string_ea\": \"0x7ff88cade0c0\", \"xrefs\": [{\"insn\": \"0x7ff88c85b3bc\", \"func\": \"0x7ff88c85b320\", \"func_name\": \"sub_7FF88C85B320\", \"type\": 1}]}]}\n",
+    "stderr": ""
+  }
+}

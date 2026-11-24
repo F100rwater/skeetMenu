@@ -1,0 +1,27 @@
+{
+  "database": {
+    "instance_id": "851b80d54905",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\3bee32a6973e.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\n \"imports\": {\n  \"SetCursor\": [\n   {\n    \"from\": \"0x7ff88c7562b4\",\n    \"func\": \"0x7ff88c755f80\",\n    \"func_name\": \"sub_7FF88C755F80\",\n    \"text\": \"call    cs:__imp_SetCursor; USER32\"\n   },\n   {\n    \"from\": \"0x7ff88c7562b4\",\n    \"func\": \"0x7ff88c755f80\",\n    \"func_name\": \"sub_7FF88C755F80\",\n    \"text\": \"call    cs:__imp_SetCursor; USER32\"\n   },\n   {\n    \"from\": \"0x7ff88c986415\",\n    \"func\": \"0x7ff88c986415\",\n    \"func_name\": \"SetCursor\",\n    \"text\": \"jmp     cs:__imp_SetCursor; USER32\"\n   }\n  ],\n  \"LoadCursorW\": [\n   {\n    \"from\": \"0x7ff88c756290\",\n    \"func\": \"0x7ff88c755f80\",\n    \"func_name\": \"sub_7FF88C755F80\",\n    \"text\": \"call    cs:__imp_LoadCursorW; USER32\"\n   },\n   {\n    \"from\": \"0x7ff88c756290\",\n    \"func\": \"0x7ff88c755f80\",\n    \"func_name\": \"sub_7FF88C755F80\",\n    \"text\": \"call    cs:__imp_LoadCursorW; USER32\"\n   },\n   {\n    \"from\": \"0x7ff88c986427\",\n    \"func\": \"0x7ff88c986427\",\n    \"func_name\": \"LoadCursorW\",\n    \"text\": \"jmp     cs:__imp_LoadCursorW; USER32\"\n   }\n  ],\n  \"GetCursorPos\": [\n   {\n    \"from\": \"0x7ff88c7b2f60\",\n    \"func\": \"0x7ff88c7b2ee0\",\n    \"func_name\": \"sub_7FF88C7B2EE0\",\n    \"text\": \"call    cs:__imp_GetCursorPos; USER32\"\n   },\n   {\n    \"from\": \"0x7ff88c7b2f60\",\n    \"func\": \"0x7ff88c7b2ee0\",\n    \"func_name\": \"sub_7FF88C7B2EE0\",\n    \"text\": \"call    cs:__imp_GetCursorPos; USER32\"\n   },\n   {\n    \"from\": \"0x7ff88c98645d\",\n    \"func\": \"0x7ff88c98645d\",\n    \"func_name\": \"GetCursorPos\",\n    \"text\": \"jmp     cs:__imp_GetCursorPos; USER32\"\n   }\n  ],\n  \"ScreenToClient\": [\n   {\n    \"from\": \"0x7ff88c7b2fa8\",\n    \"func\": \"0x7ff88c7b2ee0\",\n    \"func_name\": \"sub_7FF88C7B2EE0\",\n    \"text\": \"call    cs:__imp_ScreenToClient; USER32\"\n   },\n   {\n    \"from\": \"0x7ff88c7b2fa8\",\n    \"func\": \"0x7ff88c7b2ee0\",\n    \"func_name\": \"sub_7FF88C7B2EE0\",\n    \"text\": \"call    cs:__imp_ScreenToClient; USER32\"\n   },\n   {\n    \"from\": \"0x7ff88c986463\",\n    \"func\": \"0x7ff88c986463\",\n    \"func_name\": \"ScreenToClient\",\n    \"text\": \"jmp     cs:__imp_ScreenToClient; USER32\"\n   }\n  ]\n },\n \"string_cursor\": [\n  {\n   \"from\": \"0x7ff88cb20518\",\n   \"func\": null,\n   \"func_name\": null,\n   \"text\": \"dq offset aCursor\"\n  }\n ],\n \"decompiled\": [\n  {\n   \"ea\": \"0x7ff88c755f80\",\n   \"name\": \"sub_7FF88C755F80\",\n   \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\cursor_7FF88C755F80.c\"\n  },\n  {\n   \"ea\": \"0x7ff88c7b2ee0\",\n   \"name\": \"sub_7FF88C7B2EE0\",\n   \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\cursor_7FF88C7B2EE0.c\"\n  },\n  {\n   \"ea\": \"0x7ff88c986415\",\n   \"name\": \"SetCursor\",\n   \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\cursor_7FF88C986415.c\"\n  },\n  {\n   \"ea\": \"0x7ff88c986427\",\n   \"name\": \"LoadCursorW\",\n   \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\cursor_7FF88C986427.c\"\n  },\n  {\n   \"ea\": \"0x7ff88c98645d\",\n   \"name\": \"GetCursorPos\",\n   \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\cursor_7FF88C98645D.c\"\n  },\n  {\n   \"ea\": \"0x7ff88c986463\",\n   \"name\": \"ScreenToClient\",\n   \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\cursor_7FF88C986463.c\"\n  }\n ]\n}\n",
+    "stderr": ""
+  },
+  "isolation": {
+    "source": "C:\\work\\gs_imgui\\gs (1)_dump.dll.i64",
+    "opened": "C:\\Users\\hj4kleet\\AppData\\Local\\Temp\\ida-re-gs (1)_dump.dll-00jdbvaf\\gs (1)_dump.dll.i64",
+    "copied": [
+      "C:\\work\\gs_imgui\\gs (1)_dump.dll.i64"
+    ],
+    "ignored": [],
+    "master_unchanged": true,
+    "saved": false,
+    "kept_copy": false
+  }
+}

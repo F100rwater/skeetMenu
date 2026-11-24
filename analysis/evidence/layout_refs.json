@@ -1,0 +1,27 @@
+{
+  "database": {
+    "instance_id": "c0afddf217f3",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\8af67cc5fc27.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\n \"0x7ff88c7c1880\": {\n  \"name\": \"sub_7FF88C7C1880\",\n  \"decompiled\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\resize_7FF88C7C1880.c\",\n  \"xrefs\": [\n   {\n    \"from\": \"0x7ff88cf31aa8\",\n    \"func\": null,\n    \"func_name\": null,\n    \"text\": \"RUNTIME_FUNCTION <rva sub_7FF88C7C1880, rva byte_7FF88C7C287E, \\\\\"\n   }\n  ]\n },\n \"0x7ff88c8199a0\": {\n  \"name\": \"sub_7FF88C8199A0\",\n  \"decompiled\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\resize_7FF88C8199A0.c\",\n  \"xrefs\": [\n   {\n    \"from\": \"0x7ff88c80e7a0\",\n    \"func\": \"0x7ff88c80d290\",\n    \"func_name\": \"sub_7FF88C80D290\",\n    \"text\": \"call    sub_7FF88C8199A0\"\n   },\n   {\n    \"from\": \"0x7ff88cf362e4\",\n    \"func\": null,\n    \"func_name\": null,\n    \"text\": \"RUNTIME_FUNCTION <rva sub_7FF88C8199A0, rva algn_7FF88C819C4C, \\\\\"\n   }\n  ]\n },\n \"0x7ff88c8a2af0\": {\n  \"name\": \"sub_7FF88C8A2AF0\",\n  \"decompiled\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\resize_7FF88C8A2AF0.c\",\n  \"xrefs\": [\n   {\n    \"from\": \"0x7ff88c80dc5b\",\n    \"func\": \"0x7ff88c80d290\",\n    \"func_name\": \"sub_7FF88C80D290\",\n    \"text\": \"call    sub_7FF88C8A2AF0\"\n   },\n   {\n    \"from\": \"0x7ff88cf3c7e8\",\n    \"func\": null,\n    \"func_name\": null,\n    \"text\": \"RUNTIME_FUNCTION <rva sub_7FF88C8A2AF0, rva algn_7FF88C8A30D1, \\\\\"\n   }\n  ]\n }\n}\n",
+    "stderr": ""
+  },
+  "isolation": {
+    "source": "C:\\work\\gs_imgui\\gs (1)_dump.dll.i64",
+    "opened": "C:\\Users\\hj4kleet\\AppData\\Local\\Temp\\ida-re-gs (1)_dump.dll-cfsz4bpm\\gs (1)_dump.dll.i64",
+    "copied": [
+      "C:\\work\\gs_imgui\\gs (1)_dump.dll.i64"
+    ],
+    "ignored": [],
+    "master_unchanged": true,
+    "saved": false,
+    "kept_copy": false
+  }
+}

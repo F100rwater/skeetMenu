@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "cf34f31c2557",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\b1d754c17fc7.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\n \"0x7FF88CA69F88\": {\n  \"hex\": \"000040400000a040\",\n  \"int32\": 1077936128,\n  \"float32\": 3.0,\n  \"float32_next\": 5.0\n },\n \"0x7FF88CA69F8C\": {\n  \"hex\": \"0000a04000002041\",\n  \"int32\": 1084227584,\n  \"float32\": 5.0,\n  \"float32_next\": 10.0\n },\n \"0x7FF88CA69F90\": {\n  \"hex\": \"0000204100004041\",\n  \"int32\": 1092616192,\n  \"float32\": 10.0,\n  \"float32_next\": 12.0\n },\n \"0x7FF88CA69FA0\": {\n  \"hex\": \"0000c84200001643\",\n  \"int32\": 1120403456,\n  \"float32\": 100.0,\n  \"float32_next\": 150.0\n },\n \"0x7FF88CA69FA4\": {\n  \"hex\": \"0000164300803b45\",\n  \"int32\": 1125515264,\n  \"float32\": 150.0,\n  \"float32_next\": 3000.0\n },\n \"0x7FF88CA69FA8\": {\n  \"hex\": \"00803b45000080bf\",\n  \"int32\": 1161527296,\n  \"float32\": 3000.0,\n  \"float32_next\": -1.0\n },\n \"0x7FF88CA69FAC\": {\n  \"hex\": \"000080bf7669735f\",\n  \"int32\": -1082130432,\n  \"float32\": -1.0,\n  \"float32_next\": 1.7539679966143185e+19\n },\n \"0x7FF88CA69FB0\": {\n  \"hex\": \"7669735f62756c6c\",\n  \"int32\": 1601399158,\n  \"float32\": 1.7539679966143185e+19,\n  \"float32_next\": 1.1434432723538698e+27\n },\n \"0x7FF88CA57BA4\": {\n  \"hex\": \"0000803f0000005f\",\n  \"int32\": 1065353216,\n  \"float32\": 1.0,\n  \"float32_next\": 9.223372036854776e+18\n },\n \"0x7FF88CA771A8\": {\n  \"hex\": \"0000c04000000041\",\n  \"int32\": 1086324736,\n  \"float32\": 6.0,\n  \"float32_next\": 8.0\n },\n \"0x7FF88CA771AC\": {\n  \"hex\": \"0000004100006041\",\n  \"int32\": 1090519040,\n  \"float32\": 8.0,\n  \"float32_next\": 14.0\n },\n \"0x7FF88CA771C0\": {\n  \"hex\": \"0000a0410000c041\",\n  \"int32\": 1101004800,\n  \"float32\": 20.0,\n  \"float32_next\": 24.0\n },\n \"0x7FF88CA8E6CC\": {\n  \"hex\": \"000000c0433a5c50\",\n  \"int32\": -1073741824,\n  \"float32\": -2.0,\n  \"float32_next\": 14779223040.0\n },\n \"0x7FF88CA8E6D0\": {\n  \"hex\": \"433a5c50726f6772\",\n  \"int32\": 1348221507,\n  \"float32\": 14779223040.0,\n  \"float32_next\": 4.584049048607167e+30\n },\n \"0x7FF88CA9016C\": {\n  \"hex\": \"000016440000af44\",\n  \"int32\": 1142292480,\n  \"float32\": 600.0,\n  \"float32_next\": 1400.0\n }\n}\n",
+    "stderr": ""
+  }
+}

@@ -1,0 +1,48 @@
+7FF88C7B84F0: mov     [rsp+0B68h+var_8F0], rax
+7FF88C7B84F1: mov     rax, [rsp+0B68h+var_8F0]
+7FF88C7B84F9: mov     rcx, [rsp+0B68h+var_B10]
+7FF88C7B84FE: mov     [rax+58h], rcx
+7FF88C7B8502: mov     rax, [rsp+0B68h+var_8F0]
+7FF88C7B850A: mov     rcx, [rsp+0B68h+var_8F0]
+7FF88C7B8512: movss   xmm0, dword ptr [rax+2Ch]
+7FF88C7B8517: addss   xmm0, dword ptr [rcx+34h]
+7FF88C7B851C: cvtsi2ss xmm1, [rsp+0B68h+var_910]
+7FF88C7B8525: comiss  xmm1, xmm0
+7FF88C7B8528: ja      short loc_7FF88C7B8595
+7FF88C7B852A: cvtsi2ss xmm0, [rsp+0B68h+var_908]
+7FF88C7B8533: mov     rax, [rsp+0B68h+var_8F0]
+7FF88C7B853B: movss   xmm1, dword ptr [rax+2Ch]
+7FF88C7B8540: comiss  xmm1, xmm0
+7FF88C7B8543: ja      short loc_7FF88C7B8595
+7FF88C7B8545: mov     rax, [rsp+0B68h+var_8F0]
+7FF88C7B854D: mov     rcx, [rsp+0B68h+var_8F0]
+7FF88C7B8555: movss   xmm0, dword ptr [rax+30h]
+7FF88C7B855A: addss   xmm0, dword ptr [rcx+38h]
+7FF88C7B855F: cvtsi2ss xmm1, [rsp+0B68h+var_90C]
+7FF88C7B8568: comiss  xmm1, xmm0
+7FF88C7B856B: ja      short loc_7FF88C7B8595
+7FF88C7B856D: cvtsi2ss xmm0, [rsp+0B68h+var_904]
+7FF88C7B8576: mov     rax, [rsp+0B68h+var_8F0]
+7FF88C7B857E: movss   xmm1, dword ptr [rax+30h]
+7FF88C7B8583: comiss  xmm1, xmm0
+7FF88C7B8586: ja      short loc_7FF88C7B8595
+7FF88C7B8588: mov     [rsp+0B68h+var_1D8], 0
+7FF88C7B8593: jmp     short loc_7FF88C7B85A0
+7FF88C7B8595: mov     [rsp+0B68h+var_1D8], 1
+7FF88C7B85A0: movzx   eax, byte ptr [rsp+0B68h+var_1D8]
+7FF88C7B85A8: mov     [rsp+0B68h+var_8E8], al
+7FF88C7B85AF: movzx   eax, [rsp+0B68h+var_8E8]
+7FF88C7B85B7: test    eax, eax
+7FF88C7B85B9: jz      loc_7FF88C7B8669
+7FF88C7B85BF: mov     [rsp+0B68h+var_8D0], 0
+7FF88C7B85CA: mov     [rsp+0B68h+var_8CC], 0
+7FF88C7B85D5: mov     [rsp+0B68h+var_8C8], 0
+7FF88C7B85E0: mov     [rsp+0B68h+var_8C4], 0
+7FF88C7B85EB: lea     rcx, unk_7FF88CE164C8
+7FF88C7B85F2: call    sub_7FF88C635DC0
+7FF88C7B85F7: mov     [rsp+0B68h+var_1D0], rax
+7FF88C7B85FF: lea     rdx, [rsp+0B68h+var_8D0]
+7FF88C7B8607: mov     rcx, [rsp+0B68h+var_1D0]
+7FF88C7B860F: call    sub_7FF88C8A3D90
+7FF88C7B8614: mov     rax, [rsp+0B68h+var_B18]
+7FF88C7B8619: lea     rcx, [rsp+0B68h+var_8D0]

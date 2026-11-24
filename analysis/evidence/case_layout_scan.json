@@ -1,0 +1,71 @@
+{
+ "source": "C:\\work\\gs_imgui\\analysis\\evidence\\pseudo\\sub_7FF88C819DA0_full.c",
+ "cases": {
+  "0": {
+   "rect": [],
+   "scopes": []
+  },
+  "1": {
+   "rect": [],
+   "scopes": []
+  },
+  "2": {
+   "rect": [],
+   "scopes": []
+  },
+  "3": {
+   "rect": [],
+   "scopes": []
+  },
+  "4": {
+   "rect": [],
+   "scopes": []
+  },
+  "5": {
+   "rect": [
+    {
+     "line": 4466,
+     "text": "v684 = dword_7FF88CAE0220[*(int *)sub_7FF88C5D8BA0(v192 + 48, &v1133, &v1132)];"
+    }
+   ],
+   "scopes": []
+  },
+  "6": {
+   "rect": [
+    {
+     "line": 4558,
+     "text": "v1853 = v688 + 44;"
+    },
+    {
+     "line": 4562,
+     "text": "v1143 = *(float *)(v688 + 52) - *(float *)&dword_7FF88CA771D0;"
+    },
+    {
+     "line": 4565,
+     "text": "v1145 = *(float *)(v688 + 56) - *(float *)&dword_7FF88CACAD0C;"
+    },
+    {
+     "line": 4894,
+     "text": "v760 = *(float *)(v758 + 44) + *(float *)&dword_7FF88CA771C0;"
+    },
+    {
+     "line": 4895,
+     "text": "v761 = *(float *)(v758 + 48) + *(float *)&dword_7FF88CA771B8;"
+    },
+    {
+     "line": 5066,
+     "text": "v1229 = *(float *)(v775 + 52) - *(float *)&dword_7FF88CACAD0C;"
+    }
+   ],
+   "scopes": []
+  },
+  "7": {
+   "rect": [],
+   "scopes": []
+  },
+  "8": {
+   "rect": [],
+   "scopes": []
+  }
+ }
+}

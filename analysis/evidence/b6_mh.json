@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "d0cd77391db4",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\75cb0d77544b.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\n \"mh_7619C0\": {\n  \"len\": 517,\n  \"head\": \"__int64 sub_7FF88C7619C0()\\n{\\n  __int64 v0; // rcx\\n  unsigned int v2; // [rsp+20h] [rbp-18h]\\n\\n  _CheckForDebuggerJustMyCode(byte_7FF88CEAFCAD);\\n  sub_7FF88C7630B0(v0);\\n  if ( hHeap != nullptr )\\n  {\\n    v2 = sub_7FF88C762F30(0);\\n    if ( v2 == 0 )\\n    {\\n      sub_7FF88C761070();\\n      HeapFree(hHeap, 0, lpMem);\\n      HeapDestroy(hHeap);\\n      hHeap = nullptr;\\n      lpMem = nullptr;\\n      dword_7FF88CE56DD8 = 0;\\n      dword_7FF88CE56DDC = 0;\\n    }\\n  }\\n  else\\n  {\\n    v2 = 2;\\n  }\\n  sub_7FF88C763130();\\n  return v2;\\n}\\n\"\n },\n \"mh_761FC0\": {\n  \"len\": 136,\n  \"head\": \"__int64 __fastcall sub_7FF88C761FC0(__int64 a1)\\n{\\n  _CheckForDebuggerJustMyCode(byte_7FF88CEAFCAD);\\n  return sub_7FF88C763160(a1, 0);\\n}\\n\"\n },\n \"wndproc_hook_755F80\": {\n  \"len\": 4730,\n  \"head\": \"// Hidden C++ exception states: #wind=2\\n__int64 __fastcall sub_7FF88C755F80(HWND a1, UINT a2, WPARAM a3, LPARAM a4)\\n{\\n  _DWORD *v4; // rdi\\n  __int64 i; // rcx\\n  __int64 result; // rax\\n  __int64 v7; // rax\\n  __int64 v8; // rax\\n  unsigned __int8 v9; // al\\n  __int64 v10; // rax\\n  __int64 v11; // rax\\n  __int64 v12; // rax\\n  __int64 v13; // rax\\n  __int64 v14; // rax\\n  __int64 v15; // rdx\\n  __int64 v16; // rax\\n  __int64 v17; // rax\\n  __int64 v18; // rax\\n  unsigned __int8 v19; // al\\n  __int64 v20; // rdx\\n  _BYTE v21[56]; // [rsp+30h] [rbp-C8h] BYREF\\n  _QWORD v22[4]; // [rsp+68h] [rbp-90h] BYREF\\n  _BYTE v23[16]; // [rsp+88h] [rbp-70h] BYREF\\n  LRESULT v24; // [rsp+98h] [rbp-60h]\\n  bool v25; // [rsp+A8h] [rbp-50h]\\n  __int64 v26; // [rsp+B0h] [rbp-48h]\\n  int v27; // [rsp+B8h] [rbp-40h]\\n  __int64 v28; // [rsp+C0h] [rbp-38h]\\n  BOOL v29; // [rsp+C8h] [rbp-30h]\\n  HCURSOR hCursor; // [rsp+D0h] [rbp-28h]\\n\\n  v4 = v21;\\n  for ( i = 48; i != 0; --i )\\n    *v4++ = -858993460;\\n  v27 = 0;\\n  _CheckForDebuggerJustMyCode(byte_7FF88CEAF5E8);\\n  if ( (unsigned __int8)sub_7FF88C588FB0(a2, a3) != 0 )\\n    return 0;\\n  v29 = (a2 == 256 || a2 == 257 || a2 == 260 || a2 == 261)\\n     && (v28 = sub_7FF88C59B2F0() + 80,\\n  \"\n },\n \"DllEntryPoint\": {\n  \"len\": 202,\n  \"head\": \"BOOL __stdcall DllEntryPoint(HINSTANCE hinstDLL, DWORD fdwReason, LPVOID lpReserved)\\n{\\n  if ( fdwReason == 1 )\\n    _security_init_cookie();\\n  return dllmain_dispatch(hinstDLL, fdwReason, lpReserved);\\n}\\n\"\n }\n}\n",
+    "stderr": ""
+  }
+}

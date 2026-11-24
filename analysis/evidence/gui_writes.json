@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "65e78390ca8d",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\115881a7df9c.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\n \"writes\": [\n  {\n   \"at\": \"0x7ff88c752c10\",\n   \"line\": \"mov     rcx, cs:qword_7FF88CE0D2C0\",\n   \"func\": \"0x7ff88c752ad0\"\n  },\n  {\n   \"at\": \"0x7ff88c756313\",\n   \"line\": \"mov     rax, cs:qword_7FF88CE0D2C0\",\n   \"func\": \"0x7ff88c755f80\"\n  },\n  {\n   \"at\": \"0x7ff88c7569c2\",\n   \"line\": \"mov     rax, cs:qword_7FF88CE0D2C0\",\n   \"func\": \"0x7ff88c756600\"\n  },\n  {\n   \"at\": \"0x7ff88c7ad619\",\n   \"line\": \"mov     rcx, cs:qword_7FF88CE0D2C0\",\n   \"func\": \"0x7ff88c7ad5f0\"\n  },\n  {\n   \"at\": \"0x7ff88c7ad632\",\n   \"line\": \"mov     rax, cs:qword_7FF88CE0D2C0\",\n   \"func\": \"0x7ff88c7ad5f0\"\n  },\n  {\n   \"at\": \"0x7ff88c7ae8bb\",\n   \"line\": \"mov     rax, cs:qword_7FF88CE0D2C0\",\n   \"func\": \"0x7ff88c7ae7f0\"\n  },\n  {\n   \"at\": \"0x7ff88c7aee2c\",\n   \"line\": \"mov     rax, cs:qword_7FF88CE0D2C0\",\n   \"func\": \"0x7ff88c7aee00\"\n  },\n  {\n   \"at\": \"0x7ff88c7af0d9\",\n   \"line\": \"mov     rax, cs:qword_7FF88CE0D2C0\",\n   \"func\": \"0x7ff88c7af0b0\"\n  },\n  {\n   \"at\": \"0x7ff88c7af187\",\n   \"line\": \"mov     rax, cs:qword_7FF88CE0D2C0\",\n   \"func\": \"0x7ff88c7af170\"\n  },\n  {\n   \"at\": \"0x7ff88c7af1a1\",\n   \"line\": \"mov     rax, cs:qword_7FF88CE0D2C0\",\n   \"func\": \"0x7ff88c7af170\"\n  },\n  {\n   \"at\": \"0x7ff88c7af215\",\n   \"line\": \"mov     rax, cs:qword_7FF88CE0D2C0\",\n   \"func\": \"0x7ff88c7af200\"\n  },\n  {\n   \"at\": \"0x7ff88c7af285\",\n   \"line\": \"mov     rax, cs:qword_7FF88CE0D2C0\",\n   \"func\": \"0x7ff88c7af270\"\n  },\n  {\n   \"at\": \"0x7ff88c7af2c5\",\n   \"line\": \"mov     rax, cs:qword_7FF88CE0D2C0\",\n   \"func\": \"0x7ff88c7af2b0\"\n  },\n  {\n   \"at\": \"0x7ff88c7af3b7\",\n   \"line\": \"mov     rax, cs:qword_7FF88CE0D2C0\",\n   \"func\": \"0x7ff88c7af320\"\n  },\n  {\n   \"at\": \"0x7ff88c7afcd9\",\n   \"line\": \"mov     rax, cs:qword_7FF88CE0D2C0\",\n   \"func\": \"0x7ff88c7afcc0\"\n  },\n  {\n   \"at\": \"0x7ff88c7afe36\",\n   \"line\": \"mov     rax, cs:qword_7FF88CE0D2C0\",\n   \"func\": \"0x7ff88c7afe20\"\n  },\n  {\n   \"at\": \"0x7ff88c7b0074\",\n   \"line\": \"mov     rax, cs:qword_7FF88CE0D2C0\",\n   \"func\": \"0x7ff88c7b0020\"\n  },\n  {\n   \"at\": \"0x7ff88c7b0e1e\",\n   \"line\": \"mov     rax, cs:qword_7FF88CE0D2C0\",\n   \"func\": \"0x7ff88c7b0dd0\"\n  },\n  {\n   \"at\": \"0x7ff88c7b1309\",\n   \"line\": \"mov     rax, cs:qword_7FF88CE0D2C0\",\n   \"func\": \"0x7ff88c7b12b0\"\n  },\n  {\n   \"at\": \"0x7ff88c7b19ae\",\n   \"line\": \"mov     rax, cs:qword_7FF88CE0D2C0\",\n   \"func\": \"0x7ff88c7b1960\"\n  },\n  {\n   \"at\": \"0x7ff88c7b1e54\",\n   \"line\": \"mov     rax, cs:qword_7FF88CE0D2C0\",\n   \"func\": \"0x7ff88c7b1e00\"\n  },\n  {\n   \"at\": \"0x7ff88c7b299f\",\n   \"line\": \"mov     rax, cs:qword_7FF88CE0D2C0\",\n   \"func\": \"0x7ff88c7b2980\"\n  },\n",
+    "stderr": ""
+  }
+}

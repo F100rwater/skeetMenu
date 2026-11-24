@@ -1,0 +1,951 @@
+{
+ "keybind": [
+  {
+   "at": "0x7ff88c818bd3",
+   "fn": "0x7ff88c817f50",
+   "key": "_style",
+   "r9": null,
+   "xmm3": "0.0"
+  },
+  {
+   "at": "0x7ff88c81ade9",
+   "fn": "0x7ff88c819da0",
+   "key": "rage_silent_key",
+   "r9": null,
+   "xmm3": "0.0"
+  },
+  {
+   "at": "0x7ff88c81aeee",
+   "fn": "0x7ff88c819da0",
+   "key": "rage_doubletap_key",
+   "r9": null,
+   "xmm3": "0.0"
+  },
+  {
+   "at": "0x7ff88c81b247",
+   "fn": "0x7ff88c819da0",
+   "key": "rage_quickpeek_key",
+   "r9": "11h",
+   "xmm3": "0.0"
+  },
+  {
+   "at": "0x7ff88c81b2cc",
+   "fn": "0x7ff88c819da0",
+   "key": "rage_duckpeek_key",
+   "r9": "11h",
+   "xmm3": "0.0"
+  },
+  {
+   "at": "0x7ff88c81b8a5",
+   "fn": "0x7ff88c819da0",
+   "key": "aa_enabled",
+   "r9": null,
+   "xmm3": "0.0"
+  },
+  {
+   "at": "0x7ff88c81bf72",
+   "fn": "0x7ff88c819da0",
+   "key": "aa_freestanding",
+   "r9": null,
+   "xmm3": "0.0"
+  },
+  {
+   "at": "0x7ff88c81c0c6",
+   "fn": "0x7ff88c819da0",
+   "key": "Manual yaw (left)",
+   "r9": null,
+   "xmm3": "cs:dword_7FF88CAE22F8"
+  },
+  {
+   "at": "0x7ff88c81c19a",
+   "fn": "0x7ff88c819da0",
+   "key": "Manual yaw (right)",
+   "r9": null,
+   "xmm3": "0.0"
+  },
+  {
+   "at": "0x7ff88c81c280",
+   "fn": "0x7ff88c819da0",
+   "key": "Manual yaw (forward)",
+   "r9": null,
+   "xmm3": "0.0"
+  },
+  {
+   "at": "0x7ff88c81c638",
+   "fn": "0x7ff88c819da0",
+   "key": "aa_jitter",
+   "r9": null,
+   "xmm3": "0.0"
+  },
+  {
+   "at": "0x7ff88c81cba8",
+   "fn": "0x7ff88c819da0",
+   "key": "aa_spin",
+   "r9": null,
+   "xmm3": "0.0"
+  },
+  {
+   "at": "0x7ff88c81f10c",
+   "fn": "0x7ff88c819da0",
+   "key": "knifebot_key",
+   "r9": null,
+   "xmm3": "0.0"
+  },
+  {
+   "at": "0x7ff88c81f4fd",
+   "fn": "0x7ff88c819da0",
+   "key": "zeusbot_key",
+   "r9": null,
+   "xmm3": "0.0"
+  },
+  {
+   "at": "0x7ff88c81f7f1",
+   "fn": "0x7ff88c819da0",
+   "key": "blockbot_key",
+   "r9": null,
+   "xmm3": "0.0"
+  },
+  {
+   "at": "0x7ff88c81fbb7",
+   "fn": "0x7ff88c819da0",
+   "key": "last_sec_obj_key",
+   "r9": null,
+   "xmm3": "0.0"
+  },
+  {
+   "at": "0x7ff88c81fd5d",
+   "fn": "0x7ff88c819da0",
+   "key": "autogrenade_key",
+   "r9": null,
+   "xmm3": "0.0"
+  },
+  {
+   "at": "0x7ff88c821512",
+   "fn": "0x7ff88c819da0",
+   "key": "airstrafe_key",
+   "r9": null,
+   "xmm3": "0.0"
+  },
+  {
+   "at": "0x7ff88c82186e",
+   "fn": "0x7ff88c819da0",
+   "key": "avoidcol_key",
+   "r9": null,
+   "xmm3": "0.0"
+  },
+  {
+   "at": "0x7ff88c821a21",
+   "fn": "0x7ff88c819da0",
+   "key": "jumpbug_key",
+   "r9": null,
+   "xmm3": "0.0"
+  },
+  {
+   "at": "0x7ff88c821c4a",
+   "fn": "0x7ff88c819da0",
+   "key": "crouchair_key",
+   "r9": null,
+   "xmm3": "0.0"
+  },
+  {
+   "at": "0x7ff88c821dfd",
+   "fn": "0x7ff88c819da0",
+   "key": "rampboost_key",
+   "r9": null,
+   "xmm3": "0.0"
+  },
+  {
+   "at": "0x7ff88c821f3a",
+   "fn": "0x7ff88c819da0",
+   "key": "edgejump_key",
+   "r9": null,
+   "xmm3": "0.0"
+  },
+  {
+   "at": "0x7ff88c822084",
+   "fn": "0x7ff88c819da0",
+   "key": "stopedge_key",
+   "r9": null,
+   "xmm3": "0.0"
+  },
+  {
+   "at": "0x7ff88c822165",
+   "fn": "0x7ff88c819da0",
+   "key": "stopedge_key",
+   "r9": null,
+   "xmm3": "0.0"
+  },
+  {
+   "at": "0x7ff88c82238e",
+   "fn": "0x7ff88c819da0",
+   "key": "slowwalk_key",
+   "r9": null,
+   "xmm3": "0.0"
+  },
+  {
+   "at": "0x7ff88c8226f1",
+   "fn": "0x7ff88c819da0",
+   "key": "slowmotion_key",
+   "r9": null,
+   "xmm3": "0.0"
+  },
+  {
+   "at": "0x7ff88c82a033",
+   "fn": "0x7ff88c819da0",
+   "key": "misc_menu_key",
+   "r9": null,
+   "xmm3": "0.0"
+  },
+  {
+   "at": "0x7ff88c82ba5b",
+   "fn": "0x7ff88c82b830",
+   "key": "rage_enabled_key",
+   "r9": null,
+   "xmm3": "0.0"
+  },
+  {
+   "at": "0x7ff88c82bf4e",
+   "fn": "0x7ff88c82b830",
+   "key": "rage_hcoverride_key",
+   "r9": "7Dh ; '}'",
+   "xmm3": "0.0"
+  },
+  {
+   "at": "0x7ff88c82c09e",
+   "fn": "0x7ff88c82b830",
+   "key": "rage_dmgoverride_key",
+   "r9": "64h ; 'd'",
+   "xmm3": "0.0"
+  },
+  {
+   "at": "0x7ff88c82c1cb",
+   "fn": "0x7ff88c82b830",
+   "key": "rage_forcelethal_key",
+   "r9": "7Dh ; '}'",
+   "xmm3": "0.0"
+  },
+  {
+   "at": "0x7ff88c82c25c",
+   "fn": "0x7ff88c82b830",
+   "key": "rage_forceshoot_key",
+   "r9": "7Dh ; '}'",
+   "xmm3": "0.0"
+  },
+  {
+   "at": "0x7ff88c82c2f2",
+   "fn": "0x7ff88c82b830",
+   "key": "rage_forcebody_key",
+   "r9": null,
+   "xmm3": "0.0"
+  },
+  {
+   "at": "0x7ff88c82c383",
+   "fn": "0x7ff88c82b830",
+   "key": "rage_delayshot_key",
+   "r9": null,
+   "xmm3": "0.0"
+  },
+  {
+   "at": "0x7ff88c82c4cd",
+   "fn": "0x7ff88c82b830",
+   "key": "rage_quickstop_key",
+   "r9": "0Ah",
+   "xmm3": "0.0"
+  },
+  {
+   "at": "0x7ff88c82d6d4",
+   "fn": "0x7ff88c82d3b0",
+   "key": "ui_key",
+   "r9": null,
+   "xmm3": "0.0"
+  },
+  {
+   "at": "0x7ff88c82e76b",
+   "fn": "0x7ff88c82d3b0",
+   "key": "ui_key",
+   "r9": null,
+   "xmm3": "0.0"
+  },
+  {
+   "at": "0x7ff88c82fd73",
+   "fn": "0x7ff88c82fb30",
+   "key": "vis_enemy_enabled_key",
+   "r9": null,
+   "xmm3": "0.0"
+  },
+  {
+   "at": "0x7ff88c832733",
+   "fn": "0x7ff88c82fb30",
+   "key": "vis_team_enabled_key",
+   "r9": null,
+   "xmm3": "0.0"
+  },
+  {
+   "at": "0x7ff88c8389c3",
+   "fn": "0x7ff88c82fb30",
+   "key": "visuals_thirdperson_key",
+   "r9": null,
+   "xmm3": "0.0"
+  },
+  {
+   "at": "0x7ff88c839bf4",
+   "fn": "0x7ff88c82fb30",
+   "key": "vis_free_look_bind",
+   "r9": null,
+   "xmm3": "0.0"
+  },
+  {
+   "at": "0x7ff88c839cda",
+   "fn": "0x7ff88c82fb30",
+   "key": "vis_free_cam_bind",
+   "r9": null,
+   "xmm3": "0.0"
+  },
+  {
+   "at": "0x7ff88c83ae24",
+   "fn": "0x7ff88c82fb30",
+   "key": "hud_radar_key",
+   "r9": null,
+   "xmm3": "0.0"
+  }
+ ],
+ "color": [
+  {
+   "at": "0x7ff88c818c66",
+   "fn": "0x7ff88c817f50",
+   "key": null,
+   "r9": "0",
+   "xmm3": "0.0"
+  },
+  {
+   "at": "0x7ff88c81b36e",
+   "fn": "0x7ff88c819da0",
+   "key": "misc_log_miss_color",
+   "r9": "0",
+   "xmm3": "cs:dword_7FF88CA771C0"
+  },
+  {
+   "at": "0x7ff88c820fa6",
+   "fn": "0x7ff88c819da0",
+   "key": "misc_log_dam_color",
+   "r9": "0",
+   "xmm3": "cs:dword_7FF88CA771C0"
+  },
+  {
+   "at": "0x7ff88c821079",
+   "fn": "0x7ff88c819da0",
+   "key": "misc_log_dam_taken_color",
+   "r9": "0",
+   "xmm3": "cs:dword_7FF88CA771C0"
+  },
+  {
+   "at": "0x7ff88c82114c",
+   "fn": "0x7ff88c819da0",
+   "key": "misc_log_miss_color",
+   "r9": "0",
+   "xmm3": "cs:dword_7FF88CA771C0"
+  },
+  {
+   "at": "0x7ff88c825665",
+   "fn": "0x7ff88c819da0",
+   "key": "Override skin colors",
+   "r9": "[rsp+9BE8h+var_6BF4]",
+   "xmm3": "cs:dword_7FF88CA771C0"
+  },
+  {
+   "at": "0x7ff88c82569b",
+   "fn": "0x7ff88c819da0",
+   "key": "Override skin colors",
+   "r9": "eax",
+   "xmm3": "cs:dword_7FF88CA771C0"
+  },
+  {
+   "at": "0x7ff88c8256d1",
+   "fn": "0x7ff88c819da0",
+   "key": "Override skin colors",
+   "r9": "eax",
+   "xmm3": "cs:dword_7FF88CA771C0"
+  },
+  {
+   "at": "0x7ff88c825707",
+   "fn": "0x7ff88c819da0",
+   "key": "Override skin colors",
+   "r9": "eax",
+   "xmm3": null
+  },
+  {
+   "at": "0x7ff88c828f42",
+   "fn": "0x7ff88c819da0",
+   "key": "plr_wl_color",
+   "r9": "0",
+   "xmm3": "cs:dword_7FF88CA771C0"
+  },
+  {
+   "at": "0x7ff88c828fcc",
+   "fn": "0x7ff88c819da0",
+   "key": "plr_prio_color",
+   "r9": "0",
+   "xmm3": "cs:dword_7FF88CA771C0"
+  },
+  {
+   "at": "0x7ff88c82a08a",
+   "fn": "0x7ff88c819da0",
+   "key": "MenuColor",
+   "r9": "0",
+   "xmm3": "0.0"
+  },
+  {
+   "at": "0x7ff88c82fe51",
+   "fn": "0x7ff88c82fb30",
+   "key": "vis_enemy_bbox_color",
+   "r9": "0",
+   "xmm3": "cs:dword_7FF88CA771C0"
+  },
+  {
+   "at": "0x7ff88c83001a",
+   "fn": "0x7ff88c82fb30",
+   "key": "vis_enemy_hpbar_color1",
+   "r9": "0",
+   "xmm3": null
+  },
+  {
+   "at": "0x7ff88c83009a",
+   "fn": "0x7ff88c82fb30",
+   "key": "vis_enemy_hpbar_color1",
+   "r9": "0FFFFFFECh",
+   "xmm3": null
+  },
+  {
+   "at": "0x7ff88c830104",
+   "fn": "0x7ff88c82fb30",
+   "key": "vis_enemy_hpbar_color3",
+   "r9": "0",
+   "xmm3": null
+  },
+  {
+   "at": "0x7ff88c830367",
+   "fn": "0x7ff88c82fb30",
+   "key": "vis_enemy_name_color",
+   "r9": "0",
+   "xmm3": "cs:dword_7FF88CA771C0"
+  },
+  {
+   "at": "0x7ff88c8304a6",
+   "fn": "0x7ff88c82fb30",
+   "key": "vis_enemy_flags_color1",
+   "r9": "0FFFFFFD8h",
+   "xmm3": "cs:dword_7FF88CA771C0"
+  },
+  {
+   "at": "0x7ff88c830513",
+   "fn": "0x7ff88c82fb30",
+   "key": "vis_enemy_flags_color2",
+   "r9": "0FFFFFFECh",
+   "xmm3": "cs:dword_7FF88CA771C0"
+  },
+  {
+   "at": "0x7ff88c83057d",
+   "fn": "0x7ff88c82fb30",
+   "key": "vis_enemy_flags_color3",
+   "r9": "0",
+   "xmm3": null
+  },
+  {
+   "at": "0x7ff88c83090a",
+   "fn": "0x7ff88c82fb30",
+   "key": "vis_enemy_skeleton_color",
+   "r9": "0",
+   "xmm3": "cs:dword_7FF88CA771C0"
+  },
+  {
+   "at": "0x7ff88c830a6e",
+   "fn": "0x7ff88c82fb30",
+   "key": "vis_enemy_weapon_color",
+   "r9": "0",
+   "xmm3": "cs:dword_7FF88CA771C0"
+  },
+  {
+   "at": "0x7ff88c830c1a",
+   "fn": "0x7ff88c82fb30",
+   "key": "vis_enemy_ammo_color",
+   "r9": "0",
+   "xmm3": "cs:dword_7FF88CA771C0"
+  },
+  {
+   "at": "0x7ff88c830edf",
+   "fn": "0x7ff88c82fb30",
+   "key": "vis_enemy_nextshot_color",
+   "r9": "0",
+   "xmm3": "cs:dword_7FF88CA771C0"
+  },
+  {
+   "at": "0x7ff88c830fb2",
+   "fn": "0x7ff88c82fb30",
+   "key": "vis_enemy_distance_color",
+   "r9": "0",
+   "xmm3": "cs:dword_7FF88CA771C0"
+  },
+  {
+   "at": "0x7ff88c831085",
+   "fn": "0x7ff88c82fb30",
+   "key": "vis_enemy_oof_color",
+   "r9": "0",
+   "xmm3": "cs:dword_7FF88CA771C0"
+  },
+  {
+   "at": "0x7ff88c831324",
+   "fn": "0x7ff88c82fb30",
+   "key": "vis_enemy_visaimbot_color",
+   "r9": "0",
+   "xmm3": "cs:dword_7FF88CA771C0"
+  },
+  {
+   "at": "0x7ff88c8313f7",
+   "fn": "0x7ff88c82fb30",
+   "key": "vis_enemy_tracers_color",
+   "r9": "0",
+   "xmm3": "cs:dword_7FF88CA771C0"
+  },
+  {
+   "at": "0x7ff88c83153a",
+   "fn": "0x7ff88c82fb30",
+   "key": "vis_enemy_model_player_color",
+   "r9": "0",
+   "xmm3": "cs:dword_7FF88CA771C0"
+  },
+  {
+   "at": "0x7ff88c831764",
+   "fn": "0x7ff88c82fb30",
+   "key": "vis_enemy_model_xqz_color",
+   "r9": "0",
+   "xmm3": "cs:dword_7FF88CA771C0"
+  },
+  {
+   "at": "0x7ff88c831a1b",
+   "fn": "0x7ff88c82fb30",
+   "key": "vis_enemy_glow_color",
+   "r9": "0",
+   "xmm3": "cs:dword_7FF88CA771C0"
+  },
+  {
+   "at": "0x7ff88c831aee",
+   "fn": "0x7ff88c82fb30",
+   "key": "vis_enemy_shadow_color",
+   "r9": "0",
+   "xmm3": "cs:dword_7FF88CA771C0"
+  },
+  {
+   "at": "0x7ff88c831ee1",
+   "fn": "0x7ff88c82fb30",
+   "key": "vis_enemy_onshot_color",
+   "r9": "0",
+   "xmm3": "cs:dword_7FF88CA771C0"
+  },
+  {
+   "at": "0x7ff88c832488",
+   "fn": "0x7ff88c82fb30",
+   "key": "vis_enemy_ragdolls_color",
+   "r9": "0",
+   "xmm3": null
+  },
+  {
+   "at": "0x7ff88c832814",
+   "fn": "0x7ff88c82fb30",
+   "key": "vis_team_bbox_color",
+   "r9": "0",
+   "xmm3": "cs:dword_7FF88CA771C0"
+  },
+  {
+   "at": "0x7ff88c8329dd",
+   "fn": "0x7ff88c82fb30",
+   "key": "vis_team_hpbar_color1",
+   "r9": "0",
+   "xmm3": null
+  },
+  {
+   "at": "0x7ff88c832a5d",
+   "fn": "0x7ff88c82fb30",
+   "key": "vis_team_hpbar_color1",
+   "r9": "0FFFFFFECh",
+   "xmm3": null
+  },
+  {
+   "at": "0x7ff88c832ac7",
+   "fn": "0x7ff88c82fb30",
+   "key": "vis_team_hpbar_color3",
+   "r9": "0",
+   "xmm3": null
+  },
+  {
+   "at": "0x7ff88c832d2a",
+   "fn": "0x7ff88c82fb30",
+   "key": "vis_team_name_color",
+   "r9": "0",
+   "xmm3": "cs:dword_7FF88CA771C0"
+  },
+  {
+   "at": "0x7ff88c832e69",
+   "fn": "0x7ff88c82fb30",
+   "key": "vis_team_flags_color1",
+   "r9": "0FFFFFFD8h",
+   "xmm3": "cs:dword_7FF88CA771C0"
+  },
+  {
+   "at": "0x7ff88c832ed6",
+   "fn": "0x7ff88c82fb30",
+   "key": "vis_team_flags_color2",
+   "r9": "0FFFFFFECh",
+   "xmm3": "cs:dword_7FF88CA771C0"
+  },
+  {
+   "at": "0x7ff88c832f40",
+   "fn": "0x7ff88c82fb30",
+   "key": "vis_team_flags_color3",
+   "r9": "0",
+   "xmm3": null
+  },
+  {
+   "at": "0x7ff88c8332cd",
+   "fn": "0x7ff88c82fb30",
+   "key": "vis_team_skeleton_color",
+   "r9": "0",
+   "xmm3": "cs:dword_7FF88CA771C0"
+  },
+  {
+   "at": "0x7ff88c8333a0",
+   "fn": "0x7ff88c82fb30",
+   "key": "vis_team_weapon_color",
+   "r9": "0",
+   "xmm3": "cs:dword_7FF88CA771C0"
+  },
+  {
+   "at": "0x7ff88c8335d9",
+   "fn": "0x7ff88c82fb30",
+   "key": "vis_team_ammo_color",
+   "r9": "0",
+   "xmm3": "cs:dword_7FF88CA771C0"
+  },
+  {
+   "at": "0x7ff88c83389e",
+   "fn": "0x7ff88c82fb30",
+   "key": "vis_team_nextshot_color",
+   "r9": "0",
+   "xmm3": "cs:dword_7FF88CA771C0"
+  },
+  {
+   "at": "0x7ff88c833971",
+   "fn": "0x7ff88c82fb30",
+   "key": "vis_team_distance_color",
+   "r9": "0",
+   "xmm3": "cs:dword_7FF88CA771C0"
+  },
+  {
+   "at": "0x7ff88c833a44",
+   "fn": "0x7ff88c82fb30",
+   "key": "vis_team_tracers_color",
+   "r9": "0",
+   "xmm3": "cs:dword_7FF88CA771C0"
+  },
+  {
+   "at": "0x7ff88c833ca1",
+   "fn": "0x7ff88c82fb30",
+   "key": "vis_team_model_player_color",
+   "r9": "0",
+   "xmm3": "cs:dword_7FF88CA771C0"
+  },
+  {
+   "at": "0x7ff88c83402b",
+   "fn": "0x7ff88c82fb30",
+   "key": "vis_team_model_xqz_color",
+   "r9": "0",
+   "xmm3": "cs:dword_7FF88CA771C0"
+  },
+  {
+   "at": "0x7ff88c8343b5",
+   "fn": "0x7ff88c82fb30",
+   "key": "vis_team_glow_color",
+   "r9": "0",
+   "xmm3": "cs:dword_7FF88CA771C0"
+  },
+  {
+   "at": "0x7ff88c834955",
+   "fn": "0x7ff88c82fb30",
+   "key": "vis_local_model_player_color",
+   "r9": "0",
+   "xmm3": "cs:dword_7FF88CA771C0"
+  },
+  {
+   "at": "0x7ff88c834c64",
+   "fn": "0x7ff88c82fb30",
+   "key": "vis_local_glow_color",
+   "r9": "0",
+   "xmm3": "cs:dword_7FF88CA771C0"
+  },
+  {
+   "at": "0x7ff88c834d37",
+   "fn": "0x7ff88c82fb30",
+   "key": "vis_local_inner_glow_color",
+   "r9": "0",
+   "xmm3": "cs:dword_7FF88CA771C0"
+  },
+  {
+   "at": "0x7ff88c834e0a",
+   "fn": "0x7ff88c82fb30",
+   "key": "vis_local_weapon_color",
+   "r9": "0",
+   "xmm3": "cs:dword_7FF88CA771C0"
+  },
+  {
+   "at": "0x7ff88c835119",
+   "fn": "0x7ff88c82fb30",
+   "key": "vis_local_gloves_color",
+   "r9": "0",
+   "xmm3": "cs:dword_7FF88CA771C0"
+  },
+  {
+   "at": "0x7ff88c8351ec",
+   "fn": "0x7ff88c82fb30",
+   "key": "vis_local_arms_color",
+   "r9": "0",
+   "xmm3": "cs:dword_7FF88CA771C0"
+  },
+  {
+   "at": "0x7ff88c835961",
+   "fn": "0x7ff88c82fb30",
+   "key": "vis_dropped_weapons_color",
+   "r9": "0",
+   "xmm3": "cs:dword_7FF88CA771C0"
+  },
+  {
+   "at": "0x7ff88c835c44",
+   "fn": "0x7ff88c82fb30",
+   "key": "vis_bomb_color",
+   "r9": "0",
+   "xmm3": "cs:dword_7FF88CA771C0"
+  },
+  {
+   "at": "0x7ff88c835fbd",
+   "fn": "0x7ff88c82fb30",
+   "key": "vis_defuse_indicator_color",
+   "r9": "0",
+   "xmm3": "cs:dword_7FF88CA771C0"
+  },
+  {
+   "at": "0x7ff88c836090",
+   "fn": "0x7ff88c82fb30",
+   "key": "vis_hostage_color",
+   "r9": "0",
+   "xmm3": "cs:dword_7FF88CA771C0"
+  },
+  {
+   "at": "0x7ff88c836163",
+   "fn": "0x7ff88c82fb30",
+   "key": "vis_hostage_rescue_color",
+   "r9": "0",
+   "xmm3": "cs:dword_7FF88CA771C0"
+  },
+  {
+   "at": "0x7ff88c8363a7",
+   "fn": "0x7ff88c82fb30",
+   "key": "vis_nades_in_air_color",
+   "r9": "0FFFFFFD8h",
+   "xmm3": "cs:dword_7FF88CA771C0"
+  },
+  {
+   "at": "0x7ff88c836414",
+   "fn": "0x7ff88c82fb30",
+   "key": "vis_nades_in_air_halo_color",
+   "r9": "0FFFFFFECh",
+   "xmm3": "cs:dword_7FF88CA771C0"
+  },
+  {
+   "at": "0x7ff88c83647e",
+   "fn": "0x7ff88c82fb30",
+   "key": "vis_nade_trajectory_color",
+   "r9": "0",
+   "xmm3": null
+  },
+  {
+   "at": "0x7ff88c836ac4",
+   "fn": "0x7ff88c82fb30",
+   "key": "vis_nade_trajectory_color_line",
+   "r9": "0FFFFFFECh",
+   "xmm3": "cs:dword_7FF88CA771C0"
+  },
+  {
+   "at": "0x7ff88c836b2e",
+   "fn": "0x7ff88c82fb30",
+   "key": "vis_nade_trajectory_bounce_color",
+   "r9": "0",
+   "xmm3": "cs:dword_7FF88CA771C0"
+  },
+  {
+   "at": "0x7ff88c836c6a",
+   "fn": "0x7ff88c82fb30",
+   "key": "vis_smoke_radius_color",
+   "r9": "0",
+   "xmm3": "cs:dword_7FF88CA771C0"
+  },
+  {
+   "at": "0x7ff88c836d40",
+   "fn": "0x7ff88c82fb30",
+   "key": "vis_molotov_radius_color",
+   "r9": "0FFFFFFECh",
+   "xmm3": "cs:dword_7FF88CA771C0"
+  },
+  {
+   "at": "0x7ff88c836daa",
+   "fn": "0x7ff88c82fb30",
+   "key": "vis_molotov_radius_outline",
+   "r9": "0",
+   "xmm3": "cs:dword_7FF88CA771C0"
+  },
+  {
+   "at": "0x7ff88c836e80",
+   "fn": "0x7ff88c82fb30",
+   "key": "vis_colorize_molotovs_color1",
+   "r9": "0FFFFFFECh",
+   "xmm3": "cs:dword_7FF88CA771C0"
+  },
+  {
+   "at": "0x7ff88c836eea",
+   "fn": "0x7ff88c82fb30",
+   "key": "vis_colorize_molotovs_color2",
+   "r9": "0",
+   "xmm3": "cs:dword_7FF88CA771C0"
+  },
+  {
+   "at": "0x7ff88c8373c4",
+   "fn": "0x7ff88c82fb30",
+   "key": "vis_bullet_impacts_color1",
+   "r9": "0FFFFFFECh",
+   "xmm3": "cs:dword_7FF88CA771C0"
+  },
+  {
+   "at": "0x7ff88c83742e",
+   "fn": "0x7ff88c82fb30",
+   "key": "vis_bullet_impacts_color2",
+   "r9": "0",
+   "xmm3": "cs:dword_7FF88CA771C0"
+  },
+  {
+   "at": "0x7ff88c837501",
+   "fn": "0x7ff88c82fb30",
+   "key": "vis_world_tracers_color1",
+   "r9": "0",
+   "xmm3": "cs:dword_7FF88CA771C0"
+  },
+  {
+   "at": "0x7ff88c8378b7",
+   "fn": "0x7ff88c82fb30",
+   "key": "vis_night_mode_color",
+   "r9": "0",
+   "xmm3": "cs:dword_7FF88CA771C0"
+  },
+  {
+   "at": "0x7ff88c83798d",
+   "fn": "0x7ff88c82fb30",
+   "key": "visuals_skybox_color",
+   "r9": "0FFFFFFD8h",
+   "xmm3": "cs:dword_7FF88CA771C0"
+  },
+  {
+   "at": "0x7ff88c8379fa",
+   "fn": "0x7ff88c82fb30",
+   "key": "visuals_skybox_sun_color",
+   "r9": "0FFFFFFECh",
+   "xmm3": "cs:dword_7FF88CA771C0"
+  },
+  {
+   "at": "0x7ff88c837a64",
+   "fn": "0x7ff88c82fb30",
+   "key": "visuals_skybox_clouds_color",
+   "r9": "0",
+   "xmm3": null
+  },
+  {
+   "at": "0x7ff88c837fc9",
+   "fn": "0x7ff88c82fb30",
+   "key": "visuals_world_modulation_color",
+   "r9": "0FFFFFFECh",
+   "xmm3": "cs:dword_7FF88CA771C0"
+  },
+  {
+   "at": "0x7ff88c838033",
+   "fn": "0x7ff88c82fb30",
+   "key": "visuals_light_color",
+   "r9": "0",
+   "xmm3": "cs:dword_7FF88CA771C0"
+  },
+  {
+   "at": "0x7ff88c83822e",
+   "fn": "0x7ff88c82fb30",
+   "key": "visuals_fog_color",
+   "r9": "0",
+   "xmm3": "cs:dword_7FF88CA771C0"
+  },
+  {
+   "at": "0x7ff88c8385d8",
+   "fn": "0x7ff88c82fb30",
+   "key": "vis_colorize_explosions_color",
+   "r9": "0",
+   "xmm3": "cs:dword_7FF88CA771C0"
+  },
+  {
+   "at": "0x7ff88c8386ae",
+   "fn": "0x7ff88c82fb30",
+   "key": "vis_colorize_particles_color1",
+   "r9": "0FFFFFFECh",
+   "xmm3": "cs:dword_7FF88CA771C0"
+  },
+  {
+   "at": "0x7ff88c838718",
+   "fn": "0x7ff88c82fb30",
+   "key": "vis_colorize_particles_color2",
+   "r9": "0",
+   "xmm3": "cs:dword_7FF88CA771C0"
+  },
+  {
+   "at": "0x7ff88c83a335",
+   "fn": "0x7ff88c82fb30",
+   "key": "hud_indicators_color1",
+   "r9": "0",
+   "xmm3": null
+  },
+  {
+   "at": "0x7ff88c83a3a2",
+   "fn": "0x7ff88c82fb30",
+   "key": "hud_indicators_color2",
+   "r9": "0FFFFFFECh",
+   "xmm3": null
+  },
+  {
+   "at": "0x7ff88c83a93b",
+   "fn": "0x7ff88c82fb30",
+   "key": "hud_inaccuracy_color",
+   "r9": "0",
+   "xmm3": "cs:dword_7FF88CA771C0"
+  },
+  {
+   "at": "0x7ff88c83aa7a",
+   "fn": "0x7ff88c82fb30",
+   "key": "hud_pen_crosshair_color1",
+   "r9": "0FFFFFFD8h",
+   "xmm3": "cs:dword_7FF88CA771C0"
+  },
+  {
+   "at": "0x7ff88c83aae7",
+   "fn": "0x7ff88c82fb30",
+   "key": "hud_pen_crosshair_color2",
+   "r9": "0FFFFFFECh",
+   "xmm3": "cs:dword_7FF88CA771C0"
+  },
+  {
+   "at": "0x7ff88c83ab51",
+   "fn": "0x7ff88c82fb30",
+   "key": "hud_pen_crosshair_color3",
+   "r9": "0",
+   "xmm3": null
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "5466deaece2b",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\34cf009a6e12.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\n \"calls\": [],\n \"prologue\": [\n  \"0x7FF88C7C6100  mov     [rsp+arg_18], r9d\",\n  \"0x7FF88C7C6105  mov     [rsp+arg_10], r8d\",\n  \"0x7FF88C7C610A  mov     [rsp+arg_8], rdx\",\n  \"0x7FF88C7C610F  mov     [rsp+arg_0], rcx\",\n  \"0x7FF88C7C6114  push    rsi\",\n  \"0x7FF88C7C6115  push    rdi\",\n  \"0x7FF88C7C6116  sub     rsp, 0CA8h\",\n  \"0x7FF88C7C611D  lea     rdi, [rsp+0CB8h+var_C78]\",\n  \"0x7FF88C7C6122  mov     ecx, 31Ah\",\n  \"0x7FF88C7C6127  mov     eax, 0CCCCCCCCh\",\n  \"0x7FF88C7C612C  rep stosd\",\n  \"0x7FF88C7C612E  mov     rcx, [rsp+0CB8h+arg_0]\",\n  \"0x7FF88C7C6136  mov     rax, cs:__security_cookie\",\n  \"0x7FF88C7C613D  xor     rax, rsp\",\n  \"0x7FF88C7C6140  mov     [rsp+0CB8h+var_20], rax\",\n  \"0x7FF88C7C6148  lea     rcx, byte_7FF88CEB0EEE\",\n  \"0x7FF88C7C614F  call    __CheckForDebuggerJustMyCode\",\n  \"0x7FF88C7C6154  nop\",\n  \"0x7FF88C7C6155  mov     rax, cs:qword_7FF88CE0D2C0\",\n  \"0x7FF88C7C615C  mov     [rsp+0CB8h+var_C78], rax\",\n  \"0x7FF88C7C6161  call    sub_7FF88C7B3380\",\n  \"0x7FF88C7C6166  mov     [rsp+0CB8h+var_C70], rax\",\n  \"0x7FF88C7C616B  mov     eax, [rsp+0CB8h+arg_10]\",\n  \"0x7FF88C7C6172  or      eax, 8040h\",\n  \"0x7FF88C7C6177  mov     [rsp+0CB8h+arg_10], eax\"\n ]\n}\n",
+    "stderr": ""
+  }
+}

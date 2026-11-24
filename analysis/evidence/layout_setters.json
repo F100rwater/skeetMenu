@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "6dff421fd532",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\734a50ef420d.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\n \"0x7ff88c7b3670\": [\n  {\n   \"from\": \"0x7ff88c7b0794\",\n   \"fn\": \"0x7ff88c7b0020\"\n  },\n  {\n   \"from\": \"0x7ff88c7b7cf8\",\n   \"fn\": \"0x7ff88c7b76d0\"\n  },\n  {\n   \"from\": \"0x7ff88c7b8067\",\n   \"fn\": \"0x7ff88c7b76d0\"\n  },\n  {\n   \"from\": \"0x7ff88c7bd8b1\",\n   \"fn\": \"0x7ff88c7bb3f0\"\n  },\n  {\n   \"from\": \"0x7ff88c7c69fe\",\n   \"fn\": \"0x7ff88c7c6100\"\n  },\n  {\n   \"from\": \"0x7ff88c7c8401\",\n   \"fn\": \"0x7ff88c7c6100\"\n  },\n  {\n   \"from\": \"0x7ff88c7c9634\",\n   \"fn\": \"0x7ff88c7c8cd0\"\n  },\n  {\n   \"from\": \"0x7ff88c7c9c84\",\n   \"fn\": \"0x7ff88c7c9930\"\n  },\n  {\n   \"from\": \"0x7ff88c7cbd04\",\n   \"fn\": \"0x7ff88c7cb900\"\n  },\n  {\n   \"from\": \"0x7ff88c7cf582\",\n   \"fn\": \"0x7ff88c7cd440\"\n  },\n  {\n   \"from\": \"0x7ff88c7d0c71\",\n   \"fn\": \"0x7ff88c7d0ad0\"\n  },\n  {\n   \"from\": \"0x7ff88c7d415c\",\n   \"fn\": \"0x7ff88c7d3db0\"\n  },\n  {\n   \"from\": \"0x7ff88c7dcf3b\",\n   \"fn\": \"0x7ff88c7dcab0\"\n  },\n  {\n   \"from\": \"0x7ff88c80def3\",\n   \"fn\": \"0x7ff88c80d290\"\n  },\n  {\n   \"from\": \"0x7ff88c8728b4\",\n   \"fn\": \"0x7ff88c872440\"\n  },\n  {\n   \"from\": \"0x7ff88cf319dc\",\n   \"fn\": null\n  }\n ],\n \"0x7ff88c7b36c0\": [\n  {\n   \"from\": \"0x7ff88c7b07bc\",\n   \"fn\": \"0x7ff88c7b0020\"\n  },\n  {\n   \"from\": \"0x7ff88c7b7d20\",\n   \"fn\": \"0x7ff88c7b76d0\"\n  },\n  {\n   \"from\": \"0x7ff88c7b8074\",\n   \"fn\": \"0x7ff88c7b76d0\"\n  },\n  {\n   \"from\": \"0x7ff88c7bd8d7\",\n   \"fn\": \"0x7ff88c7bb3f0\"\n  },\n  {\n   \"from\": \"0x7ff88c7c6a24\",\n   \"fn\": \"0x7ff88c7c6100\"\n  },\n  {\n   \"from\": \"0x7ff88c7c8427\",\n   \"fn\": \"0x7ff88c7c6100\"\n  },\n  {\n   \"from\": \"0x7ff88c7c965a\",\n   \"fn\": \"0x7ff88c7c8cd0\"\n  },\n  {\n   \"from\": \"0x7ff88c7c9cab\",\n   \"fn\": \"0x7ff88c7c9930\"\n  },\n  {\n   \"from\": \"0x7ff88c7cbd2a\",\n   \"fn\": \"0x7ff88c7cb900\"\n  },\n  {\n   \"from\": \"0x7ff88c7cf5aa\",\n   \"fn\": \"0x7ff88c7cd440\"\n  },\n  {\n   \"from\": \"0x7ff88c7d0c7b\",\n   \"fn\": \"0x7ff88c7d0ad0\"\n  },\n  {\n   \"from\": \"0x7ff88c7d4185\",\n   \"fn\": \"0x7ff88c7d3db0\"\n  },\n  {\n   \"from\": \"0x7ff88c7dcf66\",\n   \"fn\": \"0x7ff88c7dcab0\"\n  },\n  {\n   \"from\": \"0x7ff88c80df9d\",\n   \"fn\": \"0x7ff88c80d290\"\n  },\n  {\n   \"from\": \"0x7ff88c80dfd1\",\n   \"fn\": \"0x7ff88c80d290\"\n  },\n  {\n   \"from\": \"0x7ff88c8728df\",\n   \"fn\": \"0x7ff88c872440\"\n  },\n  {\n   \"from\": \"0x7ff88cf319e8\",\n   \"fn\": null\n  }\n ]\n}\n",
+    "stderr": ""
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "91978ad2a882",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\63dfec4c652c.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\n \"753AB0\": \"__int64 sub_7FF88C753AB0()\\n{\\n  HWND hwnd; // [rsp+20h] [rbp-28h]\\n  HWND Ancestor; // [rsp+28h] [rbp-20h]\\n  unsigned __int8 v3; // [rsp+30h] [rbp-18h]\\n\\n  _CheckForDebuggerJustMyCode(&unk_7FF88CEAF5E6);\\n  hwnd = GetForegroundWindow();\\n  v3 = false;\\n  if ( hwnd != nullptr && ::hwnd != nullptr )\\n  {\\n    Ancestor = GetAncestor(hwnd, 2u);\\n    if ( Ancestor == GetAncestor(::hwnd, 2u) )\\n      return true;\\n  }\\n  return v3;\\n}\\n\",\n \"753E90\": \"char __fastcall sub_7FF88C753E90(unsigned __int8 a1)\\n{\\n  _CheckForDebuggerJustMyCode(&unk_7FF88CEAF5E6);\\n  if ( qword_7FF88CE0CE58 == 0 || qword_7FF88CE0CE50 == nullptr )\\n    return 0;\\n  qword_7FF88CE0CE50(qword_7FF88CE0CE58, a1);\\n  sub_7FF88C6A04F0(&unk_7FF88CBA5D78, a1 != 0);\\n  return 1;\\n}\\n\",\n \"75D6A0\": \"__int64 __fastcall sub_7FF88C75D6A0(__int64 a1, unsigned __int8 a2)\\n{\\n  _CheckForDebuggerJustMyCode(byte_7FF88CEAF576);\\n  return sub_7FF88C75EAA0(a1, a2, 5);\\n}\\n\",\n \"75C080\": \"char __fastcall sub_7FF88C75C080(__int64 a1, bool *a2)\\n{\\n  int v3; // [rsp+20h] [rbp-28h]\\n\\n  _CheckForDebuggerJustMyCode(byte_7FF88CEAF576);\\n  if ( (unsigned __int8)sub_7FF88C75C120(a1) != 0 )\\n  {\\n    *a2 = false;\\n    return 1;\\n  }\\n  else\\n  {\\n    v3 = sub_7FF88C69F690(a1 + 4, 5);\\n    if ( v3 >= 0 )\\n    {\\n      *a2 = v3 != 0;\\n      return 1;\\n    }\\n    else\\n    {\\n      return 0;\\n    }\\n  }\\n}\\n\",\n \"754230\": \"char __fastcall sub_7FF88C754230(\\n        __int64 a1,\\n        unsigned int a2,\\n        __int64 a3,\\n        const char *a4,\\n        const void **a5,\\n        _QWORD *a6,\\n        _BYTE *a7,\\n        __int64 a8,\\n        _DWORD *a9)\\n{\\n  int v10; // [rsp+30h] [rbp-38h]\\n  __int64 v11; // [rsp+38h] [rbp-30h]\\n  __int64 v12; // [rsp+48h] [rbp-20h]\\n\\n  _CheckForDebuggerJustMyCode(&unk_7FF88CEAF5E6);\\n  if ( *a7 != 0 )\\n    return 0;\\n  if ( *a5 == nullptr )\\n    *a5 = (const void *)sub_7FF88C753D90(a1, a2, a3);\\n  if ( *a5 == nullptr )\\n    return 0;\\n  v10 = 0;\\n  if ( *a6 == 0 )\\n    v10 = sub_7FF88C761A70(*a5, a8, a6);\\n  if ( v10 == 0 )\\n    v10 = sub_7FF88C761F80(*a5);\\n  if ( v10 != 0 && v10 != 5 )\\n  {\\n    if ( *a9 != v10 )\\n    {\\n      *a9 = v10;\\n      if ( (unsigned __int8)sub_7FF88C5939A0(&unk_7FF88CE0D220) != 0 )\\n      {\\n        v12 = sub_7FF88C593A30(&unk_7FF88CE0D220);\\n        sub_7FF88C7A9E10(v12, \\\"[input] %s hook FAILED (MinHook %d), retrying\\\", a4, *a9);\\n      }\\n    }\\n    return 0;\\n  }\\n  else\\n  {\\n    *a7 = 1;\\n    if ( (unsigned __int8)sub_7FF88C5939A0(&unk_7FF88CE0D220) != 0 )\\n    {\\n      v11 = \"\n}\n",
+    "stderr": ""
+  }
+}

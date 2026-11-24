@@ -1,0 +1,9 @@
+{
+    "init":  "0xFF1FD4A3",
+    "after_import_saved":  "0xff1fd4a3",
+    "key":  "vis_enemy_hpbar_color1",
+    "clipboard":  "Turnstile token",
+    "import_line":  "c|vis_enemy_hpbar_color1=10,20,30,40",
+    "export_line":  null,
+    "after_import":  "0xff1fd4a3"
+}

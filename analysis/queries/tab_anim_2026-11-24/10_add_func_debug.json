@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "82d50666590b",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\8ff4aa9de6fd.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\n \"func_flags\": 0,\n \"is_func_tail\": false,\n \"attr_start\": \"BADADDR\",\n \"item_size\": 4,\n \"head\": \"0x7FF88C819DA0\",\n \"prev_head\": \"0x7FF88C819D96\",\n \"next_head\": \"0x7FF88C819DA4\",\n \"runtime_func\": \"a09d290094b72a00d84f5f00\",\n \"attempts\": [\n  [\n   \"small\",\n   \"0x7FF88C819E00\",\n   true\n  ]\n ],\n \"func\": {\n  \"start\": \"0x7FF88C819DA0\",\n  \"end\": \"0x7FF88C819E02\"\n },\n \"decompile_head\": \"// Hidden C++ exception states: #wind=336\\nvoid __fastcall sub_7FF88C819DA0(\\n        __int64 a1,\\n        __int64 a2,\\n        __int64 a3,\\n        __int64 a4,\\n        __int64 a5,\\n        __int64 a6,\\n        __int64 a7,\\n        __int64 a8,\\n        __int64 a9,\\n        __int64 a10)\\n{\\n  __int64 *v10; // rdi\\n  __int64 i; // rcx\\n\\n  v10 = &a10;\\n  for ( i = 9954; i != 0; --i )\\n  {\\n    *(_DWORD *)v10 = -858993460;\\n    v10 = (__int64 *)((char *)v10 + 4);\\n  }\\n  LODWORD(STACK[0x12448]) = 0;\\n  _CheckForDebuggerJustMyCode(byte_7FF88CEB102E);\\n  JUMPOUT(0x7FF88C819E02LL);\\n}\\n\"\n}\n",
+    "stderr": ""
+  }
+}

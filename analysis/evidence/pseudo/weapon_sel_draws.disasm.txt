@@ -1,0 +1,61 @@
+0x7ff88c7d44c1  or      eax, 0C00000h
+0x7ff88c7d44c3  or      eax, 0C000h
+0x7ff88c7d44c8  or      eax, 0C0h
+0x7ff88c7d44cd  mov     [rsp+768h+var_118], eax
+0x7ff88c7d44d4  mov     rax, cs:qword_7FF88CE16368
+0x7ff88c7d44db  mov     [rsp+768h+var_110], rax
+0x7ff88c7d44e3  movss   xmm0, [rsp+768h+var_62C]
+0x7ff88c7d44ec  mulss   xmm0, cs:dword_7FF88CA69F70
+0x7ff88c7d44f4  movss   xmm1, [rsp+768h+var_6F4]
+0x7ff88c7d44fa  mulss   xmm1, cs:dword_7FF88CA69F70
+0x7ff88c7d4502  movss   xmm2, [rsp+768h+var_6FC]
+0x7ff88c7d4508  addss   xmm2, xmm1
+0x7ff88c7d450c  movaps  xmm1, xmm2
+0x7ff88c7d450f  subss   xmm1, xmm0
+0x7ff88c7d4513  movaps  xmm0, xmm1
+0x7ff88c7d4516  mov     rax, [rsp+768h+var_470]
+0x7ff88c7d451e  mov     [rsp+768h+var_728], rax
+0x7ff88c7d4523  mov     eax, [rsp+768h+var_118]
+0x7ff88c7d452a  mov     dword ptr [rsp+768h+var_730], eax
+0x7ff88c7d452e  mov     byte ptr [rsp+768h+var_738], 0
+0x7ff88c7d4533  mov     rax, [rsp+768h+var_110]
+0x7ff88c7d453b  mov     [rsp+768h+var_740], rax
+0x7ff88c7d4540  mov     dword ptr [rsp+768h+var_748], 0
+0x7ff88c7d4548  movaps  xmm3, xmm0
+0x7ff88c7d454b  movss   xmm2, [rsp+768h+var_700]
+0x7ff88c7d4551  mov     rdx, [rsp+768h+var_640]
+0x7ff88c7d4559  mov     rcx, [rsp+768h+var_120]
+0x7ff88c7d4561  call    sub_7FF88C8A0C90
+0x7ff88c7d4566  nop
+0x7ff88c7d4567  mov     rax, [rsp+768h+var_670]
+----
+0x7ff88c7d4971  mov     [rsp+768h+var_3B0], rax
+0x7ff88c7d4977  mov     rax, [rsp+768h+var_718]
+0x7ff88c7d497c  mov     eax, [rax+6Ch]
+0x7ff88c7d497f  and     eax, 0FFh
+0x7ff88c7d4984  shl     eax, 18h
+0x7ff88c7d4987  or      eax, 0C00000h
+0x7ff88c7d498c  or      eax, 0C000h
+0x7ff88c7d4991  or      eax, 0C0h
+0x7ff88c7d4996  mov     [rsp+768h+var_C0], eax
+0x7ff88c7d499d  mov     rax, cs:qword_7FF88CE163B0
+0x7ff88c7d49a4  mov     [rsp+768h+var_B8], rax
+0x7ff88c7d49ac  movss   xmm0, [rsp+768h+var_624]
+0x7ff88c7d49b5  subss   xmm0, cs:dword_7FF88CA7BBD4
+0x7ff88c7d49bd  subss   xmm0, [rsp+768h+var_500]
+0x7ff88c7d49c6  mov     rax, [rsp+768h+var_3B0]
+0x7ff88c7d49ce  mov     [rsp+768h+var_728], rax
+0x7ff88c7d49d3  mov     eax, [rsp+768h+var_C0]
+0x7ff88c7d49da  mov     dword ptr [rsp+768h+var_730], eax
+0x7ff88c7d49de  mov     byte ptr [rsp+768h+var_738], 0
+0x7ff88c7d49e3  mov     rax, [rsp+768h+var_B8]
+0x7ff88c7d49eb  mov     [rsp+768h+var_740], rax
+0x7ff88c7d49f0  mov     dword ptr [rsp+768h+var_748], 0
+0x7ff88c7d49f8  movss   xmm3, [rsp+768h+var_6FC]
+0x7ff88c7d49fe  movaps  xmm2, xmm0
+0x7ff88c7d4a01  mov     rdx, [rsp+768h+var_540]
+0x7ff88c7d4a09  mov     rcx, [rsp+768h+var_C8]
+0x7ff88c7d4a11  call    sub_7FF88C8A0C90
+0x7ff88c7d4a16  nop
+0x7ff88c7d4a17  xor     ecx, ecx
+----

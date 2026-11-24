@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "91e4ca8d7ad4",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\67341194ee24.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\n \"aSegoeUiSymbol_1\": {\n  \"ea\": \"0x7ff88caf5d78\",\n  \"utf16\": \"敓潧⁥䥕匠浹潢l敛牲牯⁝敓潧䥥潣䍮瑡‱匨来敯唠⁉祓扭汯唠䔫䔱⤰䘠䥁䕌D\",\n  \"head\": \"5365676f652055492053796d626f6c005b6572726f725d20\"\n },\n \"aSegoeUiSymbol_2\": {\n  \"ea\": \"0x7ff88caf5df0\",\n  \"utf16\": \"敓潧⁥䥕匠浹潢l敛牲牯⁝敓潧䥥潣䍮瑡′匨来敯唠⁉祓扭汯唠䔫䔱⤲䘠䥁䕌D\",\n  \"head\": \"5365676f652055492053796d626f6c005b6572726f725d20\"\n },\n \"aSegoeUiSymbol_3\": {\n  \"ea\": \"0x7ff88caf5e68\",\n  \"utf16\": \"敓潧⁥䥕匠浹潢l敛牲牯⁝敓潧䥥潣䍮瑡″匨来敯唠⁉祓扭汯唠䔫㈱⤸䘠䥁䕌D\",\n  \"head\": \"5365676f652055492053796d626f6c005b6572726f725d20\"\n },\n \"aSegoeUiSymbol\": {\n  \"ea\": \"0x7ff88caf5c88\",\n  \"utf16\": \"敓潧⁥䥕匠浹潢l敛牲牯⁝敓潧䥥潣⁮匨来敯唠⁉祓扭汯 䅆䱉䑅\",\n  \"head\": \"5365676f652055492053796d626f6c005b6572726f725d20\"\n },\n \"aOkSegoeiconcat\": {\n  \"ea\": \"0x7ff88caf5dc0\",\n  \"utf16\": \"潛嵫匠来敯捉湯慃ㅴ挠敲瑡摥映潲⁭敓潧⁥䥕匠浹潢l敓潧⁥䥕匠浹潢l敛牲牯⁝敓潧䥥潣\",\n  \"head\": \"5b6f6b5d205365676f6549636f6e43617431206372656174\"\n },\n \"aErrorSegoeicon_1\": {\n  \"ea\": \"0x7ff88caf5d88\",\n  \"utf16\": \"敛牲牯⁝敓潧䥥潣䍮瑡‱匨来敯唠⁉祓扭汯唠䔫䔱⤰䘠䥁䕌D\",\n  \"head\": \"5b6572726f725d205365676f6549636f6e43617431202853\"\n }\n}\n",
+    "stderr": ""
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "database": {
+    "instance_id": "df9777c404eb",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\ecae90aed368.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\"ida_ua_reg_names\": [\"o_reg\"], \"idc_reg_names\": [\"ADDSEG_NOSREG\", \"AF_REGARG\", \"ENFL_REGEX\", \"FUNCATTR_FRREGS\", \"PRTYPE_NOREGEX\", \"get_frame_regs_size\", \"get_reg_value\", \"get_sreg\", \"get_tev_reg\", \"ida_segregs\", \"o_creg\", \"o_creglist\", \"o_crreg\", \"o_dbreg\", \"o_fpreg\", \"o_fpreglist\", \"o_mmxreg\", \"o_reg\", \"o_reglist\", \"o_trreg\", \"o_xmmreg\", \"set_default_sreg_value\", \"set_reg_value\", \"split_sreg_range\"], \"R_rsp\": null, \"R_rbp\": null, \"R_esp\": null, \"R_ebp\": null}\n",
+    "stderr": ""
+  },
+  "isolation": {
+    "source": "C:\\work\\gs_imgui\\gs (1)_dump.dll.i64",
+    "opened": "C:\\Users\\hj4kleet\\AppData\\Local\\Temp\\ida-re-gs (1)_dump.dll-ws4ozozj\\gs (1)_dump.dll.i64",
+    "copied": [
+      "C:\\work\\gs_imgui\\gs (1)_dump.dll.i64"
+    ],
+    "ignored": [],
+    "master_unchanged": true,
+    "saved": false,
+    "kept_copy": false
+  }
+}

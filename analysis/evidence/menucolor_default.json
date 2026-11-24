@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "33f971fa4df9",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\cb42e430da2a.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\n \"0x7ff88ca57bbd\": {\n  \"head_hex\": \"0000006368616d735f706c61796572000000006368616d735f706c617965725f6d617400000000000000006368616d735f706c617965725f6d61740000000000\",\n  \"cstring\": null\n },\n \"0x7ff88ca57bb0\": {\n  \"head_hex\": \"6368616d735f706c61796572000000006368616d735f706c61796572000000006368616d735f706c617965725f6d617400000000000000006368616d735f706c\",\n  \"cstring\": \"chams_player\"\n },\n \"0x7ff88ca57bc0\": {\n  \"head_hex\": \"6368616d735f706c61796572000000006368616d735f706c617965725f6d617400000000000000006368616d735f706c617965725f6d61740000000000000000\",\n  \"cstring\": \"chams_player\"\n },\n \"0x7ff88ca57bd0\": {\n  \"head_hex\": \"6368616d735f706c617965725f6d617400000000000000006368616d735f706c617965725f6d617400000000000000006368616d735f706c617965725f78717a\",\n  \"cstring\": \"chams_player_mat\"\n }\n}\n",
+    "stderr": ""
+  }
+}

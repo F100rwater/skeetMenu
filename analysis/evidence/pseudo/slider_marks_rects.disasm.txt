@@ -1,0 +1,95 @@
+0x7ff88c7e3250  and     ecx, 0FFh
+0x7ff88c7e3255  shl     ecx, 10h
+0x7ff88c7e3258  or      eax, ecx
+0x7ff88c7e325a  mov     ecx, [rsp+0AF8h+var_6EC]
+0x7ff88c7e3261  shr     ecx, 8
+0x7ff88c7e3264  and     ecx, 0FFh
+0x7ff88c7e326a  and     ecx, 0FFh
+0x7ff88c7e3270  shl     ecx, 8
+0x7ff88c7e3273  or      eax, ecx
+0x7ff88c7e3275  mov     ecx, [rsp+0AF8h+var_6EC]
+0x7ff88c7e327c  and     ecx, 0FFh
+0x7ff88c7e3282  and     ecx, 0FFh
+0x7ff88c7e3288  or      eax, ecx
+0x7ff88c7e328a  mov     [rsp+0AF8h+var_B0], eax
+0x7ff88c7e3291  movss   xmm2, [rsp+0AF8h+var_934]
+0x7ff88c7e329a  movss   xmm1, [rsp+0AF8h+var_6F0]
+0x7ff88c7e32a3  lea     rcx, [rsp+0AF8h+var_428]
+0x7ff88c7e32ab  call    sub_7FF88C6306F0
+0x7ff88c7e32b0  mov     rax, [rax]
+0x7ff88c7e32b3  mov     [rsp+0AF8h+var_408], rax
+0x7ff88c7e32bb  mov     rax, [rsp+0AF8h+var_408]
+0x7ff88c7e32c3  mov     [rsp+0AF8h+var_3F8], rax
+0x7ff88c7e32cb  mov     rax, [rsp+0AF8h+var_3F8]
+0x7ff88c7e32d3  mov     [rsp+0AF8h+var_3E8], rax
+0x7ff88c7e32db  movss   xmm2, cs:dword_7FF88CA57BA4
+0x7ff88c7e32e3  movss   xmm1, [rsp+0AF8h+var_6F4]
+0x7ff88c7e32ec  lea     rcx, [rsp+0AF8h+var_420]
+0x7ff88c7e32f4  call    sub_7FF88C6306F0
+0x7ff88c7e32f9  mov     r8, rax
+0x7ff88c7e32fc  lea     rdx, [rsp+0AF8h+var_418]
+0x7ff88c7e3304  lea     rcx, [rsp+0AF8h+var_940]
+0x7ff88c7e330c  call    sub_7FF88C637480
+0x7ff88c7e3311  mov     rax, [rax]
+0x7ff88c7e3314  mov     [rsp+0AF8h+var_410], rax
+0x7ff88c7e331c  mov     rax, [rsp+0AF8h+var_410]
+0x7ff88c7e3324  mov     [rsp+0AF8h+var_400], rax
+0x7ff88c7e332c  mov     rax, [rsp+0AF8h+var_400]
+0x7ff88c7e3334  mov     [rsp+0AF8h+var_3F0], rax
+0x7ff88c7e333c  mov     byte ptr [rsp+0AF8h+var_AD8], 0
+0x7ff88c7e3341  mov     r9d, [rsp+0AF8h+var_B0]
+0x7ff88c7e3349  mov     r8, [rsp+0AF8h+var_3E8]
+0x7ff88c7e3351  mov     rdx, [rsp+0AF8h+var_3F0]
+0x7ff88c7e3359  mov     rcx, [rsp+0AF8h+var_B8]
+0x7ff88c7e3361  call    sub_7FF88C89D7C0
+0x7ff88c7e3366  nop
+0x7ff88c7e3367  lea     rcx, unk_7FF88CE164C8
+0x7ff88c7e336e  call    sub_7FF88C635DC0
+----
+0x7ff88c7e3540  mov     eax, ecx
+0x7ff88c7e3542  mov     [rsp+0AF8h+var_80], eax
+0x7ff88c7e3549  call    sub_7FF88C6689B0
+0x7ff88c7e354e  mov     rcx, rax
+0x7ff88c7e3551  call    sub_7FF88C816360
+0x7ff88c7e3556  and     eax, 0FFh
+0x7ff88c7e355b  and     eax, 0FFh
+0x7ff88c7e3560  mov     [rsp+0AF8h+var_7C], eax
+0x7ff88c7e3567  mov     eax, [rsp+0AF8h+var_7C]
+0x7ff88c7e356e  mov     ecx, [rsp+0AF8h+var_80]
+0x7ff88c7e3575  or      ecx, eax
+0x7ff88c7e3577  mov     eax, ecx
+0x7ff88c7e3579  mov     [rsp+0AF8h+var_78], eax
+0x7ff88c7e3580  movss   xmm2, [rsp+0AF8h+var_934]
+0x7ff88c7e3589  movss   xmm1, [rsp+0AF8h+var_760]
+0x7ff88c7e3592  lea     rcx, [rsp+0AF8h+var_390]
+0x7ff88c7e359a  call    sub_7FF88C6306F0
+0x7ff88c7e359f  mov     rax, [rax]
+0x7ff88c7e35a2  mov     [rsp+0AF8h+var_370], rax
+0x7ff88c7e35aa  mov     rax, [rsp+0AF8h+var_370]
+0x7ff88c7e35b2  mov     [rsp+0AF8h+var_360], rax
+0x7ff88c7e35ba  mov     rax, [rsp+0AF8h+var_360]
+0x7ff88c7e35c2  mov     [rsp+0AF8h+var_350], rax
+0x7ff88c7e35ca  movss   xmm2, cs:dword_7FF88CA57BA4
+0x7ff88c7e35d2  movss   xmm1, cs:dword_7FF88CA57BA4
+0x7ff88c7e35da  lea     rcx, [rsp+0AF8h+var_388]
+0x7ff88c7e35e2  call    sub_7FF88C6306F0
+0x7ff88c7e35e7  mov     r8, rax
+0x7ff88c7e35ea  lea     rdx, [rsp+0AF8h+var_380]
+0x7ff88c7e35f2  lea     rcx, [rsp+0AF8h+var_940]
+0x7ff88c7e35fa  call    sub_7FF88C637480
+0x7ff88c7e35ff  mov     rax, [rax]
+0x7ff88c7e3602  mov     [rsp+0AF8h+var_378], rax
+0x7ff88c7e360a  mov     rax, [rsp+0AF8h+var_378]
+0x7ff88c7e3612  mov     [rsp+0AF8h+var_368], rax
+0x7ff88c7e361a  mov     rax, [rsp+0AF8h+var_368]
+0x7ff88c7e3622  mov     [rsp+0AF8h+var_358], rax
+0x7ff88c7e362a  mov     byte ptr [rsp+0AF8h+var_AD8], 0
+0x7ff88c7e362f  mov     r9d, [rsp+0AF8h+var_78]
+0x7ff88c7e3637  mov     r8, [rsp+0AF8h+var_350]
+0x7ff88c7e363f  mov     rdx, [rsp+0AF8h+var_358]
+0x7ff88c7e3647  mov     rcx, [rsp+0AF8h+var_98]
+0x7ff88c7e364f  call    sub_7FF88C89D7C0
+0x7ff88c7e3654  nop
+0x7ff88c7e3655  lea     rcx, unk_7FF88CE164C8
+0x7ff88c7e365c  call    sub_7FF88C635DC0
+----

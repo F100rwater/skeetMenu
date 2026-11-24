@@ -1,0 +1,6 @@
+{
+    "key":  "rage_hitchance",
+    "init":  50,
+    "after_hide":  "52",
+    "after_exit":  "52"
+}

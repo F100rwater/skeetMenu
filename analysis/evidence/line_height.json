@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "080c1bd5a9a2",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\9c2de6428e07.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\"pseudo\": \"float __fastcall sub_7FF88C80A140(__int64 a1, int a2)\\n{\\n  float v3; // [rsp+30h] [rbp-18h]\\n  float v4; // [rsp+34h] [rbp-14h] BYREF\\n  int v5; // [rsp+38h] [rbp-10h] BYREF\\n  float v6; // [rsp+3Ch] [rbp-Ch]\\n\\n  _CheckForDebuggerJustMyCode(byte_7FF88CEB0EC9);\\n  v4 = (float)((float)(*(float *)(a1 + 8) - X) - *(float *)&dword_7FF88CACACF8) - *(float *)&dword_7FF88CACAD6C;\\n  v5 = 0;\\n  v3 = *(float *)sub_7FF88C62B030(&v5, &v4);\\n  if ( a2 < 10 )\\n    v6 = 0.0;\\n  else\\n    v6 = v3;\\n  return (float)((float)a2 * *(float *)&dword_7FF88CACACCC) + v6;\\n}\\n\"}\n",
+    "stderr": ""
+  }
+}

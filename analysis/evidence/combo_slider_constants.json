@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "bdf7c7dec22d",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\7aee64a06187.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\n \"0x7ff88cacad98\": {\n  \"float32\": -6.0,\n  \"float32_next\": -11.0\n },\n \"0x7ff88cacad4c\": {\n  \"float32\": 188.0,\n  \"float32_next\": 202.0\n },\n \"0x7ff88cacad50\": {\n  \"float32\": 202.0,\n  \"float32_next\": 212.0\n },\n \"0x7ff88cacacf0\": {\n  \"float32\": 63.0,\n  \"float32_next\": 67.0\n },\n \"0x7ff88cacada4\": {\n  \"float32\": -20.0,\n  \"float32_next\": 0.0\n },\n \"0x7ff88cacac78\": {\n  \"float32\": 5.199999809265137,\n  \"float32_next\": 9.0\n },\n \"0x7ff88cacad0c\": {\n  \"float32\": 82.0,\n  \"float32_next\": 86.0\n },\n \"0x7ff88caafda4\": {\n  \"float32\": 120.0,\n  \"float32_next\": 179.0\n },\n \"0x7ff88cacac80\": {\n  \"float32\": 11.0,\n  \"float32_next\": 11.5\n },\n \"0x7ff88cacac84\": {\n  \"float32\": 11.5,\n  \"float32_next\": 12.5\n },\n \"0x7ff88cacac88\": {\n  \"float32\": 12.5,\n  \"float32_next\": 13.0\n },\n \"0x7ff88cacac8c\": {\n  \"float32\": 13.0,\n  \"float32_next\": 17.0\n },\n \"0x7ff88cacac90\": {\n  \"float32\": 17.0,\n  \"float32_next\": 19.0\n },\n \"0x7ff88cacac94\": {\n  \"float32\": 19.0,\n  \"float32_next\": 21.0\n },\n \"0x7ff88cacac98\": {\n  \"float32\": 21.0,\n  \"float32_next\": 22.0\n },\n \"0x7ff88cacac9c\": {\n  \"float32\": 22.0,\n  \"float32_next\": 23.0\n }\n}\n",
+    "stderr": ""
+  }
+}

@@ -1,0 +1,20 @@
+{
+    "init":  "0xFF1FD4A3",
+    "after_import_saved":  "0x281e140a",
+    "client_origin":  {
+                          "y":  145,
+                          "x":  116
+                      },
+    "after_import":  "0xFF1FD4A3",
+    "clip_lines":  81,
+    "export_line":  "c|vis_enemy_hpbar_color1=163,212,31,255\r",
+    "menu_screen":  {
+                        "y":  265,
+                        "x":  236
+                    },
+    "popup":  {
+                  "y":  480,
+                  "x":  319
+              },
+    "key":  "vis_enemy_hpbar_color1"
+}

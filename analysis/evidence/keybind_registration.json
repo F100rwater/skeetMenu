@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "1af7bf1c3020",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\151d6b04186a.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\n \"misc_slowwalk_key\": {\n  \"ea\": \"0x7ff88ca5bf00\",\n  \"xrefs\": [\n   {\n    \"from\": \"0x7ff88c5a5c00\",\n    \"func\": \"0x7ff88c59bd40\",\n    \"disasm\": \"lea     rdx, aMiscSlowwalkKe; \\\"misc_slowwalk_key\\\"\"\n   }\n  ]\n },\n \"misc_slowwalk_style\": {\n  \"ea\": null,\n  \"xrefs\": []\n },\n \"menu_key\": {\n  \"ea\": \"0x7ff88ca5b3a0\",\n  \"xrefs\": [\n   {\n    \"from\": \"0x7ff88c5a3498\",\n    \"func\": \"0x7ff88c59bd40\",\n    \"disasm\": \"lea     rdx, aMenuKey; \\\"menu_key\\\"\"\n   }\n  ]\n },\n \"rage_quickstop\": {\n  \"ea\": \"0x7ff88ca59548\",\n  \"xrefs\": [\n   {\n    \"from\": \"0x7ff88c59cb25\",\n    \"func\": \"0x7ff88c59bd40\",\n    \"disasm\": \"lea     rdx, aRageQuickstop; \\\"rage_quickstop\\\"\"\n   }\n  ]\n },\n \"rage_quickstop_style\": {\n  \"ea\": \"0x7ff88ca85058\",\n  \"xrefs\": [\n   {\n    \"from\": \"0x7ff88c67d208\",\n    \"func\": \"0x7ff88c67b560\",\n    \"disasm\": \"lea     r9, aRageQuickstopS; \\\"rage_quickstop_style\\\"\"\n   }\n  ]\n },\n \"rage_quickstop_key\": {\n  \"ea\": \"0x7ff88ca85070\",\n  \"xrefs\": [\n   {\n    \"from\": \"0x7ff88c67d20f\",\n    \"func\": \"0x7ff88c67b560\",\n    \"disasm\": \"lea     r8, aRageQuickstopK; \\\"rage_quickstop_key\\\"\"\n   }\n  ]\n },\n \"rage_force_shoot\": {\n  \"ea\": \"0x7ff88ca595b0\",\n  \"xrefs\": [\n   {\n    \"from\": \"0x7ff88c59cc94\",\n    \"func\": \"0x7ff88c59bd40\",\n    \"disasm\": \"lea     rdx, aRageForceShoot; \\\"rage_force_shoot\\\"\"\n   }\n  ]\n },\n \"rage_forceshoot_key\": {\n  \"ea\": \"0x7ff88ca84db8\",\n  \"xrefs\": [\n   {\n    \"from\": \"0x7ff88c67cd93\",\n    \"func\": \"0x7ff88c67b560\",\n    \"disasm\": \"lea     r8, aRageForceshoot_0; \\\"rage_forceshoot_key\\\"\"\n   }\n  ]\n }\n}\n",
+    "stderr": ""
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "4d5d8038e88a",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\17d3fdf9e6f7.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "0x7FF88C7B3B3B  and     eax, 0FFh\n0x7FF88C7B3B40  shl     eax, 18h\n0x7FF88C7B3B43  or      eax, 0FF0000h\n0x7FF88C7B3B48  or      eax, 0FF00h\n0x7FF88C7B3B4D  or      eax, 0FFh\n0x7FF88C7B3B52  mov     [rsp+0DB8h+var_3B8], eax\n0x7FF88C7B3B59  mov     rax, [rsp+0DB8h+var_D70]\n0x7FF88C7B3B5E  mov     rax, [rax+34h]\n0x7FF88C7B3B62  mov     [rsp+0DB8h+var_C18], rax\n0x7FF88C7B3B6A  mov     rax, [rsp+0DB8h+var_C18]\n0x7FF88C7B3B72  mov     [rsp+0DB8h+var_C08], rax\n0x7FF88C7B3B7A  mov     rax, [rsp+0DB8h+var_C08]\n0x7FF88C7B3B82  mov     [rsp+0DB8h+var_BF8], rax\n0x7FF88C7B3B8A  mov     rax, [rsp+0DB8h+var_BF8]\n0x7FF88C7B3B92  mov     [rsp+0DB8h+var_BE8], rax\n0x7FF88C7B3B9A  mov     rax, [rsp+0DB8h+var_D70]\n0x7FF88C7B3B9F  mov     rax, [rax+2Ch]\n0x7FF88C7B3BA3  mov     [rsp+0DB8h+var_C20], rax\n0x7FF88C7B3BAB  mov     rax, [rsp+0DB8h+var_C20]\n0x7FF88C7B3BB3  mov     [rsp+0DB8h+var_C10], rax\n0x7FF88C7B3BBB  mov     rax, [rsp+0DB8h+var_C10]\n0x7FF88C7B3BC3  mov     [rsp+0DB8h+var_C00], rax\n0x7FF88C7B3BCB  mov     rax, [rsp+0DB8h+var_C00]\n0x7FF88C7B3BD3  mov     [rsp+0DB8h+var_BF0], rax\n0x7FF88C7B3BDB  lea     rcx, unk_7FF88CE164C8\n0x7FF88C7B3BE2  call    sub_7FF88C635DC0\n0x7FF88C7B3BE7  mov     rcx, rax\n0x7FF88C7B3BEA  call    sub_7FF88C7FA310\n0x7FF88C7B3BEF  mov     [rsp+0DB8h+var_3B0], rax\n0x7FF88C7B3BF7  mov     eax, [rsp+0DB8h+var_3B8]\n0x7FF88C7B3BFE  mov     [rsp+0DB8h+var_D98], eax\n0x7FF88C7B3C02  mov     r9, [rsp+0DB8h+var_BE8]\n0x7FF88C7B3C0A  mov     r8, [rsp+0DB8h+var_BF0]\n0x7FF88C7B3C12  mov     rdx, [rsp+0DB8h+var_3B0]\n0x7FF88C7B3C1A  mov     rcx, [rsp+0DB8h+var_3C0]\n",
+    "stderr": ""
+  }
+}

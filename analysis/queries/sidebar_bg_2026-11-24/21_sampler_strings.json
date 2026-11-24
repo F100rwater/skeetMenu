@@ -1,0 +1,27 @@
+{
+ "found": [
+  {
+   "ea": "0x7FF88CAF9880",
+   "s": "text_sampler"
+  },
+  {
+   "ea": "0x7FF88CAFD118",
+   "s": "original_sampler"
+  }
+ ],
+ "xrefs": {
+  "text_sampler": [
+   {
+    "from": "0x7FF88CAF98B8",
+    "func": "0xFFFFFFFFFFFFFFFF"
+   }
+  ],
+  "original_sampler": [
+   {
+    "from": "0x7FF88CAFD2E8",
+    "func": "0xFFFFFFFFFFFFFFFF"
+   }
+  ]
+ },
+ "funcs": {}
+}

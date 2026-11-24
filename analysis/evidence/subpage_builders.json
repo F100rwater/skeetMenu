@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "56408614a1ac",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\6fcedfd17569.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "[{\"ea\": \"0x7ff88c82fac0\", \"name\": \"sub_7FF88C82FAC0\", \"size\": 103, \"error\": null, \"pseudo_len\": 217, \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\sub_7FF88C82FAC0_7FF88C82FAC0.c\"}, {\"ea\": \"0x7ff88c82d3b0\", \"name\": \"sub_7FF88C82D3B0\", \"size\": 9979, \"error\": null, \"pseudo_len\": 28166, \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\sub_7FF88C82D3B0_7FF88C82D3B0.c\"}, {\"ea\": \"0x7ff88c83af80\", \"name\": \"sub_7FF88C83AF80\", \"size\": 51, \"error\": null, \"pseudo_len\": 139, \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\sub_7FF88C83AF80_7FF88C83AF80.c\"}, {\"ea\": \"0x7ff88c82b830\", \"name\": \"sub_7FF88C82B830\", \"size\": 3361, \"error\": null, \"pseudo_len\": 8671, \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\sub_7FF88C82B830_7FF88C82B830.c\"}, {\"ea\": \"0x7ff88c82c560\", \"name\": \"sub_7FF88C82C560\", \"size\": 51, \"error\": null, \"pseudo_len\": 139, \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\sub_7FF88C82C560_7FF88C82C560.c\"}, {\"ea\": \"0x7ff88c82cad0\", \"name\": \"sub_7FF88C82CAD0\", \"size\": 51, \"error\": null, \"pseudo_len\": 139, \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\sub_7FF88C82CAD0_7FF88C82CAD0.c\"}, {\"ea\": \"0x7ff88c82cb80\", \"name\": \"sub_7FF88C82CB80\", \"size\": 51, \"error\": null, \"pseudo_len\": 139, \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\sub_7FF88C82CB80_7FF88C82CB80.c\"}, {\"ea\": \"0x7ff88c81e8f0\", \"name\": \"sub_7FF88C819DA0\", \"size\": 72180, \"error\": null, \"pseudo_len\": 233636, \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\sub_7FF88C819DA0_7FF88C81E8F0.c\"}, {\"ea\": \"0x7ff88c82fb30\", \"name\": \"sub_7FF88C82FB30\", \"size\": 46153, \"error\": null, \"pseudo_len\": 140265, \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\sub_7FF88C82FB30_7FF88C82FB30.c\"}]\n",
+    "stderr": ""
+  }
+}

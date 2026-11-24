@@ -1,0 +1,10 @@
+{
+    "clipboard":  "i|rage_accuracy_boost=1\r\ni|rage_active_weapon_cfg=0\r\ni|rage_aim_speed=0\r\nb|rage_aim_walls=1\r\nb|rage_auto_fire=0\r\nb|rage_autoscope=0\r\nb|rage_backtrack=1\r\ni|rage_backtrack_ms=200\r\nb|rage_damage_text=0\r\nb|rage_debug_logs=0\r\ni|rage_dmgoverride_key=45\r\ni|rage_double_tap=0\r\ni|rage_double_tap_mode=0\r\ni|rage_dt_fakelag_limit=2\r\ni|rage_dt_hitchance=50\r\nb|rage_dynamic_points=1\r\nb|rage_enabled=0\r\ni|rage_enabled_key=0\r\ni|rage_enabled_style=0\r\nb|rage_extrapolation=0\r\ni|rage_extrapolation_ticks=17\r\nb|rage_force_body=1\r\nb|rage_force_lethal=1\r\nb|rage_force_shoot=0\r\ni|rage_fov=180\r\nb|rage_gap_scan=1\r\nb|rage_hitbox_dots=0\r\ni|rage_hitchance=99\r\ni|rage_hitchance_override=0\r\ni|rage_hitchance_override_val=59\r\ni|rage_limiter_kill_delay=0\r\ni|rage_limiter_max_kills=0\r\ni|rage_log_missed=0\r\nb|rage_log_misses=0\r\nb|rage_matchmaking_restrictions=0\r\ni|rage_min_visible=0\r\ni|rage_mindamage_override=1\r\ni|rage_mindamage_override_val=59\r\ni|rage_mindmg=10\r\ni|rage_mp_amount=1\r\ni|rage_multi_point_amount=2\r\ni|rage_multi_point_scale=90\r\ni|rage_multipoint=0\r\ni|rage_multipoint_hitbox=1\r\ni|rage_multipoint_hitboxes=3\r\nb|rage_prefer_body=0\r\ni|rage_quick_peek_distance=200\r\nb|rage_quickstop=0\r\nb|rage_refine_shot=0\r\ni|rage_remove_recoil=0\r\nb|rage_remove_spread=0\r\ni|rage_selection=0\r\nb|rage_silent_aim=0\r\ni|rage_target_hitbox=2\r\ni|rage_target_hitboxes=1\r\ni|rage_weapon_type=0\r\n",
+    "after_import_saved":  "42",
+    "key":  "rage_hitchance",
+    "after_import":  "42",
+    "import_value":  42,
+    "after_reset":  "50",
+    "init":  99,
+    "after_reset_saved":  "50"
+}

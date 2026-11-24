@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "0830f26e4c4e",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\2fbe121e236e.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\"consts\": {\"8CAB0934\": 47320, \"8CABB810\": 16700}, \"len\": 1290, \"head\": \"char __fastcall sub_7FF88C87AF10(__int64 a1, __int64 a2, void *a3, DWORD a4, LPCSTR pszFaceName, int a6, char a7)\\n{\\n  char *v7; // rdi\\n  __int64 i; // rcx\\n  char v10; // [rsp+70h] [rbp-88h] BYREF\\n  DWORD pNumFonts[9]; // [rsp+74h] [rbp-84h] BYREF\\n  struct tagTEXTMETRICA tm; // [rsp+98h] [rbp-60h] BYREF\\n  int cWeight; // [rsp+E0h] [rbp-18h]\\n\\n  v7 = &v10;\\n  for ( i = 32; i != 0; --i )\\n  {\\n    *(_DWORD *)v7 = -858993460;\\n    v7 += 4;\\n  }\\n  _CheckForDebuggerJustMyCode(byte_7FF88CEB1689);\\n  pNumFonts[0] = 0;\\n  *(_QWORD *)(a1 + 8) = AddFontMemResourceEx(a3, a4, nullptr, pNumFonts);\\n  if ( *(_QWORD *)(a1 + 8) == 0 )\\n    return 0;\\n  if ( (unsigned __int8)sub_7FF88C887FF0(a1, a2, (_DWORD)pszFaceName, a6, a7, 1, 0, 0, 0) == 0 )\\n    return 0;\\n  *(_QWORD *)(a1 + 128) = a2;\\n  *(_BYTE *)(a1 + 45) = a7;\\n  if ( a7 != 0 )\\n    cWeight = 700;\\n  else\\n    cWeight = 400;\\n  *(_QWORD *)(a1 + 152) = CreateFontA(-a6, 0, 0, 0, cWeight, 0, 0, 0, 1u, 0, 0, 1u, 0, pszFaceName);\\n  if ( *(_QWORD *)(a1 + 152) != 0 )\\n  {\\n    *(_QWORD *)(a1 + 144) = CreateCompatibleDC(nullptr);\\n    SelectObject(*(HDC *)(a1 + 144), *(HGDIOBJ *)(a1 + 152));\\n    memset(&tm, 0, sizeof(tm));\\n    GetTextMetricsA(*(HDC *)(a1 + 144), &tm);\\n    *(_DWORD *)(a1 + 160) = tm.tmAscent;\\n    *(_DWORD *)(a1 + 136) = 1;\\n  }\\n  return 1;\\n}\\n\"}\n",
+    "stderr": ""
+  }
+}

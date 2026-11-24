@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "b51a2a1bc949",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\970ac2d5bbd9.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\n \"fontcreate_87A7B0\": {\n  \"len\": 1363,\n  \"head\": \"char __fastcall sub_7FF88C87A7B0(\\n        __int64 a1,\\n        __int64 a2,\\n        const CHAR *a3,\\n        int a4,\\n        char a5,\\n        unsigned __int8 a6,\\n        char a7,\\n        int a8)\\n{\\n  char *v8; // rdi\\n  __int64 i; // rcx\\n  char v11; // [rsp+70h] [rbp-78h] BYREF\\n  struct tagTEXTMETRICA tm; // [rsp+78h] [rbp-70h] BYREF\\n  DWORD iQuality; // [rsp+C0h] [rbp-28h]\\n  int cWeight; // [rsp+C4h] [rbp-24h]\\n  int v15; // [rsp+C8h] [rbp-20h]\\n\\n  v8 = &v11;\\n  for ( i = 28; i != 0; --i )\\n  {\\n    *(_DWORD *)v8 = -858993460;\\n    v8 += 4;\\n  }\\n  _CheckForDebuggerJustMyCode(byte_7FF88CEB1689);\\n  *(_BYTE *)(a1 + 44) = a7;\\n  if ( (unsigned __int8)sub_7FF88C887FF0(a1, a2, (_DWORD)a3, a4, a5, a6, a7, a8, 0) == 0 )\\n    return 0;\\n  *(_QWORD *)(a1 + 128) = a2;\\n  *(_BYTE *)(a1 + 45) = a5;\\n  iQuality = a6;\\n  if ( a8 != 0 )\\n  {\\n    cWeight = a8;\\n  }\\n  else\\n  {\\n    if ( a5 != 0 )\\n      v15 = 700;\\n    else\\n      v15 = 400;\\n    cWeight = v15;\\n  }\\n  *(_QWORD *)(a1 + 152) = CreateFontA(-a4, 0, 0, 0, cWeight, 0, 0, 0, 1u, 0, 0, iQuality, 0, a3);\\n  if ( *(_QWORD *)(a1 + 152) != 0 )\\n  {\\n    *(_QWORD *)(a1 + 144) = CreateCompatibleDC(nullptr);\\n    SelectObject(*(HDC *)(a1 + 144), *(HGDIOBJ *)(a1 + 152));\\n    memset(&tm, 0, sizeof(tm));\\n    GetTextMetricsA(*(HDC *)(a1 + 144), &tm);\\n    *(_DWORD *)(a1 + 160) = tm.tmAscent;\\n    *(_DWORD *)(a1 + 136) = 1;\\n  }\\n  return 1;\\n}\\n\"\n },\n \"fontobj_8B1690\": {\n  \"len\": 702,\n  \"head\": \"__int64 __fastcall sub_7FF88C8B1690(__int64 a1)\\n{\\n  *(_QWORD *)a1 = 0;\\n  *(_QWORD *)(a1 + 8) = 0;\\n  *(_QWORD *)(a1 + 16) = 0;\\n  *(_QWORD *)(a1 + 24) = 0;\\n  *(_DWORD *)(a1 + 32) = 0;\\n  *(_DWORD *)(a1 + 36) = 0;\\n  *(_DWORD *)(a1 + 40) = 0;\\n  *(_BYTE *)(a1 + 44) = 0;\\n  *(_BYTE *)(a1 + 45) = 0;\\n  *(_BYTE *)(a1 + 46) = 0;\\n  sub_7FF88C8B0FE0(a1 + 48);\\n  *(_QWORD *)(a1 + 128) = 0;\\n  *(_DWORD *)(a1 + 136) = 0;\\n  *(_QWORD *)(a1 + 144) = 0;\\n  *(_QWORD *)(a1 + 152) = 0;\\n  *(_DWORD *)(a1 + 160) = 0;\\n  sub_7FF88C8B17F0(a1 + 168);\\n  sub_7FF88C62FD60(a1 + 232);\\n  *(_DWORD *)(a1 + 264) = 0;\\n  *(_DWORD *)(a1 + 268) = dword_7FF88CA57BA4;\\n  *(_DWORD *)(a1 + 272) = 0;\\n  sub_7FF88C8B1230(a1 + 280);\\n  return a1;\\n}\\n\"\n }\n}\n",
+    "stderr": ""
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "e0159800229e",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\230e5759cab1.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\config_import_5C31D0.c\", \"len\": 2842, \"has_comma\": true, \"head\": \"char __fastcall sub_7FF88C5C31D0(__int64 a1, int a2)\\n{\\n  char result; // al\\n  bool v3; // [rsp+24h] [rbp-24h]\\n  bool v4; // [rsp+28h] [rbp-20h]\\n  bool v5; // [rsp+2Ch] [rbp-1Ch]\\n  bool v6; // [rsp+30h] [rbp-18h]\\n\\n  _CheckForDebuggerJustMyCode(byte_7FF88CEAD358);\\n  switch ( a2 )\\n  {\\n    case 0:\\n      result = sub_7FF88C5C3170(a1, aRage_0);\\n      break;\\n    case 1:\\n      result = sub_7FF88C5C3170(a1, aAa);\\n      break;\\n    case 2:\\n      v3 = (unsigned __int8)sub_7FF88C5C3170(a1, aLegit) != 0\\n        || (unsigned __int8)sub_7FF88C5C3170(a1, aTrigger) != 0\\n        || (unsigned __int8)sub_7FF88C5C3170(a1, aTb) != 0\\n        || (unsigned __int8)sub_7FF88C5C3170(a1, aLgw) != 0\\n        || (unsigned __int8)sub_7FF88C5C3170(a1, aTgw) != 0\\n        || (unsigned __int8)sub_7FF88C5CC090(a1, aSeedPred_0) != 0\\n        || (unsigned __int8)sub_7FF88C5CC090(a1, aAccuracyboost) != 0\\n        || (unsigned __in\"}\n",
+    "stderr": ""
+  }
+}

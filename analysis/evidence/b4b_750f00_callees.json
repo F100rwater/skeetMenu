@@ -1,0 +1,312 @@
+{
+ "calls": [
+  {
+   "target": "0x7ff88c9867b0",
+   "first_call": "0x7ff88c750f34",
+   "size": 60,
+   "strings": []
+  },
+  {
+   "target": "0x7ff88c7aad70",
+   "first_call": "0x7ff88c750f51",
+   "size": 3684,
+   "strings": [
+    "engine.dll",
+    "client.dll",
+    "vstdlib.dll"
+   ]
+  },
+  {
+   "target": "0x7ff88c635e20",
+   "first_call": "0x7ff88c750f5d",
+   "size": 36,
+   "strings": []
+  },
+  {
+   "target": "0x7ff88c8c9de0",
+   "first_call": "0x7ff88c750f65",
+   "size": 286,
+   "strings": [
+    "entity_system",
+    "48 8B 0D ? ? ? ? 48 89 7C 24 ? 8B FA C1 EB"
+   ]
+  },
+  {
+   "target": "0x7ff88c8be2d0",
+   "first_call": "0x7ff88c750f6a",
+   "size": 1080,
+   "strings": [
+    "48 89 0D ? ? ? ? E9 ? ? ? ? CC",
+    "client.dll",
+    "dwEntityList"
+   ]
+  },
+  {
+   "target": "0x7ff88c8bec00",
+   "first_call": "0x7ff88c750f6f",
+   "size": 3625,
+   "strings": [
+    "m_iHealth",
+    "C_BaseEntity",
+    "m_vecAbsVelocity"
+   ]
+  },
+  {
+   "target": "0x7ff88c91fd60",
+   "first_call": "0x7ff88c750f74",
+   "size": 621,
+   "strings": [
+    "[events] !! listener registration failed, not retrying",
+    "[events] vote_cast listener unavailable",
+    "[events] vote_cast listener ready"
+   ]
+  },
+  {
+   "target": "0x7ff88c67b510",
+   "first_call": "0x7ff88c750f79",
+   "size": 70,
+   "strings": []
+  },
+  {
+   "target": "0x7ff88c5939a0",
+   "first_call": "0x7ff88c750f86",
+   "size": 56,
+   "strings": []
+  },
+  {
+   "target": "0x7ff88c593a30",
+   "first_call": "0x7ff88c750f9d",
+   "size": 36,
+   "strings": []
+  },
+  {
+   "target": "0x7ff88c7a9e10",
+   "first_call": "0x7ff88c75107f",
+   "size": 44,
+   "strings": []
+  },
+  {
+   "target": "0x7ff88c635920",
+   "first_call": "0x7ff88c75108c",
+   "size": 56,
+   "strings": []
+  },
+  {
+   "target": "0x7ff88c75a5b0",
+   "first_call": "0x7ff88c7510b7",
+   "size": 105,
+   "strings": [
+    "[error] init failed: %s"
+   ]
+  },
+  {
+   "target": "0x7ff88c75a1a0",
+   "first_call": "0x7ff88c7510c1",
+   "size": 907,
+   "strings": [
+    "SDL_app",
+    "Counter-Strike 2"
+   ]
+  },
+  {
+   "target": "0x7ff88c75a540",
+   "first_call": "0x7ff88c7510f4",
+   "size": 36,
+   "strings": []
+  },
+  {
+   "target": "0x7ff88ca52168",
+   "first_call": "0x7ff88c751133",
+   "size": null
+  },
+  {
+   "target": "0x7ff88ca521b8",
+   "first_call": "0x7ff88c751152",
+   "size": null
+  },
+  {
+   "target": "0x5f0",
+   "first_call": "0x7ff88c751199",
+   "size": null
+  },
+  {
+   "target": "0x7ff88c591570",
+   "first_call": "0x7ff88c751236",
+   "size": 102,
+   "strings": []
+  },
+  {
+   "target": "0x7ff88c7aa3d0",
+   "first_call": "0x7ff88c7512b7",
+   "size": 1475,
+   "strings": []
+  },
+  {
+   "target": "0x7ff88c753be0",
+   "first_call": "0x7ff88c75145c",
+   "size": 420,
+   "strings": []
+  },
+  {
+   "target": "0x6a0",
+   "first_call": "0x7ff88c751569",
+   "size": null
+  },
+  {
+   "target": "0x6b0",
+   "first_call": "0x7ff88c751607",
+   "size": null
+  },
+  {
+   "target": "0x10",
+   "first_call": "0x7ff88c7516f1",
+   "size": null
+  },
+  {
+   "target": "0x7ff88c761940",
+   "first_call": "0x7ff88c75173e",
+   "size": 112,
+   "strings": []
+  },
+  {
+   "target": "0x7ff88c65d2a0",
+   "first_call": "0x7ff88c75177c",
+   "size": 341,
+   "strings": [
+    "[ok]",
+    "[fail]"
+   ]
+  },
+  {
+   "target": "0x7ff88c761a70",
+   "first_call": "0x7ff88c751795",
+   "size": 717,
+   "strings": []
+  },
+  {
+   "target": "0x7ff88c7619c0",
+   "first_call": "0x7ff88c7517f5",
+   "size": 166,
+   "strings": []
+  },
+  {
+   "target": "0x790",
+   "first_call": "0x7ff88c751c6b",
+   "size": null
+  },
+  {
+   "target": "0x7ff88c75a570",
+   "first_call": "0x7ff88c752132",
+   "size": 43,
+   "strings": []
+  },
+  {
+   "target": "0x7ff88c5e0ec0",
+   "first_call": "0x7ff88c7521c9",
+   "size": 70,
+   "strings": []
+  },
+  {
+   "target": "0x7ff88c75ed50",
+   "first_call": "0x7ff88c7521f5",
+   "size": 214,
+   "strings": []
+  },
+  {
+   "target": "0x8b0",
+   "first_call": "0x7ff88c752527",
+   "size": null
+  },
+  {
+   "target": "0x7ff88c7555f0",
+   "first_call": "0x7ff88c7527c5",
+   "size": 1668,
+   "strings": [
+    "4C 8B C1 85 D2 74 08 48 8D 05 ? ? ? ? C3",
+    "client.dll",
+    "85 D2 75 ? 48 63 81"
+   ]
+  },
+  {
+   "target": "0x7ff88c761f80",
+   "first_call": "0x7ff88c7527d0",
+   "size": 43,
+   "strings": []
+  },
+  {
+   "target": "0x7ff88c761fc0",
+   "first_call": "0x7ff88c752808",
+   "size": 40,
+   "strings": []
+  },
+  {
+   "target": "0x7ff88c75a620",
+   "first_call": "0x7ff88c752966",
+   "size": 127,
+   "strings": [
+    "[world] %s enable=%d"
+   ]
+  },
+  {
+   "target": "0x7ff88c983630",
+   "first_call": "0x7ff88c752a13",
+   "size": 1082,
+   "strings": [
+    "client.dll",
+    "48 8B C4 53 57 48 83 EC 68 48 8B FA",
+    "Scope"
+   ]
+  },
+  {
+   "target": "0x7ff88c93f570",
+   "first_call": "0x7ff88c752a18",
+   "size": 1143,
+   "strings": [
+    "48 8B 35 ? ? ? ? 44 89 6C 24 ?",
+    "client.dll",
+    "4C 8B DC 53 48 81 EC 90 00 00 00 F2 0F 10 05"
+   ]
+  },
+  {
+   "target": "0x7ff88c5889b0",
+   "first_call": "0x7ff88c752a1d",
+   "size": 1207,
+   "strings": [
+    "48 83 3D ? ? ? ? 00 74 ? 48 8D 15 ? ? ? ? 48 8B CB",
+    "B2 01 48 83 C4 20 5B E9 ? ? ? ? 32 C0 48 83 C4 20 5B C3",
+    "[auto-accept] native layout unresolved; disabled"
+   ]
+  },
+  {
+   "target": "0x7ff88c9759f0",
+   "first_call": "0x7ff88c752a4a",
+   "size": 31,
+   "strings": []
+  },
+  {
+   "target": "0x7ff88c75eeb0",
+   "first_call": "0x7ff88c752a52",
+   "size": 69,
+   "strings": []
+  },
+  {
+   "target": "0x7ff88c6025b0",
+   "first_call": "0x7ff88c752a8b",
+   "size": 137,
+   "strings": []
+  },
+  {
+   "target": "0x7ff88c9865c0",
+   "first_call": "0x7ff88c752a9f",
+   "size": 108,
+   "strings": []
+  },
+  {
+   "target": "0x7ff88c986d80",
+   "first_call": "0x7ff88c752ab2",
+   "size": 30,
+   "strings": []
+  }
+ ],
+ "notes": []
+}

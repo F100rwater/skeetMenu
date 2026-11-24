@@ -1,0 +1,44 @@
+0x7ff88c80e1a0  movss   dword ptr [rax+5Ch], xmm0
+0x7ff88c80e1a5  mov     rax, [rsp+648h+arg_0]
+0x7ff88c80e1ad  xorps   xmm0, xmm0
+0x7ff88c80e1b0  movss   dword ptr [rax+58h], xmm0
+0x7ff88c80e1b5  mov     rax, [rsp+648h+arg_0]
+0x7ff88c80e1bd  mov     byte ptr [rax+79h], 0
+0x7ff88c80e1c1  mov     rax, [rsp+648h+arg_0]
+0x7ff88c80e1c9  mov     byte ptr [rax+78h], 0
+0x7ff88c80e1cd  mov     rax, [rsp+648h+var_5C0]
+0x7ff88c80e1d5  add     rax, 50h ; 'P'
+0x7ff88c80e1d9  mov     [rsp+648h+var_70], rax
+0x7ff88c80e1e1  lea     rdx, aRageActiveWeap_1; "rage_active_weapon_cfg"
+0x7ff88c80e1e8  lea     rcx, [rsp+648h+var_478]
+0x7ff88c80e1f0  call    sub_7FF88C591570
+0x7ff88c80e1f5  nop
+0x7ff88c80e1f6  lea     rdx, [rsp+648h+var_478]
+0x7ff88c80e1fe  mov     rcx, [rsp+648h+var_70]
+0x7ff88c80e206  call    sub_7FF88C593880
+0x7ff88c80e20b  mov     rcx, [rsp+648h+arg_0]
+0x7ff88c80e213  mov     eax, [rax]
+0x7ff88c80e215  mov     [rcx+64h], eax
+0x7ff88c80e218  lea     rcx, [rsp+648h+var_478]
+0x7ff88c80e220  call    sub_7FF88C592D60
+0x7ff88c80e225  nop
+0x7ff88c80e226  mov     rax, [rsp+648h+arg_0]
+0x7ff88c80e22e  mov     rcx, [rsp+648h+arg_0]
+0x7ff88c80e236  mov     ecx, [rcx+64h]
+0x7ff88c80e239  mov     [rax+68h], ecx
+0x7ff88c80e23c  mov     rax, [rsp+648h+arg_0]
+0x7ff88c80e244  mov     dword ptr [rax+6Ch], 0FFFFFFFFh
+0x7ff88c80e24b  mov     rax, [rsp+648h+arg_0]
+0x7ff88c80e253  xorps   xmm0, xmm0
+0x7ff88c80e256  movss   dword ptr [rax+74h], xmm0
+0x7ff88c80e25b  mov     rax, [rsp+648h+arg_0]
+0x7ff88c80e263  xorps   xmm0, xmm0
+0x7ff88c80e266  movss   dword ptr [rax+70h], xmm0
+0x7ff88c80e26b  mov     rax, [rsp+648h+var_510]
+0x7ff88c80e273  add     rax, 2A0h
+0x7ff88c80e279  mov     rcx, rax
+0x7ff88c80e27c  call    sub_7FF88C5FC090
+0x7ff88c80e281  nop
+0x7ff88c80e282  mov     rax, [rsp+648h+var_510]
+0x7ff88c80e28a  add     rax, 8
+0x7ff88c80e28e  mov     [rsp+648h+var_450], rax

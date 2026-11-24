@@ -1,0 +1,19 @@
+{
+    "new_client":  [
+                       1000,
+                       650
+                   ],
+    "rage_enabled_after":  "1",
+    "client_after":  [
+                         1000,
+                         650
+                     ],
+    "value_after_hide":  "1",
+    "click":  [
+                  246,
+                  216
+              ],
+    "exited":  true,
+    "alive_after_resize":  true,
+    "alive_after_hide":  true
+}

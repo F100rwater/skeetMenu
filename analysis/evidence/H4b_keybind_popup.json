@@ -1,0 +1,16 @@
+{
+    "mode":  "row",
+    "style_after":  "2",
+    "row":  2,
+    "key_after":  "0",
+    "style_exit":  "2",
+    "key_exit":  "0"
+}
+{
+    "mode":  "esc",
+    "style_after":  "0",
+    "row":  2,
+    "key_after":  "0",
+    "style_exit":  "0",
+    "key_exit":  "0"
+}

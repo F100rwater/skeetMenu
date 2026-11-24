@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "a10911f24825",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\63b5e01a0284.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\n \"pseudo\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\button_7BFEB0.c\",\n \"len\": 7192,\n \"disasm\": {\n  \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\button_7BFEB0.disasm.txt\",\n  \"lines\": 348\n }\n}\n",
+    "stderr": ""
+  }
+}

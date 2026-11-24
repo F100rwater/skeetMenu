@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "d54b3b329ce1",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\e67c0e41558b.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\n \"kbfont_87AA60\": {\n  \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\kbfont_87AA60.c\",\n  \"len\": 2232,\n  \"head\": \"char __fastcall sub_7FF88C87AA60(__int64 a1, __int64 a2, float a3)\\n{\\n  int *v3; // rdi\\n  __int64 i; // rcx\\n  int v6; // [rsp+70h] [rbp-B8h] BYREF\\n  unsigned __int8 v7; // [rsp+74h] [rbp-B4h]\\n  LPCSTR pszFaceName; // [rsp+78h] [rbp-B0h]\\n  unsigned __int8 v9; // [rsp+80h] [rbp-A8h]\\n  struct tagTEXTMETRICA tm; // [rsp+98h] [rbp-90h] BYREF\\n  BOOL v11; // [rsp+E0h] [rbp-48h]\\n  const CHAR *v12; // [rsp+E8h] [rbp-40h]\\n  int v13; // [rsp+F0h] [rbp-38h]\\n  bool v14; // [rsp+F4h] [rbp-34h]\\n  int v15; // [rsp+F8h] [rbp-30h]\\n  const CHAR *v16; // [rsp+100h] [rbp-28h]\\n  int v17; // [rsp+108h] [rbp-20h]\\n  bool v18; // [rsp+10Ch] [rbp-1Ch]\\n  BOOL v19; // [rsp+110h] [rbp-18h]\\n\\n  v3 = &v6;\\n  for ( i = 44; i != 0; --i )\\n    *v3++ = -858993460;\\n  _CheckForDebuggerJustMyCode(byte_7FF88CEB1689);\\n  if ( a3 <= *(float *)&dword_7FF88CA69F60 )\\n    a3 = *(float *)&dword_7FF88CA57BA4;\\n  if ( a3 > *(float *)&dword_7FF88CA771A4 )\\n    a3 = *(float *)&dword_7FF88CA771A4;\\n  v6 = (int)nearbyintf(*(float *)&dword_7FF88CA7D620 * a3);\\n  if ( v6 < 6 )\\n    v6 = 6;\\n  v11 = sub_7FF88C65A4C0() > *(float *)&dword_7FF88CA69F68;\\n  v7 = v11;\\n  if ( v11 )\\n    v12 = aVerdana_0;\\n  else\\n    v12 = aSmallFonts;\\n  pszFaceName = v12;\\n  if ( v7 != 0 )\\n    v13 = 6;\\n  else\\n    v13 = 3;\\n  v9 = v13;\\n  v14 = v7 == 0;\\n  if ( (unsigned __int8)sub_7FF88C887FF0(a1, a2, (_DWORD)pszFaceName, v6, 0, v13, v7, 0, v7 == 0) == 0 )\\n  {\\n    v7 = v7 == 0;\\n    v15 = v7;\\n    v16 = v7 != 0 ? aVerdana_1 : aSmallFonts_0;\\n    pszFaceName = v16;\\n    v17 = v7 != 0 ? 6 : 3;\\n    v9 = v17;\\n    v18 = v7 == 0;\\n    if ( (unsigned __int8)sub_7FF88C887FF0(a1, a2, (_DWORD)pszFaceName, v6, 0, v17, v7, 0, v7 == 0) == 0 )\\n      return 0;\\n  }\\n  *(_QWORD *)(a1 + 128) = a2;\\n  *(_BYTE *)(a1 + 45) = 0;\\n  *(_BYTE *)(a1 + 44) = v7;\\n  v19 = v7 == 0;\\n  *(_BYTE *)(a1 + 46) = v19;\\n  *(_QWORD *)(a1 + 152) = CreateFontA(-v6, 0, 0, 0, 400, 0, 0, 0, 0, 0, 0, v9, 0, pszFaceName);\\n  if ( *(_QWORD *)(a1 + 152) != 0 )\\n  {\\n    *(_QWORD *)(a1 + 144) = CreateCompatibleDC(nullptr);\\n    SelectObject(*(HDC *)(a1 + 144), *(HGDIOBJ *)(a1 + 152));\\n    memset(&tm, 0, sizeof(tm));\\n    GetTextMetricsA(*(HDC *)(a1 + 144), &tm);\\n    *(_DWORD *)(a1 + 160) = tm.tmAscent;\\n    *(_DWORD *)(a1 + 136) = 1;\\n  }\\n  return 1;\\n}\\n\"\n },\n \"size_6396E0\": {\n  \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\size_6396E0.c\",\n  \"len\": 139,\n  \"head\": \"__int64 __fastcall sub_7FF88C6396E0(__int64 a1)\\n{\\n  _CheckForDebuggerJustMyCode(byte_7FF88CEAD4A9);\\n  return *(unsigned int *)(a1 + 32);\\n}\\n\"\n }\n}\n",
+    "stderr": ""
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "74339353b4c7",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\213b20ffa49b.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\n \"h_7F4880\": {\n  \"len\": 115,\n  \"head\": \"__int64 __fastcall sub_7FF88C7F4880(__int64 a1)\\n{\\n  _CheckForDebuggerJustMyCode(&unk_7FF88CEB0E67);\\n  return a1;\\n}\\n\"\n },\n \"h_7F4AD0\": {\n  \"len\": 165,\n  \"head\": \"_QWORD *__fastcall sub_7FF88C7F4AD0(_QWORD *a1, __int64 a2, __int64 a3)\\n{\\n  _CheckForDebuggerJustMyCode(byte_7FF88CEB0E51);\\n  *a1 = a2;\\n  a1[1] = a3;\\n  return a1;\\n}\\n\"\n },\n \"h_7F5040\": {\n  \"len\": 517,\n  \"head\": \"__int64 __fastcall sub_7FF88C7F5040(__int64 a1, __int64 a2, __int64 a3)\\n{\\n  __int64 v3; // rax\\n  __int64 v4; // rax\\n  unsigned __int8 v6; // [rsp+20h] [rbp-28h]\\n  __int64 v7; // [rsp+28h] [rbp-20h] BYREF\\n  _QWORD v8[3]; // [rsp+30h] [rbp-18h] BYREF\\n\\n  _CheckForDebuggerJustMyCode(byte_7FF88CEB0E71);\\n  v8[1] = a1;\\n  sub_7FF88C7DFDD0(a1, v6, a3);\\n  v7 = sub_7FF88C808FA0(a2);\\n  v8[0] = sub_7FF88C807000(a2);\\n  v3 = sub_7FF88C80A3F0(a2);\\n  v4 = sub_7FF88C58C490(v3);\\n  sub_7FF88C7E7F20(a1, v4, v8, &v7);\\n  return a1;\\n}\\n\"\n },\n \"h_7F8350\": {\n  \"len\": 326,\n  \"head\": \"__int64 __fastcall sub_7FF88C7F8350(__int64 a1, __int64 a2)\\n{\\n  __int64 v2; // rax\\n  __int64 v3; // rax\\n  __int64 v5; // [rsp+20h] [rbp-18h]\\n\\n  _CheckForDebuggerJustMyCode(byte_7FF88CEB0E71);\\n  v2 = sub_7FF88C80A3F0(a2);\\n  v5 = sub_7FF88C58C490(v2);\\n  v3 = sub_7FF88C807000(a2);\\n  sub_7FF88C7E7370(a1, v3, v5);\\n  return a1;\\n}\\n\"\n },\n \"plus_minus_stores\": []\n}\n",
+    "stderr": ""
+  }
+}

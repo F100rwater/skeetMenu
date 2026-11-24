@@ -1,0 +1,90 @@
+0x7ff88c80dd80  mov     r8, [rsp+648h+var_1D0]
+0x7ff88c80dd87  lea     rdx, [rsp+648h+var_1D8]
+0x7ff88c80dd8f  mov     rcx, [rsp+648h+var_90]
+0x7ff88c80dd97  call    sub_7FF88C8A38E0
+0x7ff88c80dd9c  mov     [rsp+648h+var_98], rax
+0x7ff88c80dda4  mov     rax, [rsp+648h+var_98]
+0x7ff88c80ddac  mov     [rsp+648h+var_1F0], rax
+0x7ff88c80ddb4  mov     rax, [rsp+648h+var_1F0]
+0x7ff88c80ddbc  mov     rax, [rax]
+0x7ff88c80ddbf  mov     rcx, [rsp+648h+var_510]
+0x7ff88c80ddc7  mov     [rcx+284h], rax
+0x7ff88c80ddce  mov     rax, [rsp+648h+var_510]
+0x7ff88c80ddd6  movss   xmm0, cs:dword_7FF88CAE2304
+0x7ff88c80ddde  comiss  xmm0, dword ptr [rax+27Ch]
+0x7ff88c80dde5  ja      short loc_7FF88C80DE00
+0x7ff88c80dde7  mov     rax, [rsp+648h+var_510]
+0x7ff88c80ddef  movss   xmm0, cs:dword_7FF88CAE2304
+0x7ff88c80ddf7  comiss  xmm0, dword ptr [rax+284h]
+0x7ff88c80ddfe  jbe     short loc_7FF88C80DE1E
+0x7ff88c80de00  mov     rax, [rsp+648h+var_510]
+0x7ff88c80de08  mov     rax, [rax+27Ch]
+0x7ff88c80de0f  mov     rcx, [rsp+648h+var_510]
+0x7ff88c80de17  mov     [rcx+284h], rax
+0x7ff88c80de1e  mov     rax, [rsp+648h+arg_0]
+0x7ff88c80de26  movzx   ecx, [rsp+648h+var_488]
+0x7ff88c80de2e  mov     [rax+42h], cl
+0x7ff88c80de31  lea     rcx, unk_7FF88CE164C8
+0x7ff88c80de38  call    sub_7FF88C635DC0
+0x7ff88c80de3d  mov     [rsp+648h+var_88], rax
+0x7ff88c80de45  mov     rax, [rsp+648h+var_510]
+0x7ff88c80de4d  mov     eax, [rax+70h]
+0x7ff88c80de50  mov     [rsp+648h+var_80], eax
+0x7ff88c80de57  mov     rax, [rsp+648h+var_4C0]
+0x7ff88c80de5f  mov     [rsp+648h+var_1C0], rax
+0x7ff88c80de67  mov     rax, [rsp+648h+var_540]
+0x7ff88c80de6f  mov     [rsp+648h+var_1C8], rax
+0x7ff88c80de77  mov     r9d, [rsp+648h+var_80]
+0x7ff88c80de7f  mov     r8, [rsp+648h+var_1C0]
+0x7ff88c80de87  mov     rdx, [rsp+648h+var_1C8]
+0x7ff88c80de8f  mov     rcx, [rsp+648h+var_88]
+0x7ff88c80de97  call    sub_7FF88C8A3130
+0x7ff88c80de9c  nop
+0x7ff88c80de9d  mov     rax, [rsp+648h+var_5C0]
+0x7ff88c80dea5  cmp     dword ptr [rax+1F0h], 0
+0x7ff88c80deac  jle     short loc_7FF88C80DEC9
+0x7ff88c80deae  mov     rax, [rsp+648h+var_5C0]
+0x7ff88c80deb6  cmp     dword ptr [rax+1F4h], 0
+0x7ff88c80debd  jle     short loc_7FF88C80DEC9
+0x7ff88c80debf  mov     [rsp+648h+var_7C], 1
+0x7ff88c80dec7  jmp     short loc_7FF88C80DED1
+0x7ff88c80dec9  mov     [rsp+648h+var_7C], 0
+0x7ff88c80ded1  movzx   eax, [rsp+648h+var_7C]
+0x7ff88c80ded9  mov     [rsp+648h+var_487], al
+0x7ff88c80dee0  movzx   eax, cs:byte_7FF88CC46681
+0x7ff88c80dee7  test    eax, eax
+0x7ff88c80dee9  jz      short loc_7FF88C80DEFF
+0x7ff88c80deeb  lea     rcx, [rsp+648h+var_540]
+0x7ff88c80def3  call    sub_7FF88C7B3670
+0x7ff88c80def8  mov     cs:byte_7FF88CC46681, 0
+0x7ff88c80deff  mov     eax, cs:dword_7FF88CC46684
+0x7ff88c80df05  cmp     [rsp+648h+var_570], eax
+0x7ff88c80df0c  jz      loc_7FF88C80DFE4
+0x7ff88c80df12  cmp     cs:dword_7FF88CC46684, 0FFFFFFFFh
+0x7ff88c80df19  jnz     loc_7FF88C80DFA5
+0x7ff88c80df1f  movzx   eax, [rsp+648h+var_487]
+0x7ff88c80df27  test    eax, eax
+0x7ff88c80df29  jz      short loc_7FF88C80DF65
+0x7ff88c80df2b  mov     rax, [rsp+648h+var_5C0]
+0x7ff88c80df33  cvtsi2ss xmm0, dword ptr [rax+1F4h]
+0x7ff88c80df3b  mov     rax, [rsp+648h+var_5C0]
+0x7ff88c80df43  cvtsi2ss xmm1, dword ptr [rax+1F0h]
+0x7ff88c80df4b  movaps  xmm2, xmm0
+0x7ff88c80df4e  lea     rcx, [rsp+648h+var_1B0]
+0x7ff88c80df56  call    sub_7FF88C6306F0
+0x7ff88c80df5b  mov     [rsp+648h+var_78], rax
+0x7ff88c80df63  jmp     short loc_7FF88C80DF85
+0x7ff88c80df65  mov     rax, qword ptr [rsp+648h+var_560]
+0x7ff88c80df6d  mov     [rsp+648h+var_1A8], rax
+0x7ff88c80df75  lea     rax, [rsp+648h+var_1A8]
+0x7ff88c80df7d  mov     [rsp+648h+var_78], rax
+0x7ff88c80df85  mov     rax, [rsp+648h+var_78]
+0x7ff88c80df8d  mov     [rsp+648h+var_1B8], rax
+0x7ff88c80df95  mov     rcx, [rsp+648h+var_1B8]
+0x7ff88c80df9d  call    sub_7FF88C7B36C0
+0x7ff88c80dfa2  nop
+0x7ff88c80dfa3  jmp     short loc_7FF88C80DFD7
+0x7ff88c80dfa5  mov     rax, [rsp+648h+var_5C0]
+0x7ff88c80dfad  mov     dword ptr [rax+1F0h], 0FFFFFFFFh
+0x7ff88c80dfb7  mov     rax, [rsp+648h+var_5C0]
+0x7ff88c80dfbf  mov     dword ptr [rax+1F4h], 0FFFFFFFFh

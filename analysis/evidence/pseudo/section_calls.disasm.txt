@@ -1,0 +1,63 @@
+0x7ff88c819e82  mov     r8, [rsp+9BE8h+var_1378]
+0x7ff88c819e85  mov     rdx, [rsp+9BE8h+var_1380]
+0x7ff88c819e8d  mov     rcx, [rsp+9BE8h+var_2930]
+0x7ff88c819e95  call    sub_7FF88C7F5BF0
+0x7ff88c819e9a  lea     rcx, [rsp+9BE8h+var_1688]
+0x7ff88c819ea2  mov     rdi, rcx
+0x7ff88c819ea5  mov     rsi, rax
+0x7ff88c819ea8  mov     ecx, 10h
+0x7ff88c819ead  rep movsb
+0x7ff88c819eaf  xorps   xmm0, xmm0
+0x7ff88c819eb2  movss   dword ptr [rsp+9BE8h+var_9BB8], xmm0
+0x7ff88c819eb8  xorps   xmm0, xmm0
+0x7ff88c819ebb  movss   [rsp+9BE8h+nShowCmd], xmm0
+0x7ff88c819ec1  xorps   xmm0, xmm0
+0x7ff88c819ec4  movss   dword ptr [rsp+9BE8h+lpDirectory], xmm0
+0x7ff88c819eca  xorps   xmm3, xmm3
+0x7ff88c819ecd  mov     r8d, 400000h
+0x7ff88c819ed3  lea     rdx, [rsp+9BE8h+var_1688]
+0x7ff88c819edb  lea     rcx, aWeaponType; "Weapon type"
+0x7ff88c819ee2  call    sub_7FF88C7B76D0
+----
+0x7ff88c81aaa7  mov     r8, [rsp+9BE8h+var_12D8]
+0x7ff88c81aaad  mov     rdx, [rsp+9BE8h+var_12E0]
+0x7ff88c81aab5  mov     rcx, [rsp+9BE8h+var_28A0]
+0x7ff88c81aabd  call    sub_7FF88C7F5BF0
+0x7ff88c81aac2  lea     rcx, [rsp+9BE8h+var_1668]
+0x7ff88c81aaca  mov     rdi, rcx
+0x7ff88c81aacd  mov     rsi, rax
+0x7ff88c81aad0  mov     ecx, 10h
+0x7ff88c81aad5  rep movsb
+0x7ff88c81aad7  xorps   xmm0, xmm0
+0x7ff88c81aada  movss   dword ptr [rsp+9BE8h+var_9BB8], xmm0
+0x7ff88c81aae0  xorps   xmm0, xmm0
+0x7ff88c81aae3  movss   [rsp+9BE8h+nShowCmd], xmm0
+0x7ff88c81aae9  xorps   xmm0, xmm0
+0x7ff88c81aaec  movss   dword ptr [rsp+9BE8h+lpDirectory], xmm0
+0x7ff88c81aaf2  xorps   xmm3, xmm3
+0x7ff88c81aaf5  xor     r8d, r8d
+0x7ff88c81aaf8  lea     rdx, [rsp+9BE8h+var_1668]
+0x7ff88c81ab00  lea     rcx, aOther; "Other"
+0x7ff88c81ab07  call    sub_7FF88C7B76D0
+----
+0x7ff88c81b6f3  mov     r8, [rsp+9BE8h+var_1218]
+0x7ff88c81b6f9  mov     rdx, [rsp+9BE8h+var_1220]
+0x7ff88c81b701  mov     rcx, [rsp+9BE8h+var_2790]
+0x7ff88c81b709  call    sub_7FF88C7F5BF0
+0x7ff88c81b70e  lea     rcx, [rsp+9BE8h+var_1628]
+0x7ff88c81b716  mov     rdi, rcx
+0x7ff88c81b719  mov     rsi, rax
+0x7ff88c81b71c  mov     ecx, 10h
+0x7ff88c81b721  rep movsb
+0x7ff88c81b723  xorps   xmm0, xmm0
+0x7ff88c81b726  movss   dword ptr [rsp+9BE8h+var_9BB8], xmm0
+0x7ff88c81b72c  xorps   xmm0, xmm0
+0x7ff88c81b72f  movss   [rsp+9BE8h+nShowCmd], xmm0
+0x7ff88c81b735  xorps   xmm0, xmm0
+0x7ff88c81b738  movss   dword ptr [rsp+9BE8h+lpDirectory], xmm0
+0x7ff88c81b73e  xorps   xmm3, xmm3
+0x7ff88c81b741  xor     r8d, r8d
+0x7ff88c81b744  lea     rdx, [rsp+9BE8h+var_1628]
+0x7ff88c81b74c  lea     rcx, aAntiAimbotAngl; "Anti-aimbot angles"
+0x7ff88c81b753  call    sub_7FF88C7B76D0
+----

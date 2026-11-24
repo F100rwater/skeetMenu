@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "512e69d080ca",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\a37ef3900de7.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\"7D8630\": {\"ea\": \"0x7ff88c7d8630\", \"size\": 438, \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\sub_7FF88C7D8630.c\", \"pseudo_len\": 1187}, \"7D87F0\": {\"ea\": \"0x7ff88c7d87f0\", \"size\": 86, \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\sub_7FF88C7D87F0.c\", \"pseudo_len\": 208}, \"7D9A20\": {\"ea\": \"0x7ff88c7d9a20\", \"size\": 180, \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\sub_7FF88C7D9A20.c\", \"pseudo_len\": 484}, \"7D9C60\": {\"ea\": \"0x7ff88c7d9c60\", \"size\": 34, \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\sub_7FF88C7D9C60.c\", \"pseudo_len\": 88}, \"7D3DB0\": {\"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\sub_7FF88C7D3DB0_weapon_selector.c\", \"pseudo_len\": 18495}}\n",
+    "stderr": ""
+  }
+}

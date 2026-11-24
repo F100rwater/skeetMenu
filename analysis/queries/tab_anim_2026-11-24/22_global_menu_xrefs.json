@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "5f0862262154",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\3edc6496b3fb.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\n \"xrefs\": [\n  \"0x7FF88C6689C3 type=3 cmp     cs:qword_7FF88CC5CBC8, 0\",\n  \"0x7FF88C668A20 type=2 mov     cs:qword_7FF88CC5CBC8, rax\",\n  \"0x7FF88C668A27 type=3 mov     rax, cs:qword_7FF88CC5CBC8\"\n ],\n \"funcs\": [\n  \"0x7FF88C6689B0\"\n ],\n \"field_hits\": {}\n}\n",
+    "stderr": ""
+  }
+}

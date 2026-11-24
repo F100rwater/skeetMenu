@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "a55c0af0e148",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\cd8aec81ed31.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\n \"callers\": [\n  {\n   \"from\": \"0x7ff88c7b34a1\",\n   \"fn\": \"0x7ff88c7b3480\"\n  },\n  {\n   \"from\": \"0x7ff88c7b37d8\",\n   \"fn\": \"0x7ff88c7b3710\"\n  },\n  {\n   \"from\": \"0x7ff88c7b78a8\",\n   \"fn\": \"0x7ff88c7b76d0\"\n  },\n  {\n   \"from\": \"0x7ff88c7b9b4d\",\n   \"fn\": \"0x7ff88c7b76d0\"\n  },\n  {\n   \"from\": \"0x7ff88c7c18cb\",\n   \"fn\": \"0x7ff88c7c1880\"\n  },\n  {\n   \"from\": \"0x7ff88c7c2fb9\",\n   \"fn\": \"0x7ff88c7c2b80\"\n  },\n  {\n   \"from\": \"0x7ff88c7c2fcb\",\n   \"fn\": \"0x7ff88c7c2b80\"\n  },\n  {\n   \"from\": \"0x7ff88c7c8355\",\n   \"fn\": \"0x7ff88c7c6100\"\n  },\n  {\n   \"from\": \"0x7ff88c7ce517\",\n   \"fn\": \"0x7ff88c7cd440\"\n  },\n  {\n   \"from\": \"0x7ff88c7d612e\",\n   \"fn\": \"0x7ff88c7d5310\"\n  },\n  {\n   \"from\": \"0x7ff88c7dd2d6\",\n   \"fn\": \"0x7ff88c7dcab0\"\n  },\n  {\n   \"from\": \"0x7ff88c7dd48d\",\n   \"fn\": \"0x7ff88c7dcab0\"\n  },\n  {\n   \"from\": \"0x7ff88c80d92b\",\n   \"fn\": \"0x7ff88c80d290\"\n  },\n  {\n   \"from\": \"0x7ff88c80e6ae\",\n   \"fn\": \"0x7ff88c80d290\"\n  },\n  {\n   \"from\": \"0x7ff88c815048\",\n   \"fn\": \"0x7ff88c814f20\"\n  },\n  {\n   \"from\": \"0x7ff88c825b97\",\n   \"fn\": \"0x7ff88c819da0\"\n  },\n  {\n   \"from\": \"0x7ff88c82998f\",\n   \"fn\": \"0x7ff88c819da0\"\n  },\n  {\n   \"from\": \"0x7ff88c8724a0\",\n   \"fn\": \"0x7ff88c872440\"\n  },\n  {\n   \"from\": \"0x7ff88cf3194c\",\n   \"fn\": null\n  }\n ],\n \"builders\": [\n  \"0x7ff88c80d1d0  mov     [rsp+arg_0], rcx\",\n  \"0x7ff88c80d1d5  push    rdi\",\n  \"0x7ff88c80d1d6  sub     rsp, 30h\",\n  \"0x7ff88c80d1da  lea     rcx, byte_7FF88CEB102E\",\n  \"0x7ff88c80d1e1  call    __CheckForDebuggerJustMyCode\",\n  \"0x7ff88c80d1e6  nop\",\n  \"0x7ff88c80d1e7  mov     rax, [rsp+38h+arg_0]\",\n  \"0x7ff88c80d1ec  movzx   eax, byte ptr [rax+40h]\",\n  \"0x7ff88c80d1f0  test    eax, eax\",\n  \"0x7ff88c80d1f2  jz      short loc_7FF88C80D1F9\",\n  \"0x7ff88c80d1f4  jmp     loc_7FF88C80D27B\",\n  \"0x7ff88c80d1f9  call    sub_7FF88C7B2880\",\n  \"0x7ff88c80d1fe  mov     rax, cs:qword_7FF88CE0D2C0\",\n  \"0x7ff88c80d205  mov     [rsp+38h+var_18], rax\",\n  \"0x7ff88c80d20a  cmp     [rsp+38h+var_18], 0\",\n  \"0x7ff88c80d210  jnz     short loc_7FF88C80D214\",\n  \"0x7ff88c80d212  jmp     short loc_7FF88C80D27B\",\n  \"0x7ff88c80d214  movss   xmm2, cs:dword_7FF88CA771A8\",\n  \"0x7ff88c80d21c  xorps   xmm1, xmm1\",\n  \"0x7ff88c80d21f  lea     rcx, [rsp+38h+var_10]\",\n  \"0x7ff88c80d224  call    sub_7FF88C6306F0\",\n  \"0x7ff88c80d229  mov     rax, [rax]\",\n  \"0x7ff88c80d22c  mov     rcx, [rsp+38h+var_18]\",\n  \"0x7ff88c80d231  mov     [rcx+64h], rax\",\n  \"0x7ff88c80d235  mov     rax, [rsp+38h+var_18]\",\n  \"0x7ff88c80d23a  mov     dword ptr [rax+6Ch], 1\"\n ]\n}\n",
+    "stderr": ""
+  }
+}

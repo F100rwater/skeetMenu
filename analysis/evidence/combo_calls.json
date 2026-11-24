@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "87696be7880b",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\4ac488c9a068.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\"sites\": [\"0x7ff88c7dc805\", \"0x7ff88c818576\", \"0x7ff88c81accd\", \"0x7ff88c81b07a\", \"0x7ff88c81ba74\", \"0x7ff88c81bc26\", \"0x7ff88c81be43\", \"0x7ff88c81c7e6\", \"0x7ff88c81cf3c\", \"0x7ff88c81ee1e\", \"0x7ff88c81f32b\", \"0x7ff88c820196\"], \"count\": 44, \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\combo_calls.disasm.txt\", \"lines\": 736}\n",
+    "stderr": ""
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "6e51e7277996",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\7b142db389d2.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\n \"0x7ff88cacad8c\": {\n  \"float32\": -3.0,\n  \"float32_next\": -4.0,\n  \"int32\": -1069547520\n },\n \"0x7ff88cacad90\": {\n  \"float32\": -4.0,\n  \"float32_next\": -5.0,\n  \"int32\": -1065353216\n },\n \"0x7ff88cacad94\": {\n  \"float32\": -5.0,\n  \"float32_next\": -6.0,\n  \"int32\": -1063256064\n },\n \"0x7ff88cacad04\": {\n  \"float32\": 75.0,\n  \"float32_next\": 79.0,\n  \"int32\": 1117126656\n },\n \"0x7ff88cacad0c\": {\n  \"float32\": 82.0,\n  \"float32_next\": 86.0,\n  \"int32\": 1118044160\n },\n \"0x7ff88cacad14\": {\n  \"float32\": 87.0,\n  \"float32_next\": 88.0,\n  \"int32\": 1118699520\n },\n \"0x7ff88cacacac\": {\n  \"float32\": 29.0,\n  \"float32_next\": 32.8125,\n  \"int32\": 1105723392\n },\n \"0x7ff88cacac7c\": {\n  \"float32\": 9.0,\n  \"float32_next\": 11.0,\n  \"int32\": 1091567616\n },\n \"0x7ff88ca771b4\": {\n  \"float32\": 15.0,\n  \"float32_next\": 16.0,\n  \"int32\": 1097859072\n },\n \"0x7ff88ca771b8\": {\n  \"float32\": 16.0,\n  \"float32_next\": 18.0,\n  \"int32\": 1098907648\n },\n \"0x7ff88ca771bc\": {\n  \"float32\": 18.0,\n  \"float32_next\": 20.0,\n  \"int32\": 1099956224\n },\n \"0x7ff88ca771d0\": {\n  \"float32\": 36.0,\n  \"float32_next\": 40.0,\n  \"int32\": 1108344832\n },\n \"0x7ff88ca771d4\": {\n  \"float32\": 40.0,\n  \"float32_next\": 60.0,\n  \"int32\": 1109393408\n },\n \"0x7ff88ca8f54c\": {\n  \"float32\": 80.0,\n  \"float32_next\": 250.0,\n  \"int32\": 1117782016\n },\n \"0x7ff88ca69f94\": {\n  \"float32\": 12.0,\n  \"float32_next\": 48.0,\n  \"int32\": 1094713344\n },\n \"0x7ff88ca69fa4\": {\n  \"float32\": 150.0,\n  \"float32_next\": 3000.0,\n  \"int32\": 1125515264\n }\n}\n",
+    "stderr": ""
+  }
+}

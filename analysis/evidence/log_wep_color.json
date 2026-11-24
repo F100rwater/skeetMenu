@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "057e12f03719",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\436b45c0ac21.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "[\n {\n  \"ea\": \"0x7ff88ca5d138\",\n  \"text\": \"misc_log_votes\"\n },\n {\n  \"ea\": \"0x7ff88ca5d488\",\n  \"text\": \"misc_log_dam_color\"\n },\n {\n  \"ea\": \"0x7ff88ca5d4a0\",\n  \"text\": \"misc_log_dam_taken_color\"\n },\n {\n  \"ea\": \"0x7ff88cadd2c8\",\n  \"text\": \"misc_log_dam\"\n },\n {\n  \"ea\": \"0x7ff88cadd2f0\",\n  \"text\": \"misc_log_dam_taken\"\n },\n {\n  \"ea\": \"0x7ff88cadd340\",\n  \"text\": \"misc_log_wep\"\n },\n {\n  \"ea\": \"0x7ff88cadd360\",\n  \"text\": \"misc_log_votes\"\n },\n {\n  \"ea\": \"0x7ff88cae1408\",\n  \"text\": \"misc_log_dam_color\"\n },\n {\n  \"ea\": \"0x7ff88cae1420\",\n  \"text\": \"##log_dam_col\"\n },\n {\n  \"ea\": \"0x7ff88cae1430\",\n  \"text\": \"misc_log_dam_taken_color\"\n },\n {\n  \"ea\": \"0x7ff88cae1450\",\n  \"text\": \"##log_dam_taken_col\"\n },\n {\n  \"ea\": \"0x7ff88cb175a8\",\n  \"text\": \"misc_log_dam\"\n },\n {\n  \"ea\": \"0x7ff88cb17638\",\n  \"text\": \"misc_log_dam_color\"\n },\n {\n  \"ea\": \"0x7ff88cb17650\",\n  \"text\": \"misc_log_dam_taken\"\n },\n {\n  \"ea\": \"0x7ff88cb17710\",\n  \"text\": \"misc_log_dam_taken_color\"\n },\n {\n  \"ea\": \"0x7ff88cb17730\",\n  \"text\": \"misc_log_wep\"\n },\n {\n  \"ea\": \"0x7ff88cb17790\",\n  \"text\": \"misc_log_votes\"\n },\n {\n  \"ea\": \"0x7ff88cb17d20\",\n  \"text\": \"misc_log_wep\"\n }\n]\n",
+    "stderr": ""
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "0f275dec6f26",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\89012599d12f.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\"sites\": [\"0x7ff88c7ce1c2\"], \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\combo_advance.disasm.txt\", \"lines\": 52}\n",
+    "stderr": ""
+  }
+}

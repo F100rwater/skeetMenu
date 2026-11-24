@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "c5c0e47e7a52",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\d7f8cdd24765.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\"start\": \"0x7ff88c819da0\", \"end\": \"0x7ff88c82b794\", \"size\": 72180, \"insn_count\": 12599, \"flags\": 21504, \"hexrays_init\": true, \"has_get_warnings\": false, \"warning_attrs\": [\"DECOMP_WARNINGS\", \"DecompilationFailure\", \"ROLE_FASTFAIL\", \"WARN_ADDR_OUTARGS\", \"WARN_ARRAY_INARG\", \"WARN_BAD_CALL_SP\", \"WARN_BAD_EHINFO\", \"WARN_BAD_FIELD_TYPE\", \"WARN_BAD_INSN\", \"WARN_BAD_MAPDST\", \"WARN_BAD_PURGED\", \"WARN_BAD_RETVAR\", \"WARN_BAD_SHADOW\", \"WARN_BAD_SP\", \"WARN_BAD_STD_TYPE\", \"WARN_BAD_STKPNT\", \"WARN_BAD_STROFF\", \"WARN_BAD_VALRNG\", \"WARN_BAD_VARSIZE\", \"WARN_CBUILD_LOOPS\", \"WARN_CR_BADOFF\", \"WARN_CR_NOFIELD\", \"WARN_DALVIK_ENUM\", \"WARN_DEP_UNK_CALLS\", \"WARN_EXP_LINVAR\", \"WARN_FIXED_INSN\", \"WARN_FRAG_LVAR\", \"WARN_FRAME_ACCESS\", \"WARN_GUESSED_TYPE\", \"WARN_HUGE_STKOFF\", \"WARN_ILL_ELLIPSIS\", \"WARN_ILL_FPU_STACK\", \"WARN_ILL_FUNCTYPE\", \"WARN_ILL_PURGED\", \"WARN_INCOMPAT_TYPE\", \"WARN_JUMPOUT\", \"WARN_MAX\", \"WARN_MAX_ARGS\", \"WARN_MISSED_SWITCH\", \"WARN_MUST_RET_FP\"], \"limit_attrs\": [\"MAX_SUPPORTED_STACK_SIZE\", \"MAX_VLR_SIZE\", \"MAX_VLR_SVALUE\", \"MAX_VLR_VALUE\", \"MERR_MAX_ERR\", \"MFL_MAXCMB1\", \"MFL_MAXCMB2\", \"MFL_MAXCMB4\", \"MFL_MAXCMB8\", \"MFL_MAXCOMB\", \"MFL_NMAXCMB\", \"UMA_MAX\", \"WARN_MAX\", \"WARN_MAX_ARGS\", \"max_vlr_svalue\", \"max_vlr_value\"], \"attempts\": [{\"label\": \"plain\", \"ok\": false, \"len\": 0}, {\"label\": \"no_wait\", \"ok\": false, \"len\": 0}, {\"label\": \"warnings\", \"ok\": false, \"len\": 0}]}\n",
+    "stderr": ""
+  }
+}

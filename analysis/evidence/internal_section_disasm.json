@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "e18ded93e2ae",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\e3a7580921e6.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "[{\"name\": \"rage_82B830\", \"lines\": 584, \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\rage_82B830.disasm.txt\"}, {\"name\": \"visuals_82FB30\", \"lines\": 8306, \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\visuals_82FB30.disasm.txt\"}]\n",
+    "stderr": ""
+  }
+}

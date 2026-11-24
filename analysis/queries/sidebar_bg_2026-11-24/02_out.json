@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "40f8c0d4a9ea",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\4cb9ebd74521.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\n \"found\": [\n  {\n   \"needle\": \"background texture loaded\",\n   \"ea\": \"0x7FF88CAF6080\",\n   \"s\": \"[*] background texture loaded %dx%d\"\n  },\n  {\n   \"needle\": \"NoiseInput\",\n   \"ea\": \"0x7FF88CB1D4BF\",\n   \"s\": \"NoiseInput\"\n  },\n  {\n   \"needle\": \"NOISE_TURB_NONE\",\n   \"ea\": \"0x7FF88CB1D515\",\n   \"s\": \"NOISE_TURB_NONE&\"\n  }\n ]\n}\n",
+    "stderr": ""
+  }
+}

@@ -1,0 +1,48 @@
+# ---- 原始二进制 / IDA 数据库（本地分析用，不入库） ----
+*.i64
+*.idb
+*.id0
+*.id1
+*.nam
+*.til
+*.dll
+*.exe
+*.obj
+*.lib
+*.pdb
+*.ilk
+/nul
+
+# ---- 构建产物 ----
+/reconstructed/build/
+**/CMakeFiles/
+**/CMakeCache.txt
+**/cmake_install.cmake
+**/build.ninja
+**/.ninja_log
+**/.ninja_deps
+
+# ---- 临时工作目录 / 编辑器本地配置 ----
+/analysis/work/
+/analysis/logs/
+/.claude/
+
+# ---- 生成/可复现的截图与图像（analysis/tools、queries 可重跑） ----
+*.png
+*.bmp
+*.jpg
+*.jpeg
+*.gif
+# 原始资源提取件（字体/贴图）需要保留
+!analysis/extracted/*.png
+
+# ---- 体积过大的自动转储（由 analysis/queries 重新生成） ----
+/analysis/evidence/disasm_text_intel.txt
+/analysis/evidence/pe_headers_and_imports.txt
+/analysis/evidence/strings_ascii.txt
+/analysis/evidence/strings_ascii_offsets.txt
+
+# ---- 工具编译产物 ----
+/analysis/tools/*.exe
+/analysis/tools/*.obj
+/analysis/tools/*.log

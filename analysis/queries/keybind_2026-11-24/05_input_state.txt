@@ -1,0 +1,30 @@
+0x7FF88C5AC39D  mov     [rax+17Ch], ecx
+0x7FF88C5AF68A  mov     r9d, [rax+17Ch]
+0x7FF88C5B5B35  cmp     dword ptr [rax+17Ch], 0
+0x7FF88C5B5C63  mov     edx, [rax+17Ch]
+0x7FF88C5BB65F  cmp     dword ptr [rax+17Ch], 0
+0x7FF88C5BB78D  mov     edx, [rax+17Ch]
+0x7FF88C5BE771  mov     [rax+17Ch], ecx
+0x7FF88C5E34EF  movss   dword ptr [rax+124h], xmm0
+0x7FF88C5E3B67  movss   dword ptr [rax+124h], xmm0
+0x7FF88C5E3CB0  mov     dword ptr [rax+17Ch], 0FFh
+0x7FF88C7050EA  mov     ecx, [rcx+124h]
+0x7FF88C7050F0  mov     [rax+124h], ecx
+0x7FF88C705235  mov     dword ptr [rax+124h], 0
+0x7FF88C707C88  mov     ecx, [rcx+124h]
+0x7FF88C707C8E  mov     [rax+124h], ecx
+0x7FF88C792BB4  mulss   xmm0, dword ptr [rax+124h]
+0x7FF88C792BC9  mulss   xmm0, dword ptr [rax+124h]
+0x7FF88C797058  movss   dword ptr [rax+124h], xmm0
+0x7FF88C7AF23E  movzx   eax, byte ptr [rcx+rax+17Ch]
+0x7FF88C7AF2EE  movzx   eax, byte ptr [rcx+rax+17Ch]
+0x7FF88C7B1808  add     eax, [rcx+124h]
+0x7FF88C7B3051  mov     [rdx+rcx+17Ch], al
+0x7FF88C7B81EC  mov     [rcx+124h], eax
+0x7FF88C7B9BD5  mov     [rcx+124h], eax
+0x7FF88C7F599E  mov     dword ptr [rax+124h], 0Ah
+0x7FF88C823F74  mov     eax, [rax+17Ch]
+0x7FF88C824037  mov     [rax+17Ch], ecx
+0x7FF88C8A93DF  cvtss2sd xmm0, dword ptr [rax+124h]
+0x7FF88C8EFB50  mov     dword ptr [rax+17Ch], 0FFh
+0x7FF88C8F5510  cmp     dword ptr [rax+17Ch], 0

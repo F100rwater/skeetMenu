@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "ca2f480cf0d3",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\5dadc381ad62.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\n \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\renderer_init_895BB0.c\",\n \"len\": 46741,\n \"hits\": [\n  \"598: qword_7FF88CE16360 = v217;\",\n  \"599: sub_7FF88C87A7B0(v217, *(_QWORD *)(a1 + 24), aVerdana_2, 9, 0, 6u, 1, 0);\",\n  \"612: qword_7FF88CE16368 = v218;\",\n  \"613: sub_7FF88C87A7B0(v218, *(_QWORD *)(a1 + 24), aVerdana_3, 9, 1, 6u, 1, 0);\",\n  \"627: sub_7FF88C87A7B0(v219, *(_QWORD *)(a1 + 24), aCalibri, 30, 0, 4u, 0, 600);\",\n  \"641: sub_7FF88C87A7B0(v220, *(_QWORD *)(a1 + 24), aCalibri_0, 12, 0, 4u, 0, 600);\",\n  \"655: sub_7FF88C87A7B0(v221, *(_QWORD *)(a1 + 24), aSmallFonts_1, 8, 0, 3u, 0, 0);\",\n  \"680: v229 = aVerdana_4;\",\n  \"1033: if ( sub_7FF88C87A7B0(v256, *(_QWORD *)(a1 + 24), aCalibri_1, 16, 1, 6u, 1, 700) != 0 )\",\n  \"1120: sub_7FF88C87A7B0(v268, *(_QWORD *)(a1 + 24), aTahoma, 16, 1, 6u, 1, 0);\",\n  \"1127: sub_7FF88C5CC2F0(v62, v269, aVerdanabTtf);\",\n  \"1234: sub_7FF88C7A9E10(v284, aErrorVerdanabT);\",\n  \"1235: qword_7FF88CE16408 = qword_7FF88CE16368;\",\n  \"1256: if ( sub_7FF88C87A7B0(v285, *(_QWORD *)(a1 + 24), aSegoeUiSymbol, 32, 0, 0, 0, 0) != 0 )\",\n  \"1280: if ( sub_7FF88C87A7B0(v288, *(_QWORD *)(a1 + 24), aSegoeUiSymbol_0, 12, 0, 0, 0, 0) != 0 )\",\n  \"1309: if ( sub_7FF88C87A7B0(v292, *(_QWORD *)(a1 + 24), aSegoeUiSymbol_1, 26, 0, 0, 0, 0) != 0 )\",\n  \"1333: if ( sub_7FF88C87A7B0(v295, *(_QWORD *)(a1 + 24), aSegoeUiSymbol_2, 26, 0, 0, 0, 0) != 0 )\",\n  \"1357: if ( sub_7FF88C87A7B0(v298, *(_QWORD *)(a1 + 24), aSegoeUiSymbol_3, 26, 0, 0, 0, 0) != 0 )\",\n  \"1381: if ( sub_7FF88C87A7B0(v301, *(_QWORD *)(a1 + 24), aSegoeMdl2Asset, 15, 0, 0, 0, 0) != 0 )\",\n  \"1405: if ( sub_7FF88C87A7B0(v304, *(_QWORD *)(a1 + 24), aSegoeMdl2Asset_0, 12, 0, 0, 0, 0) == 0 )\",\n  \"1429: if ( sub_7FF88C87A7B0(v307, *(_QWORD *)(a1 + 24), aSegoeMdl2Asset_1, 10, 0, 0, 0, 0) == 0 )\"\n ]\n}\n",
+    "stderr": ""
+  }
+}

@@ -1,0 +1,64 @@
+0x7ff88c81ab62  lea     rcx, [rsp+9BE8h+var_9980]
+0x7ff88c81ab69  call    sub_7FF88C82CB80
+0x7ff88c81ab6e  xor     r8d, r8d
+0x7ff88c81ab71  xor     edx, edx
+0x7ff88c81ab73  lea     rcx, aAccuracyBoost; "Accuracy boost"
+0x7ff88c81ab7a  call    sub_7FF88C7CA440
+----
+0x7ff88c81b108  call    sub_7FF88C867B30
+0x7ff88c81b109  movzx   eax, al
+0x7ff88c81b10c  test    eax, eax
+0x7ff88c81b10e  jz      loc_7FF88C81B1B9
+0x7ff88c81b114  xor     r8d, r8d
+0x7ff88c81b117  xor     edx, edx
+0x7ff88c81b119  lea     rcx, aMaximumExtrapo; "Maximum extrapolation"
+0x7ff88c81b120  call    sub_7FF88C7CA440
+----
+0x7ff88c81b376  lea     rcx, [rsp+9BE8h+var_9860]
+0x7ff88c81b37c  call    sub_7FF88C592D60
+0x7ff88c81b381  nop
+0x7ff88c81b382  xor     r8d, r8d
+0x7ff88c81b385  xor     edx, edx
+0x7ff88c81b387  lea     rcx, aMaximumFov; "Maximum FOV"
+0x7ff88c81b38e  call    sub_7FF88C7CA440
+----
+0x7ff88c81b8bb  lea     rcx, [rsp+9BE8h+var_96C8]
+0x7ff88c81b8c1  call    sub_7FF88C592D60
+0x7ff88c81b8c6  nop
+0x7ff88c81b8c7  xor     r8d, r8d
+0x7ff88c81b8ca  xor     edx, edx
+0x7ff88c81b8cc  lea     rcx, aPitch; "Pitch"
+0x7ff88c81b8d3  call    sub_7FF88C7CA440
+----
+0x7ff88c81ba7c  lea     rcx, [rsp+9BE8h+var_96A0]
+0x7ff88c81ba82  call    sub_7FF88C592D60
+0x7ff88c81ba87  nop
+0x7ff88c81ba88  xor     r8d, r8d
+0x7ff88c81ba8b  xor     edx, edx
+0x7ff88c81ba8d  lea     rcx, aYaw; "Yaw"
+0x7ff88c81ba94  call    sub_7FF88C7CA440
+----
+0x7ff88c81bcc6  lea     rcx, [rsp+9BE8h+var_95E8]
+0x7ff88c81bccc  call    sub_7FF88C592D60
+0x7ff88c81bcd1  nop
+0x7ff88c81bcd2  xor     r8d, r8d
+0x7ff88c81bcd5  xor     edx, edx
+0x7ff88c81bcd7  lea     rcx, aYawAutoAdjust; "Yaw auto adjust"
+0x7ff88c81bcde  call    sub_7FF88C7CA440
+----
+0x7ff88c81bff1  lea     rcx, [rsp+9BE8h+var_9508]
+0x7ff88c81bff7  call    sub_7FF88C592D60
+0x7ff88c81bffc  nop
+0x7ff88c81bffd  xor     r8d, r8d
+0x7ff88c81c000  xor     edx, edx
+0x7ff88c81c002  lea     rcx, aManualYawLeftR; "Manual yaw (left / right)"
+0x7ff88c81c009  call    sub_7FF88C7CA440
+----
+0x7ff88c81c1b0  lea     rcx, [rsp+9BE8h+var_9468]
+0x7ff88c81c1b6  call    sub_7FF88C592D60
+0x7ff88c81c1bb  nop
+0x7ff88c81c1bc  xor     r8d, r8d
+0x7ff88c81c1bf  xor     edx, edx
+0x7ff88c81c1c1  lea     rcx, aManualYawForwa; "Manual yaw (forward)"
+0x7ff88c81c1c8  call    sub_7FF88C7CA440
+----

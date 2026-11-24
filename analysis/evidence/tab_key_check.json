@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "f4e871e69ab7",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\662ccfd85c2b.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\n \"5C31D0\": {\n  \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\sub_7FF88C5C31D0.c\",\n  \"len\": 2842,\n  \"head\": \"char __fastcall sub_7FF88C5C31D0(__int64 a1, int a2)\\n{\\n  char result; // al\\n  bool v3; // [rsp+24h] [rbp-24h]\\n  bool v4; // [rsp+28h] [rbp-20h]\\n  bool v5; // [rsp+2Ch] [rbp-1Ch]\\n  bool v6; // [rsp+30h] [rbp-18h]\\n\\n  _CheckForDebuggerJustMyCode(byte_7FF88CEAD358);\\n  switch ( a2 )\\n  {\\n    case 0:\\n      result = sub_7FF88C5C3170(a1, aRage_0);\\n      break;\\n    case 1:\\n      result = sub_7FF88C5C3170(a1, aAa);\\n      break;\\n    case 2:\\n      v3 = (unsigned __int8)sub_7FF88C5C3170(a1, aLegit) != 0\\n        || (unsigned __int8)sub_7FF88C5C3170(a1, aTrigger) != 0\\n        || (unsigned __int8)sub_7FF88C5C3170(a1, aTb) != 0\\n        || (unsigned __int8)sub_7FF88C5C3170(a1, aLgw) != 0\\n        || (unsigned __int8)sub_7FF88C5C3170(a1, aTgw) != 0\\n        || (unsigned __int8)sub_7FF88C5CC090(a1, aSeedPred_0) != 0\\n        || (unsigned __int8)sub_7FF88C5CC090(a1, aAccuracyboost) != 0\\n        || (unsigned __int8)sub_7FF88C5CC090(a1, aStandRecoilcom_0) != 0;\\n      result = v3;\\n      break;\\n    case 3:\\n      v4 = (unsigned __int8)sub_7FF88C5C3170(a1, aVis) != 0\\n        || (unsigned __int8)sub_7FF88C5C3170(a1, aHud) != 0\\n        || (unsigned __int8)sub_7FF88C5C3170(a1, aVisuals) != 0\\n        || (unsigned __int8)sub_7FF88C5C3170(a1, aChs) != 0\\n        || (unsigned __int8)sub_7FF88C5C3170(a1, aChams_53) != 0;\\n      result = v4;\\n      break;\\n    case 4:\\n      v5 = (unsigned __int8)sub_7FF88C5C3170(a1, aMisc) != 0\\n        || (unsigned __int8)sub_7FF88C5CC090(a1, aBhop) != 0\\n        || (unsigned __int8)sub_7FF88C5CC090(a1, aAirStarfe) != 0\\n        || (unsigned __int8)sub_7FF88C5CC090(a1, aNoFall) != 0\\n        || (unsigned __int8)sub_7FF88C5CC090(a1, aEdgejump_0) != 0\\n        || (unsigned __int8)sub_7FF88C5CC090(a1, aEzStrafe_0) != 0\\n        || (unsigned __int8)sub_7FF88C5CC090(a1, aFwalk_0) != 0\\n        || (unsigned __int8)sub_7FF88C5CC090(a1, aStandQuickStop_0) != 0;\\n      result = v5;\\n      break;\\n    case 5:\\n      result = sub_7FF88C5C3170(a1, aSc_19);\\n      break;\\n    case 6:\\n      result = sub_7FF88C5C3170(a1, aPlr);\\n      break;\\n    case 7:\\n      v6 = (unsigned __int8)sub_7FF88C5C3170(a1, aMenu) != 0\\n        || (unsigned __int8)sub_7FF88C5C3170(a1, aConfig) != 0\\n        || (unsigned __int8)sub_7FF88C5C3170(a1, aAntiUntrusted) != 0\\n        || (unsigned __int8)sub_7FF88C5CC090(a1, aStreamerMode_0) != 0\\n        || (unsigned __int8)sub_7FF88C5C3170(a1, aFlagFont) != 0\\n        || (unsigned __int8)sub_7FF88C5CC090(a1, aShadowStrength_0) != 0\\n        || (unsigned __int8)sub_7FF88C5CC090(\"\n }\n}\n",
+    "stderr": ""
+  }
+}

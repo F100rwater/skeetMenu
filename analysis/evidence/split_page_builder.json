@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "ab68e8a2eec0",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\fc9804818b06.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\"split_ok\": true, \"cases\": [{\"tab\": 0, \"start\": \"0x7ff88c819e32\", \"end\": \"0x7ff88c81b6a1\", \"func_end\": \"0x7ff88c81b6a1\", \"pseudo_len\": 4, \"ok\": true, \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\split\\\\tab0.c\"}, {\"tab\": 1, \"start\": \"0x7ff88c81b6a1\", \"end\": \"0x7ff88c81d044\", \"func_end\": \"0x7ff88c81d044\", \"pseudo_len\": 4, \"ok\": true, \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\split\\\\tab1.c\"}, {\"tab\": 2, \"start\": \"0x7ff88c81d044\", \"end\": \"0x7ff88c81de1e\", \"func_end\": \"0x7ff88c81de1e\", \"pseudo_len\": 4, \"ok\": true, \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\split\\\\tab2.c\"}, {\"tab\": 3, \"start\": \"0x7ff88c81de1e\", \"end\": \"0x7ff88c81ea8a\", \"func_end\": \"0x7ff88c81ea8a\", \"pseudo_len\": 4, \"ok\": true, \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\split\\\\tab3.c\"}, {\"tab\": 4, \"start\": \"0x7ff88c81ea8a\", \"end\": \"0x7ff88c822ef5\", \"func_end\": \"0x7ff88c822ef5\", \"pseudo_len\": 4, \"ok\": true, \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\split\\\\tab4.c\"}, {\"tab\": 5, \"start\": \"0x7ff88c822ef5\", \"end\": \"0x7ff88c826892\", \"func_end\": \"0x7ff88c826892\", \"pseudo_len\": 4, \"ok\": true, \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\split\\\\tab5.c\"}, {\"tab\": 6, \"start\": \"0x7ff88c826892\", \"end\": \"0x7ff88c829605\", \"func_end\": \"0x7ff88c829605\", \"pseudo_len\": 4, \"ok\": true, \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\split\\\\tab6.c\"}, {\"tab\": 7, \"start\": \"0x7ff88c829605\", \"end\": \"0x7ff88c82a699\", \"func_end\": \"0x7ff88c82a699\", \"pseudo_len\": 4, \"ok\": true, \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\split\\\\tab7.c\"}, {\"tab\": 8, \"start\": \"0x7ff88c82a699\", \"end\": \"0x7ff88c82b794\", \"func_end\": \"0x7ff88c82b794\", \"pseudo_len\": 4, \"ok\": true, \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\split\\\\tab8.c\"}]}\n",
+    "stderr": ""
+  }
+}

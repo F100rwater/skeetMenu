@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "3d49f64ce508",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\e50ff69b61c0.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\n \"weapon_auto_sniper\": [\n  {\n   \"from\": \"0x7ff88c819f34\",\n   \"type\": 1\n  }\n ],\n \"weapon_ssg08\": [\n  {\n   \"from\": \"0x7ff88c819f43\",\n   \"type\": 1\n  }\n ],\n \"weapon_r8\": [\n  {\n   \"from\": \"0x7ff88c819f61\",\n   \"type\": 1\n  },\n  {\n   \"from\": \"0x7ff88c820b59\",\n   \"type\": 1\n  }\n ],\n \"weapon_deagle\": [\n  {\n   \"from\": \"0x7ff88c819f70\",\n   \"type\": 1\n  },\n  {\n   \"from\": \"0x7ff88c820b68\",\n   \"type\": 1\n  }\n ],\n \"weapon_pistol\": [\n  {\n   \"from\": \"0x7ff88c819f7f\",\n   \"type\": 1\n  }\n ],\n \"aimbot_only\": [\n  {\n   \"from\": \"0x7ff88c81af70\",\n   \"type\": 1\n  }\n ],\n \"yaw_local\": [\n  {\n   \"from\": \"0x7ff88c81bace\",\n   \"type\": 1\n  }\n ],\n \"yaw_backwards\": [\n  {\n   \"from\": \"0x7ff88c81baec\",\n   \"type\": 1\n  }\n ],\n \"disabler_on_shot\": [\n  {\n   \"from\": \"0x7ff88c81c2d9\",\n   \"type\": 1\n  },\n  {\n   \"from\": \"0x7ff88c81c8e7\",\n   \"type\": 1\n  },\n  {\n   \"from\": \"0x7ff88c831e70\",\n   \"type\": 1\n  },\n  {\n   \"from\": \"0x7ff88cad6ef0\",\n   \"type\": 1\n  },\n  {\n   \"from\": \"0x7ff88cad6f08\",\n   \"type\": 1\n  },\n  {\n   \"from\": \"0x7ff88cad6f40\",\n   \"type\": 1\n  },\n  {\n   \"from\": \"0x7ff88cad6f70\",\n   \"type\": 1\n  },\n  {\n   \"from\": \"0x7ff88cad6fa0\",\n   \"type\": 1\n  }\n ],\n \"disabler_slow\": [\n  {\n   \"from\": \"0x7ff88c81c2f7\",\n   \"type\": 1\n  },\n  {\n   \"from\": \"0x7ff88c822617\",\n   \"type\": 1\n  },\n  {\n   \"from\": \"0x7ff88cad8f60\",\n   \"type\": 1\n  },\n  {\n   \"from\": \"0x7ff88cad8f78\",\n   \"type\": 1\n  },\n  {\n   \"from\": \"0x7ff88cad8fb0\",\n   \"type\": 1\n  }\n ]\n}\n",
+    "stderr": ""
+  }
+}

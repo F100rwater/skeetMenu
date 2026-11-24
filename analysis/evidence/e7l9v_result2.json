@@ -1,0 +1,12 @@
+{
+    "export_line_count":  1,
+    "menu":  {
+                 "y":  265,
+                 "x":  236
+             },
+    "key":  "vis_enemy_hpbar_color1",
+    "after_import":  "0xFF1FD4A3",
+    "export_line":  "c|vis_enemy_hpbar_color1=10,20,30,40",
+    "after_import_saved":  "0xff1fd4a3",
+    "init":  "0xFF1FD4A3"
+}

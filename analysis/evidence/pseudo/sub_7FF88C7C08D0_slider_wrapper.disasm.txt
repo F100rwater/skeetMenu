@@ -1,0 +1,30 @@
+0x7ff88c7c08d0  mov     [rsp+arg_18], r9d
+0x7ff88c7c08d5  mov     [rsp+arg_10], r8d
+0x7ff88c7c08da  mov     [rsp+arg_8], rdx
+0x7ff88c7c08df  mov     [rsp+arg_0], rcx
+0x7ff88c7c08e4  push    rdi
+0x7ff88c7c08e5  sub     rsp, 50h
+0x7ff88c7c08e9  lea     rcx, byte_7FF88CEB0EEE
+0x7ff88c7c08f0  call    __CheckForDebuggerJustMyCode
+0x7ff88c7c08f5  mov     eax, [rsp+58h+arg_38]
+0x7ff88c7c08fc  bts     eax, 0Bh
+0x7ff88c7c0900  movss   xmm0, [rsp+58h+arg_40]
+0x7ff88c7c0909  movss   [rsp+58h+var_10], xmm0
+0x7ff88c7c090f  movzx   ecx, [rsp+58h+arg_30]
+0x7ff88c7c0917  mov     [rsp+58h+var_18], cl
+0x7ff88c7c091b  mov     ecx, [rsp+58h+arg_28]
+0x7ff88c7c0922  mov     [rsp+58h+var_20], ecx
+0x7ff88c7c0926  movss   xmm0, cs:dword_7FF88CA57BA4
+0x7ff88c7c092e  movss   [rsp+58h+var_28], xmm0
+0x7ff88c7c0934  mov     [rsp+58h+var_30], eax
+0x7ff88c7c0938  mov     rax, [rsp+58h+arg_20]
+0x7ff88c7c0940  mov     [rsp+58h+var_38], rax
+0x7ff88c7c0945  mov     r9d, [rsp+58h+arg_18]
+0x7ff88c7c094a  mov     r8d, [rsp+58h+arg_10]
+0x7ff88c7c094f  mov     rdx, [rsp+58h+arg_8]
+0x7ff88c7c0954  mov     rcx, [rsp+58h+arg_0]
+0x7ff88c7c0959  call    sub_7FF88C7E18A0
+0x7ff88c7c095e  nop
+0x7ff88c7c095f  add     rsp, 50h
+0x7ff88c7c0963  pop     rdi
+0x7ff88c7c0964  retn

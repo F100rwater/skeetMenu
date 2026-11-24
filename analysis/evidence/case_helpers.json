@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "8c3557ac16c6",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\9fa743d55eb2.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\"disasm\": [{\"label\": \"case2_legit\", \"start\": \"0x7ff88c81d044\", \"end\": \"0x7ff88c81de1e\", \"lines\": 607, \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\819da0_case2_legit.disasm.txt\"}, {\"label\": \"case3_visuals\", \"start\": \"0x7ff88c81de1e\", \"end\": \"0x7ff88c81ea8a\", \"lines\": 551, \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\819da0_case3_visuals.disasm.txt\"}], \"helpers\": [{\"ea\": \"0x7ff88c593880\", \"name\": \"sub_7FF88C593880\", \"size\": 61, \"pseudo_len\": 217, \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\sub_7FF88C593880_7FF88C593880.c\"}, {\"ea\": \"0x7ff88c5938c0\", \"name\": \"sub_7FF88C5938C0\", \"size\": 61, \"pseudo_len\": 217, \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\sub_7FF88C5938C0_7FF88C5938C0.c\"}, {\"ea\": \"0x7ff88c5e84a0\", \"name\": \"sub_7FF88C5E84A0\", \"size\": 36, \"pseudo_len\": 126, \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\sub_7FF88C5E84A0_7FF88C5E84A0.c\"}, {\"ea\": \"0x7ff88c7be890\", \"name\": \"sub_7FF88C7BE890\", \"size\": 2572, \"pseudo_len\": 7539, \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\sub_7FF88C7BE890_7FF88C7BE890.c\"}, {\"ea\": \"0x7ff88c6306f0\", \"name\": \"sub_7FF88C6306F0\", \"size\": 76, \"pseudo_len\": 159, \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\sub_7FF88C6306F0_7FF88C6306F0.c\"}, {\"ea\": \"0x7ff88c7ca440\", \"name\": \"sub_7FF88C7CA440\", \"size\": 762, \"pseudo_len\": 2240, \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\sub_7FF88C7CA440_7FF88C7CA440.c\"}]}\n",
+    "stderr": ""
+  }
+}

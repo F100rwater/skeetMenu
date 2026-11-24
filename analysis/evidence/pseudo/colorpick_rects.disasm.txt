@@ -1,0 +1,60 @@
+0x7ff88c7c69f0  lea     rdx, [rsp+0CB8h+var_558]
+0x7ff88c7c69f1  lea     rcx, [rsp+0CB8h+var_C60]
+0x7ff88c7c69f6  call    sub_7FF88C637480
+0x7ff88c7c69fb  mov     rcx, rax
+0x7ff88c7c69fe  call    sub_7FF88C7B3670
+0x7ff88c7c6a03  nop
+0x7ff88c7c6a04  movss   xmm2, cs:dword_7FF88CACAD44
+0x7ff88c7c6a0c  movss   xmm1, cs:dword_7FF88CA7BBE0
+0x7ff88c7c6a14  lea     rcx, [rsp+0CB8h+var_550]
+0x7ff88c7c6a1c  call    sub_7FF88C6306F0
+0x7ff88c7c6a21  mov     rcx, rax
+0x7ff88c7c6a24  call    sub_7FF88C7B36C0
+0x7ff88c7c6a29  nop
+0x7ff88c7c6a2a  mov     rax, cs:qword_7FF88CE0D2C0
+0x7ff88c7c6a31  add     rax, 8
+0x7ff88c7c6a35  mov     [rsp+0CB8h+var_188], rax
+0x7ff88c7c6a3d  xor     edx, edx
+0x7ff88c7c6a3f  mov     rcx, [rsp+0CB8h+var_188]
+0x7ff88c7c6a47  call    sub_7FF88C75E530
+0x7ff88c7c6a4c  mov     rax, [rax]
+0x7ff88c7c6a4f  mov     [rsp+0CB8h+var_BD0], rax
+0x7ff88c7c6a57  movss   xmm0, cs:dword_7FF88CACAD44
+0x7ff88c7c6a5f  movss   [rsp+0CB8h+var_BC8], xmm0
+0x7ff88c7c6a68  movss   xmm0, cs:dword_7FF88CA7BBE0
+0x7ff88c7c6a70  movss   [rsp+0CB8h+var_BC4], xmm0
+0x7ff88c7c6a79  movss   xmm0, dword ptr [rsp+0CB8h+var_C60+4]
+0x7ff88c7c6a7f  addss   xmm0, dword ptr [rsp+0CB8h+var_C58+4]
+0x7ff88c7c6a85  addss   xmm0, cs:dword_7FF88CA57BA4
+0x7ff88c7c6a8d  movss   [rsp+0CB8h+var_BC0], xmm0
+0x7ff88c7c6a96  movss   xmm0, dword ptr [rsp+0CB8h+var_C60]
+0x7ff88c7c6a9c  subss   xmm0, cs:dword_7FF88CA57BA4
+0x7ff88c7c6aa4  movss   [rsp+0CB8h+var_BBC], xmm0
+0x7ff88c7c6aad  movss   xmm0, [rsp+0CB8h+var_BC0]
+0x7ff88c7c6ab6  addss   xmm0, [rsp+0CB8h+var_BC8]
+0x7ff88c7c6abf  mov     rax, [rsp+0CB8h+var_BD0]
+0x7ff88c7c6ac7  mov     rcx, [rsp+0CB8h+var_BD0]
+0x7ff88c7c6acf  movss   xmm1, dword ptr [rax+30h]
+0x7ff88c7c6ad4  addss   xmm1, dword ptr [rcx+38h]
+0x7ff88c7c6ad9  comiss  xmm0, xmm1
+0x7ff88c7c6adc  jbe     short loc_7FF88C7C6B01
+0x7ff88c7c6ade  movss   xmm0, dword ptr [rsp+0CB8h+var_C60+4]
+0x7ff88c7c6ae4  subss   xmm0, [rsp+0CB8h+var_BC8]
+0x7ff88c7c6aed  subss   xmm0, cs:dword_7FF88CA57BA4
+0x7ff88c7c6af5  mov     rax, cs:qword_7FF88CE0D2C0
+0x7ff88c7c6afc  movss   dword ptr [rax+54h], xmm0
+0x7ff88c7c6b01  movss   xmm0, [rsp+0CB8h+var_BBC]
+0x7ff88c7c6b0a  addss   xmm0, [rsp+0CB8h+var_BC4]
+0x7ff88c7c6b13  mov     rax, [rsp+0CB8h+var_BD0]
+0x7ff88c7c6b1b  mov     rcx, [rsp+0CB8h+var_BD0]
+0x7ff88c7c6b23  movss   xmm1, dword ptr [rax+2Ch]
+0x7ff88c7c6b28  addss   xmm1, dword ptr [rcx+34h]
+0x7ff88c7c6b2d  comiss  xmm0, xmm1
+0x7ff88c7c6b30  jbe     short loc_7FF88C7C6B69
+0x7ff88c7c6b32  mov     rax, [rsp+0CB8h+var_BD0]
+0x7ff88c7c6b3a  mov     rcx, [rsp+0CB8h+var_BD0]
+0x7ff88c7c6b42  movss   xmm0, dword ptr [rax+2Ch]
+0x7ff88c7c6b47  addss   xmm0, dword ptr [rcx+34h]
+0x7ff88c7c6b4c  subss   xmm0, [rsp+0CB8h+var_BC4]
+0x7ff88c7c6b55  subss   xmm0, cs:X
+0x7ff88c7c6b5d  mov     rax, cs:qword_7FF88CE0D2C0

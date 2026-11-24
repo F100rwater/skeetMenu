@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "5d1d4eb8d585",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\8d637f44217a.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\"size\": 16376, \"magic\": \"00010000000b0080\", \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\queries\\\\visual_category_2026-11-24\\\\visualcat_font.bin\"}\n",
+    "stderr": ""
+  }
+}

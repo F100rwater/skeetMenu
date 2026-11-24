@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "6d1a0286edf0",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\802e3a127c31.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "[\n {\n  \"from\": \"0x7FF88C8996BA\",\n  \"func\": \"0x7FF88C895BB0\",\n  \"type\": 17\n },\n {\n  \"from\": \"0x7FF88CF3C8F0\",\n  \"func\": \"0xFFFFFFFFFFFFFFFF\",\n  \"type\": 1\n }\n]\n",
+    "stderr": ""
+  }
+}

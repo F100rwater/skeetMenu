@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "e99194fbea79",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\29c81ac6fc5d.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\n \"SSG 08\": [\n  {\n   \"ea\": \"0x7ff88ca6acc0\",\n   \"len\": 7\n  },\n  {\n   \"ea\": \"0x7ff88cae025c\",\n   \"len\": 7\n  }\n ],\n \"On shot\": [\n  {\n   \"ea\": \"0x7ff88cadb178\",\n   \"len\": 8\n  }\n ],\n \"Slow motion\": [\n  {\n   \"ea\": \"0x7ff88cadd6d0\",\n   \"len\": 12\n  }\n ],\n \"Always\": [\n  {\n   \"ea\": \"0x7ff88cadf7b8\",\n   \"len\": 7\n  }\n ],\n \"Auto Sniper\": [\n  {\n   \"ea\": \"0x7ff88cae0250\",\n   \"len\": 12\n  }\n ],\n \"R8 Revolver\": [\n  {\n   \"ea\": \"0x7ff88cae0268\",\n   \"len\": 12\n  }\n ],\n \"Desert Eagle\": [\n  {\n   \"ea\": \"0x7ff88cae0278\",\n   \"len\": 13\n  }\n ],\n \"Pistol\": [\n  {\n   \"ea\": \"0x7ff88cae0288\",\n   \"len\": 7\n  },\n  {\n   \"ea\": \"0x7ff88cb015ec\",\n   \"len\": 7\n  }\n ],\n \"Aimbot only\": [\n  {\n   \"ea\": \"0x7ff88cae04c8\",\n   \"len\": 12\n  }\n ],\n \"Local view\": [\n  {\n   \"ea\": \"0x7ff88cae0a90\",\n   \"len\": 11\n  }\n ],\n \"At targets\": [\n  {\n   \"ea\": \"0x7ff88cae0aa0\",\n   \"len\": 11\n  }\n ],\n \"Backwards\": [\n  {\n   \"ea\": \"0x7ff88cae0ab0\",\n   \"len\": 10\n  }\n ],\n \"Freeze time\": [\n  {\n   \"ea\": \"0x7ff88cae0c00\",\n   \"len\": 12\n  }\n ]\n}\n",
+    "stderr": ""
+  }
+}

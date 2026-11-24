@@ -1,0 +1,27 @@
+{
+  "database": {
+    "instance_id": "51416f176eff",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\d38848e70944.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\n \"scale_table\": [\n  0.0,\n  1.0,\n  1.25,\n  1.5,\n  1.75,\n  2.0,\n  2.5\n ],\n \"A771A0\": 2.5,\n \"A771A4\": 4.0,\n \"A57BA4\": 1.0,\n \"CA69F60\": 0.0,\n \"funcs\": {\n  \"0x7ff88c69f2b0\": \"float __fastcall sub_7FF88C69F2B0(float a1)\\n{\\n  _CheckForDebuggerJustMyCode(&unk_7FF88CEADFED);\\n  return floorf(a1);\\n}\\n\",\n  \"0x7ff88c895900\": \"float sub_7FF88C895900()\\n{\\n  int v1; // [rsp+30h] [rbp-28h]\\n  HDC hdc; // [rsp+38h] [rbp-20h]\\n  int DeviceCaps; // [rsp+40h] [rbp-18h]\\n\\n  _CheckForDebuggerJustMyCode(&unk_7FF88CEB18E3);\\n  v1 = 96;\\n  hdc = GetDC(nullptr);\\n  if ( hdc != nullptr )\\n  {\\n    DeviceCaps = GetDeviceCaps(hdc, 88);\\n    ReleaseDC(nullptr, hdc);\\n    if ( DeviceCaps > 0 )\\n      v1 = DeviceCaps;\\n  }\\n  return (float)v1 / *(float *)&dword_7FF88CABB52C;\\n}\\n\"\n }\n}\n",
+    "stderr": ""
+  },
+  "isolation": {
+    "source": "C:\\work\\gs_imgui\\gs (1)_dump.dll.i64",
+    "opened": "C:\\Users\\hj4kleet\\AppData\\Local\\Temp\\ida-re-gs (1)_dump.dll-4apuyukq\\gs (1)_dump.dll.i64",
+    "copied": [
+      "C:\\work\\gs_imgui\\gs (1)_dump.dll.i64"
+    ],
+    "ignored": [],
+    "master_unchanged": true,
+    "saved": false,
+    "kept_copy": false
+  }
+}

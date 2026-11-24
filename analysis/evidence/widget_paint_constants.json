@@ -1,0 +1,182 @@
+{
+ "functions": [
+  {
+   "ea": "0x7ff88c7be890",
+   "name": "sub_7FF88C7BE890",
+   "note": "checkbox",
+   "size": 2572,
+   "error": null,
+   "pseudo_len": 7539,
+   "path": "C:\\work\\gs_imgui\\analysis\\evidence\\pseudo\\sub_7FF88C7BE890_7FF88C7BE890.c",
+   "hex_literals": [
+    "0x2F2F2F",
+    "0x373737",
+    "0x4D4D4D",
+    "0x555555",
+    "0xB6B665",
+    "0xC0C0C",
+    "0xCDCDCD"
+   ]
+  },
+  {
+   "ea": "0x7ff88c7c8cd0",
+   "name": "sub_7FF88C7C8CD0",
+   "note": "keybind",
+   "size": 3162,
+   "error": null,
+   "pseudo_len": 8617,
+   "path": "C:\\work\\gs_imgui\\analysis\\evidence\\pseudo\\sub_7FF88C7C8CD0_7FF88C7C8CD0.c",
+   "hex_literals": [
+    "0x100046",
+    "0x10101",
+    "0xFF0000",
+    "0xFFFFFF"
+   ]
+  },
+  {
+   "ea": "0x7ff88c7c0a00",
+   "name": "sub_7FF88C7C0A00",
+   "note": "combo",
+   "size": 986,
+   "error": null,
+   "pseudo_len": 2744,
+   "path": "C:\\work\\gs_imgui\\analysis\\evidence\\pseudo\\sub_7FF88C7C0A00_7FF88C7C0A00.c",
+   "hex_literals": [
+    "0x40000000"
+   ]
+  },
+  {
+   "ea": "0x7ff88c7c08d0",
+   "name": "sub_7FF88C7C08D0",
+   "note": "slider_wrapper",
+   "size": 149,
+   "error": null,
+   "pseudo_len": 266,
+   "path": "C:\\work\\gs_imgui\\analysis\\evidence\\pseudo\\sub_7FF88C7C08D0_7FF88C7C08D0.c",
+   "hex_literals": []
+  },
+  {
+   "ea": "0x7ff88c7c0970",
+   "name": "sub_7FF88C7C0970",
+   "note": "slider_float",
+   "size": 131,
+   "error": null,
+   "pseudo_len": 256,
+   "path": "C:\\work\\gs_imgui\\analysis\\evidence\\pseudo\\sub_7FF88C7C0970_7FF88C7C0970.c",
+   "hex_literals": []
+  },
+  {
+   "ea": "0x7ff88c7c6100",
+   "name": "sub_7FF88C7C6100",
+   "note": "color",
+   "size": 11207,
+   "error": null,
+   "pseudo_len": 34361,
+   "path": "C:\\work\\gs_imgui\\analysis\\evidence\\pseudo\\sub_7FF88C7C6100_7FF88C7C6100.c",
+   "hex_literals": [
+    "0x646464",
+    "0x969696",
+    "0xC0C0C",
+    "0xFF000000",
+    "0xFFFFFF"
+   ]
+  },
+  {
+   "ea": "0x7ff88c7ca440",
+   "name": "sub_7FF88C7CA440",
+   "note": "group",
+   "size": 762,
+   "error": null,
+   "pseudo_len": 2240,
+   "path": "C:\\work\\gs_imgui\\analysis\\evidence\\pseudo\\sub_7FF88C7CA440_7FF88C7CA440.c",
+   "hex_literals": [
+    "0x10000",
+    "0xB6B665",
+    "0xCDCDCD"
+   ]
+  },
+  {
+   "ea": "0x7ff88c7b76d0",
+   "name": "sub_7FF88C7B76D0",
+   "note": "section_tabs",
+   "size": 9603,
+   "error": null,
+   "pseudo_len": 29542,
+   "path": "C:\\work\\gs_imgui\\analysis\\evidence\\pseudo\\sub_7FF88C7B76D0_7FF88C7B76D0.c",
+   "hex_literals": [
+    "0x100000",
+    "0x100020",
+    "0x171717",
+    "0x2000000",
+    "0x20000000",
+    "0x282828",
+    "0x400000",
+    "0x800000",
+    "0xA3D41F",
+    "0xC0C0C",
+    "0xCDCDCD",
+    "0xF0F0F"
+   ]
+  },
+  {
+   "ea": "0x7ff88c7bb3f0",
+   "name": "sub_7FF88C7BB3F0",
+   "note": "tab_button",
+   "size": 10464,
+   "error": null,
+   "pseudo_len": 29970,
+   "path": "C:\\work\\gs_imgui\\analysis\\evidence\\pseudo\\sub_7FF88C7BB3F0_7FF88C7BB3F0.c",
+   "hex_literals": [
+    "0x20000",
+    "0x282828",
+    "0x800000",
+    "0xC0C0C",
+    "0xC8C8C8",
+    "0xFFFFFF"
+   ]
+  },
+  {
+   "ea": "0x7ff88c7bf2b0",
+   "name": "sub_7FF88C7BF2B0",
+   "note": "tooltip_or_hint",
+   "size": 3052,
+   "error": null,
+   "pseudo_len": 7323,
+   "path": "C:\\work\\gs_imgui\\analysis\\evidence\\pseudo\\sub_7FF88C7BF2B0_7FF88C7BF2B0.c",
+   "hex_literals": [
+    "0x232323",
+    "0x3C3C3C",
+    "0x90D29C",
+    "0xCDCDCD"
+   ]
+  },
+  {
+   "ea": "0x7ff88c7d0ad0",
+   "name": "sub_7FF88C7D0AD0",
+   "note": "config_list",
+   "size": 1214,
+   "error": null,
+   "pseudo_len": 3590,
+   "path": "C:\\work\\gs_imgui\\analysis\\evidence\\pseudo\\sub_7FF88C7D0AD0_7FF88C7D0AD0.c",
+   "hex_literals": [
+    "0x40006"
+   ]
+  },
+  {
+   "ea": "0x7ff88c7d0fa0",
+   "name": "sub_7FF88C7D0FA0",
+   "note": "config_edit",
+   "size": 3390,
+   "error": null,
+   "pseudo_len": 10799,
+   "path": "C:\\work\\gs_imgui\\analysis\\evidence\\pseudo\\sub_7FF88C7D0FA0_7FF88C7D0FA0.c",
+   "hex_literals": [
+    "0x282828",
+    "0x414141",
+    "0x646464",
+    "0xFFFFFF"
+   ]
+  }
+ ],
+ "constants": {}
+}

@@ -1,0 +1,50 @@
+0x7FF88C7B3AE9  lea     rdx, [rsp+0DB8h+var_D50]
+0x7FF88C7B3AEE  mov     rcx, [rsp+0DB8h+var_3D0]
+0x7FF88C7B3AF6  call    sub_7FF88C8A3D90
+0x7FF88C7B3AFB  lea     rcx, unk_7FF88CE164C8
+0x7FF88C7B3B02  call    sub_7FF88C635DC0
+0x7FF88C7B3B07  mov     [rsp+0DB8h+var_3C8], rax
+0x7FF88C7B3B0F  mov     dl, 1
+0x7FF88C7B3B11  mov     rcx, [rsp+0DB8h+var_3C8]
+0x7FF88C7B3B19  call    sub_7FF88C8A4380
+0x7FF88C7B3B1E  nop
+0x7FF88C7B3B1F  lea     rcx, unk_7FF88CE164C8
+0x7FF88C7B3B26  call    sub_7FF88C635DC0
+0x7FF88C7B3B2B  mov     [rsp+0DB8h+var_3C0], rax
+0x7FF88C7B3B33  mov     rax, [rsp+0DB8h+var_D78]
+0x7FF88C7B3B38  mov     eax, [rax+70h]
+0x7FF88C7B3B3B  and     eax, 0FFh
+0x7FF88C7B3B40  shl     eax, 18h
+0x7FF88C7B3B43  or      eax, 0FF0000h
+0x7FF88C7B3B48  or      eax, 0FF00h
+0x7FF88C7B3B4D  or      eax, 0FFh
+0x7FF88C7B3B52  mov     [rsp+0DB8h+var_3B8], eax
+0x7FF88C7B3B59  mov     rax, [rsp+0DB8h+var_D70]
+0x7FF88C7B3B5E  mov     rax, [rax+34h]
+0x7FF88C7B3B62  mov     [rsp+0DB8h+var_C18], rax
+0x7FF88C7B3B6A  mov     rax, [rsp+0DB8h+var_C18]
+0x7FF88C7B3B72  mov     [rsp+0DB8h+var_C08], rax
+0x7FF88C7B3B7A  mov     rax, [rsp+0DB8h+var_C08]
+0x7FF88C7B3B82  mov     [rsp+0DB8h+var_BF8], rax
+0x7FF88C7B3B8A  mov     rax, [rsp+0DB8h+var_BF8]
+0x7FF88C7B3B92  mov     [rsp+0DB8h+var_BE8], rax
+0x7FF88C7B3B9A  mov     rax, [rsp+0DB8h+var_D70]
+0x7FF88C7B3B9F  mov     rax, [rax+2Ch]
+0x7FF88C7B3BA3  mov     [rsp+0DB8h+var_C20], rax
+0x7FF88C7B3BAB  mov     rax, [rsp+0DB8h+var_C20]
+0x7FF88C7B3BB3  mov     [rsp+0DB8h+var_C10], rax
+0x7FF88C7B3BBB  mov     rax, [rsp+0DB8h+var_C10]
+0x7FF88C7B3BC3  mov     [rsp+0DB8h+var_C00], rax
+0x7FF88C7B3BCB  mov     rax, [rsp+0DB8h+var_C00]
+0x7FF88C7B3BD3  mov     [rsp+0DB8h+var_BF0], rax
+0x7FF88C7B3BDB  lea     rcx, unk_7FF88CE164C8
+0x7FF88C7B3BE2  call    sub_7FF88C635DC0
+0x7FF88C7B3BE7  mov     rcx, rax
+0x7FF88C7B3BEA  call    sub_7FF88C7FA310
+0x7FF88C7B3BEF  mov     [rsp+0DB8h+var_3B0], rax
+0x7FF88C7B3BF7  mov     eax, [rsp+0DB8h+var_3B8]
+0x7FF88C7B3BFE  mov     [rsp+0DB8h+var_D98], eax
+0x7FF88C7B3C02  mov     r9, [rsp+0DB8h+var_BE8]
+0x7FF88C7B3C0A  mov     r8, [rsp+0DB8h+var_BF0]
+0x7FF88C7B3C12  mov     rdx, [rsp+0DB8h+var_3B0]
+0x7FF88C7B3C1A  mov     rcx, [rsp+0DB8h+var_3C0]

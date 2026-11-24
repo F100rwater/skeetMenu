@@ -1,0 +1,27 @@
+{
+  "database": {
+    "instance_id": "3cf50a25538b",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\264401d46f55.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\n \"names\": {\n  \"aMain\": {\n   \"ea\": \"0x7ff88cabd0dc\",\n   \"bytes\": \"4d61696e00000000000000004167656e7420507265766965770000004d6f6465\",\n   \"xrefs\": [\n    {\n     \"from\": \"0x7ff88c7c18c4\",\n     \"func\": \"0x7ff88c7c1880\",\n     \"func_name\": \"sub_7FF88C7C1880\",\n     \"text\": \"lea     rcx, aMain; \\\"Main\\\"\"\n    }\n   ]\n  },\n  \"aMain_0\": {\n   \"ea\": \"0x7ff88cacb7d0\",\n   \"bytes\": \"4d61696e00000000436f756e7465722d537472696b652032000000004d61696e\",\n   \"xrefs\": [\n    {\n     \"from\": \"0x7ff88c80d924\",\n     \"func\": \"0x7ff88c80d290\",\n     \"func_name\": \"sub_7FF88C80D290\",\n     \"text\": \"lea     rcx, aMain_0; \\\"Main\\\"\"\n    }\n   ]\n  },\n  \"aMain_1\": {\n   \"ea\": \"0x7ff88cacb7ec\",\n   \"bytes\": \"4d61696e0000000000000000726167655f6163746976655f776561706f6e5f63\",\n   \"xrefs\": [\n    {\n     \"from\": \"0x7ff88c80dfe6\",\n     \"func\": \"0x7ff88c80d290\",\n     \"func_name\": \"sub_7FF88C80D290\",\n     \"text\": \"lea     rcx, aMain_1; \\\"Main\\\"\"\n    }\n   ]\n  },\n  \"aMain_2\": {\n   \"ea\": \"0x7ff88cacb824\",\n   \"bytes\": \"4d61696e00000000410000004700000041000000410000004100000045000000\",\n   \"xrefs\": [\n    {\n     \"from\": \"0x7ff88c80e6a7\",\n     \"func\": \"0x7ff88c80d290\",\n     \"func_name\": \"sub_7FF88C80D290\",\n     \"text\": \"lea     rcx, aMain_2; \\\"Main\\\"\"\n    }\n   ]\n  },\n  \"aMain_3\": {\n   \"ea\": \"0x7ff88cacb864\",\n   \"bytes\": \"4d61696e0000000000000000436f6e6669726d6174696f6e0000000041726520\",\n   \"xrefs\": [\n    {\n     \"from\": \"0x7ff88c815041\",\n     \"func\": \"0x7ff88c814f20\",\n     \"func_name\": \"sub_7FF88C814F20\",\n     \"text\": \"lea     rcx, aMain_3; \\\"Main\\\"\"\n    }\n   ]\n  },\n  \"aMain_4\": {\n   \"ea\": \"0x7ff88caec640\",\n   \"bytes\": \"4d61696e000000000000000000000000433a5c50726f6772616d2046696c6573\",\n   \"xrefs\": [\n    {\n     \"from\": \"0x7ff88c872499\",\n     \"func\": \"0x7ff88c872440\",\n     \"func_name\": \"sub_7FF88C872440\",\n     \"text\": \"lea     rcx, aMain_4; \\\"Main\\\"\"\n    }\n   ]\n  }\n },\n \"exports\": [\n  {\n   \"index\": 0,\n   \"ordinal\": 140705487423472,\n   \"ea\": \"0x7ff88c9887f0\",\n   \"name\": \"DllEntryPoint\"\n  }\n ]\n}\n",
+    "stderr": ""
+  },
+  "isolation": {
+    "source": "C:\\work\\gs_imgui\\gs (1)_dump.dll.i64",
+    "opened": "C:\\Users\\hj4kleet\\AppData\\Local\\Temp\\ida-re-gs (1)_dump.dll-18s17v5z\\gs (1)_dump.dll.i64",
+    "copied": [
+      "C:\\work\\gs_imgui\\gs (1)_dump.dll.i64"
+    ],
+    "ignored": [],
+    "master_unchanged": true,
+    "saved": false,
+    "kept_copy": false
+  }
+}

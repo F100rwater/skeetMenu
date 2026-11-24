@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "eeac12a2fb56",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\cb5a95c4b54a.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "[\n {\n  \"name\": \"menu_bg_a\",\n  \"ea\": \"0x7ff88cc27200\",\n  \"size_ptr\": \"0x7ff88cabb610\",\n  \"size\": 40778,\n  \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\extracted\\\\menu_bg_a.bin\",\n  \"magic\": \"89504e470d0a1a0a0000000d49484452\",\n  \"ascii_magic\": \"PNG\\r\\n\\u001a\\n\"\n },\n {\n  \"name\": \"menu_bg_b\",\n  \"ea\": \"0x7ff88cbbe3d0\",\n  \"size_ptr\": \"0x7ff88cab0b30\",\n  \"size\": 1394,\n  \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\extracted\\\\menu_bg_b.bin\",\n  \"magic\": \"89504e470d0a1a0a0000000d49484452\",\n  \"ascii_magic\": \"PNG\\r\\n\\u001a\\n\"\n }\n]\n",
+    "stderr": ""
+  }
+}

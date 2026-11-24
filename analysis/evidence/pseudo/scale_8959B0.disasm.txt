@@ -1,0 +1,41 @@
+0x7ff88c8959b0  mov     [rsp+arg_0], ecx
+0x7ff88c8959b4  push    rdi
+0x7ff88c8959b5  sub     rsp, 40h
+0x7ff88c8959b9  lea     rcx, byte_7FF88CEB18E3
+0x7ff88c8959c0  call    __CheckForDebuggerJustMyCode
+0x7ff88c8959c5  nop
+0x7ff88c8959c6  cmp     [rsp+48h+arg_0], 0
+0x7ff88c8959cb  jl      short loc_7FF88C8959D8
+0x7ff88c8959cd  call    sub_7FF88C895980
+0x7ff88c8959d2  cmp     [rsp+48h+arg_0], eax
+0x7ff88c8959d6  jl      short loc_7FF88C8959E0
+0x7ff88c8959d8  mov     [rsp+48h+arg_0], 0
+0x7ff88c8959e0  movsxd  rax, [rsp+48h+arg_0]
+0x7ff88c8959e5  lea     rcx, flt_7FF88CAF4A00
+0x7ff88c8959ec  movss   xmm0, dword ptr [rcx+rax*4]
+0x7ff88c8959f1  movss   [rsp+48h+var_18], xmm0
+0x7ff88c8959f7  movss   xmm0, [rsp+48h+var_18]
+0x7ff88c8959fd  comiss  xmm0, cs:dword_7FF88CA69F60
+0x7ff88c895a04  jbe     short loc_7FF88C895A0E
+0x7ff88c895a06  movss   xmm0, [rsp+48h+var_18]
+0x7ff88c895a0c  jmp     short loc_7FF88C895A76
+0x7ff88c895a0e  call    sub_7FF88C895900
+0x7ff88c895a13  mulss   xmm0, cs:dword_7FF88CA771A4
+0x7ff88c895a1b  addss   xmm0, cs:dword_7FF88CA69F70
+0x7ff88c895a23  call    sub_7FF88C69F2B0
+0x7ff88c895a28  divss   xmm0, cs:dword_7FF88CA771A4
+0x7ff88c895a30  movss   [rsp+48h+var_14], xmm0
+0x7ff88c895a36  movss   xmm0, cs:dword_7FF88CA57BA4
+0x7ff88c895a3e  comiss  xmm0, [rsp+48h+var_14]
+0x7ff88c895a43  jbe     short loc_7FF88C895A53
+0x7ff88c895a45  movss   xmm0, cs:dword_7FF88CA57BA4
+0x7ff88c895a4d  movss   [rsp+48h+var_14], xmm0
+0x7ff88c895a53  movss   xmm0, [rsp+48h+var_14]
+0x7ff88c895a59  comiss  xmm0, cs:dword_7FF88CA771A0
+0x7ff88c895a60  jbe     short loc_7FF88C895A70
+0x7ff88c895a62  movss   xmm0, cs:dword_7FF88CA771A0
+0x7ff88c895a6a  movss   [rsp+48h+var_14], xmm0
+0x7ff88c895a70  movss   xmm0, [rsp+48h+var_14]
+0x7ff88c895a76  add     rsp, 40h
+0x7ff88c895a7a  pop     rdi
+0x7ff88c895a7b  retn

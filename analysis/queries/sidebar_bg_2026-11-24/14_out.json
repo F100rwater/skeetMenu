@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "7ad145a691c7",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\873aca719f13.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\n \"ACAC98\": {\n  \"u32\": \"0x41A80000\",\n  \"f32\": 21.0,\n  \"i32\": 1101529088\n },\n \"ACAD00\": {\n  \"u32\": \"0x42940000\",\n  \"f32\": 74.0,\n  \"i32\": 1116995584\n },\n \"A771A8\": {\n  \"u32\": \"0x40C00000\",\n  \"f32\": 6.0,\n  \"i32\": 1086324736\n },\n \"A771DC\": {\n  \"u32\": \"0x42800000\",\n  \"f32\": 64.0,\n  \"i32\": 1115684864\n },\n \"ACAD74\": {\n  \"u32\": \"0x44040000\",\n  \"f32\": 528.0,\n  \"i32\": 1141112832\n },\n \"ACAD04\": {\n  \"u32\": \"0x42960000\",\n  \"f32\": 75.0,\n  \"i32\": 1117126656\n },\n \"ACAC80\": {\n  \"u32\": \"0x41300000\",\n  \"f32\": 11.0,\n  \"i32\": 1093664768\n },\n \"A69F68\": {\n  \"u32\": \"0x3A83126F\",\n  \"f32\": 0.0010000000474974513,\n  \"i32\": 981668463\n },\n \"A69F70\": {\n  \"u32\": \"0x3F000000\",\n  \"f32\": 0.5,\n  \"i32\": 1056964608\n },\n \"A8C858\": {\n  \"u32\": \"0x45800000\",\n  \"f32\": 4096.0,\n  \"i32\": 1166016512\n }\n}\n",
+    "stderr": ""
+  }
+}

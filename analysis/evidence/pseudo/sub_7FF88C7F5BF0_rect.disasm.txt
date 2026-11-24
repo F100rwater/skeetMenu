@@ -1,0 +1,56 @@
+0x7ff88c7f5bf0  mov     [rsp+arg_10], r8
+0x7ff88c7f5bf5  mov     [rsp+arg_8], rdx
+0x7ff88c7f5bfa  mov     [rsp+arg_0], rcx
+0x7ff88c7f5bff  push    rdi
+0x7ff88c7f5c00  sub     rsp, 20h
+0x7ff88c7f5c04  lea     rcx, unk_7FF88CEB0EC8
+0x7ff88c7f5c0b  call    __CheckForDebuggerJustMyCode
+0x7ff88c7f5c10  mov     rax, [rsp+28h+arg_8]
+0x7ff88c7f5c15  mov     rax, [rax]
+0x7ff88c7f5c18  mov     rcx, [rsp+28h+arg_0]
+0x7ff88c7f5c1d  mov     [rcx], rax
+0x7ff88c7f5c20  mov     rax, [rsp+28h+arg_10]
+0x7ff88c7f5c25  mov     rax, [rax]
+0x7ff88c7f5c28  mov     rcx, [rsp+28h+arg_0]
+0x7ff88c7f5c2d  mov     [rcx+8], rax
+0x7ff88c7f5c31  mov     rax, [rsp+28h+arg_0]
+0x7ff88c7f5c36  add     rsp, 20h
+0x7ff88c7f5c3a  pop     rdi
+0x7ff88c7f5c3b  retn
+0x7ff88c7f5c3c  align 20h
+0x7ff88c7f5c40  movss   [rsp+arg_18], xmm3
+0x7ff88c7f5c46  movss   [rsp+arg_10], xmm2
+0x7ff88c7f5c4c  movss   [rsp+arg_8], xmm1
+0x7ff88c7f5c52  mov     [rsp+arg_0], rcx
+0x7ff88c7f5c57  push    rdi
+0x7ff88c7f5c58  sub     rsp, 30h
+0x7ff88c7f5c5c  lea     rcx, unk_7FF88CEB0EC8
+0x7ff88c7f5c63  call    __CheckForDebuggerJustMyCode
+0x7ff88c7f5c68  mov     rax, [rsp+38h+arg_0]
+0x7ff88c7f5c6d  mov     [rsp+38h+var_18], rax
+0x7ff88c7f5c72  movss   xmm2, [rsp+38h+arg_10]
+0x7ff88c7f5c78  movss   xmm1, [rsp+38h+arg_8]
+0x7ff88c7f5c7e  mov     rcx, [rsp+38h+var_18]
+0x7ff88c7f5c83  call    sub_7FF88C6306F0
+0x7ff88c7f5c88  mov     rax, [rsp+38h+arg_0]
+0x7ff88c7f5c8d  add     rax, 8
+0x7ff88c7f5c91  mov     [rsp+38h+var_10], rax
+0x7ff88c7f5c96  movss   xmm2, [rsp+38h+arg_20]
+0x7ff88c7f5c9c  movss   xmm1, [rsp+38h+arg_18]
+0x7ff88c7f5ca2  mov     rcx, [rsp+38h+var_10]
+0x7ff88c7f5ca7  call    sub_7FF88C6306F0
+0x7ff88c7f5cac  nop
+0x7ff88c7f5cad  mov     rax, [rsp+38h+arg_0]
+0x7ff88c7f5cb2  add     rsp, 30h
+0x7ff88c7f5cb6  pop     rdi
+0x7ff88c7f5cb7  retn
+0x7ff88c7f5cb8  align 20h
+0x7ff88c7f5cc0  mov     [rsp+arg_0], rcx
+0x7ff88c7f5cc5  push    rdi
+0x7ff88c7f5cc6  sub     rsp, 30h
+0x7ff88c7f5cca  lea     rcx, unk_7FF88CEB0EC8
+0x7ff88c7f5cd1  call    __CheckForDebuggerJustMyCode
+0x7ff88c7f5cd6  mov     rax, [rsp+38h+arg_0]
+0x7ff88c7f5cdb  mov     [rsp+38h+var_18], rax
+0x7ff88c7f5ce0  movss   xmm2, cs:dword_7FF88CA7724C
+0x7ff88c7f5ce8  movss   xmm1, cs:dword_7FF88CA7724C

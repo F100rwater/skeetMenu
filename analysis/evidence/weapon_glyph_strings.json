@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "d141cd75227d",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\5df6b5bb91d1.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\n \"table\": \"0x7ff88caca8b0\",\n \"entries\": [\n  {\n   \"i\": 0,\n   \"ptr\": \"0x7ff88ca69396\",\n   \"text\": \"\",\n   \"hex\": \"0000000000000000000063616e6e6f7420636f6e737472756374206120737472\"\n  },\n  {\n   \"i\": 1,\n   \"ptr\": \"0x7ff88caca8f0\",\n   \"text\": \"Y\",\n   \"hex\": \"59000000610000005a0000004a00000041000000470000006800000000000000\"\n  },\n  {\n   \"i\": 2,\n   \"ptr\": \"0x7ff88caca8f4\",\n   \"text\": \"a\",\n   \"hex\": \"610000005a0000004a000000410000004700000068000000000000005f5f7363\"\n  },\n  {\n   \"i\": 3,\n   \"ptr\": \"0x7ff88caca8f8\",\n   \"text\": \"Z\",\n   \"hex\": \"5a0000004a000000410000004700000068000000000000005f5f7363726f6c6c\"\n  },\n  {\n   \"i\": 4,\n   \"ptr\": \"0x7ff88caca8fc\",\n   \"text\": \"J\",\n   \"hex\": \"4a000000410000004700000068000000000000005f5f7363726f6c6c6261725f\"\n  },\n  {\n   \"i\": 5,\n   \"ptr\": \"0x7ff88caca900\",\n   \"text\": \"A\",\n   \"hex\": \"410000004700000068000000000000005f5f7363726f6c6c6261725f5f000000\"\n  },\n  {\n   \"i\": 6,\n   \"ptr\": \"0x7ff88caca904\",\n   \"text\": \"G\",\n   \"hex\": \"4700000068000000000000005f5f7363726f6c6c6261725f5f00000008000000\"\n  },\n  {\n   \"i\": 7,\n   \"ptr\": \"0x7ff88caca908\",\n   \"text\": \"h\",\n   \"hex\": \"68000000000000005f5f7363726f6c6c6261725f5f0000000800000000000000\"\n  },\n  {\n   \"i\": 8,\n   \"ptr\": \"0x6100000059\",\n   \"text\": \"ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ\",\n   \"hex\": \"ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff\"\n  },\n  {\n   \"i\": 9,\n   \"ptr\": \"0x4a0000005a\",\n   \"text\": \"ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ\",\n   \"hex\": \"ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff\"\n  }\n ]\n}\n",
+    "stderr": ""
+  }
+}

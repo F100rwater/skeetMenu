@@ -1,0 +1,47 @@
+0x7ff88c7e1b00  mov     ecx, [rsp+0AF8h+arg_10]
+0x7ff88c7e1b04  mov     [rax], ecx
+0x7ff88c7e1b06  movzx   eax, [rsp+0AF8h+var_9A4]
+0x7ff88c7e1b0e  test    eax, eax
+0x7ff88c7e1b10  jz      short loc_7FF88C7E1B20
+0x7ff88c7e1b12  xorps   xmm0, xmm0
+0x7ff88c7e1b15  movss   [rsp+0AF8h+var_1E8], xmm0
+0x7ff88c7e1b1e  jmp     short loc_7FF88C7E1B3A
+0x7ff88c7e1b20  movss   xmm0, [rsp+0AF8h+var_9AC]
+0x7ff88c7e1b29  addss   xmm0, cs:dword_7FF88CA771A4
+0x7ff88c7e1b31  movss   [rsp+0AF8h+var_1E8], xmm0
+0x7ff88c7e1b3a  movss   xmm0, [rsp+0AF8h+var_1E8]
+0x7ff88c7e1b43  movss   [rsp+0AF8h+var_984], xmm0
+0x7ff88c7e1b4c  mov     rax, [rsp+0AF8h+var_AA0]
+0x7ff88c7e1b51  add     rax, 3Ch ; '<'
+0x7ff88c7e1b55  mov     [rsp+0AF8h+var_1E0], rax
+0x7ff88c7e1b5d  movss   xmm2, cs:dword_7FF88CACAC78
+0x7ff88c7e1b65  movss   xmm1, cs:dword_7FF88CACADA4
+0x7ff88c7e1b6d  lea     rcx, [rsp+0AF8h+var_694]
+0x7ff88c7e1b75  call    sub_7FF88C6306F0
+0x7ff88c7e1b7a  mov     r8, rax
+0x7ff88c7e1b7d  lea     rdx, [rsp+0AF8h+var_68C]
+0x7ff88c7e1b85  mov     rcx, [rsp+0AF8h+var_1E0]
+0x7ff88c7e1b8d  call    sub_7FF88C637420
+0x7ff88c7e1b92  mov     [rsp+0AF8h+var_1D8], rax
+0x7ff88c7e1b9a  movzx   eax, [rsp+0AF8h+var_9A4]
+0x7ff88c7e1ba2  test    eax, eax
+0x7ff88c7e1ba4  jz      short loc_7FF88C7E1BB4
+0x7ff88c7e1ba6  xorps   xmm0, xmm0
+0x7ff88c7e1ba9  movss   [rsp+0AF8h+var_1D0], xmm0
+0x7ff88c7e1bb2  jmp     short loc_7FF88C7E1BC6
+0x7ff88c7e1bb4  movss   xmm0, [rsp+0AF8h+var_9AC]
+0x7ff88c7e1bbd  movss   [rsp+0AF8h+var_1D0], xmm0
+0x7ff88c7e1bc6  movzx   eax, [rsp+0AF8h+var_9A4]
+0x7ff88c7e1bce  test    eax, eax
+0x7ff88c7e1bd0  jz      short loc_7FF88C7E1BE5
+0x7ff88c7e1bd2  movss   xmm0, cs:dword_7FF88CA771A8
+0x7ff88c7e1bda  movss   [rsp+0AF8h+var_1CC], xmm0
+0x7ff88c7e1be3  jmp     short loc_7FF88C7E1BF6
+0x7ff88c7e1be5  movss   xmm0, cs:dword_7FF88CA69F94
+0x7ff88c7e1bed  movss   [rsp+0AF8h+var_1CC], xmm0
+0x7ff88c7e1bf6  movss   xmm0, [rsp+0AF8h+var_1D0]
+0x7ff88c7e1bff  addss   xmm0, [rsp+0AF8h+var_1CC]
+0x7ff88c7e1c08  movaps  xmm2, xmm0
+0x7ff88c7e1c0b  movss   xmm1, [rsp+0AF8h+var_994]
+0x7ff88c7e1c14  lea     rcx, [rsp+0AF8h+var_69C]
+0x7ff88c7e1c1c  call    sub_7FF88C6306F0

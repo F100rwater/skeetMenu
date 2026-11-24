@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "666f69342a63",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\a3fba047fb71.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\n \"consts\": {\n  \"ACAD8C\": -3.0\n },\n \"group_flags\": {\n  \"edx\": 44\n }\n}\n",
+    "stderr": ""
+  }
+}

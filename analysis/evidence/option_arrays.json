@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "c9258cce8170",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\dcf57de1c183.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\n \"weapon_auto_sniper\": [],\n \"weapon_ssg08\": [],\n \"weapon_r8\": [],\n \"weapon_deagle\": [],\n \"weapon_pistol\": [],\n \"aimbot_only\": [],\n \"yaw_local\": [],\n \"yaw_targets\": [],\n \"yaw_backwards\": [],\n \"weapon_block\": \"b'\\\\xffG\\\\x88\\\\x00\\\\xe6,\\\\xd3\\\\x00KK\\\\xeb\\\\x009\\\\xae\\\\xe4\\\\x00\\\\xee\\\\x85\\\\xaf\\\\x00Global\\\\x00\\\\x00\\\\x00\\\\x00\\\\x00\\\\x00Auto Sniper\\\\x00SSG 08\\\\x00\\\\x00AWP\\\\x00R8 Revolver\\\\x00\\\\x00\\\\x00\\\\x00\\\\x00Desert Eagle\\\\x00\\\\x00\\\\x00\\\\x00Pistol\\\\x00\\\\x00Zeus\\\\x00\\\\x00\\\\x00\\\\x00rage_active_weapon_cfg\\\\x00\\\\x00'\"\n}\n",
+    "stderr": ""
+  }
+}

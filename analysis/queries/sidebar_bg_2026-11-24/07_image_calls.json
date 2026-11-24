@@ -1,0 +1,386 @@
+{
+ "callers": [
+  {
+   "call": "0x7FF88C605BB9",
+   "func": "0x7FF88C6033A0",
+   "target": "8A4E30",
+   "ctx": [
+    "0x7FF88C605B4F  mov     [rsp+2258h+var_4A0], rax",
+    "0x7FF88C605B57  movss   xmm2, [rsp+2258h+var_1000]",
+    "0x7FF88C605B60  movss   xmm1, [rsp+2258h+var_1004]",
+    "0x7FF88C605B69  lea     rcx, [rsp+2258h+var_4C0]",
+    "0x7FF88C605B71  call    sub_7FF88C6306F0",
+    "0x7FF88C605B76  mov     rax, [rax]",
+    "0x7FF88C605B79  mov     [rsp+2258h+var_4B8], rax",
+    "0x7FF88C605B81  mov     rax, [rsp+2258h+var_4B8]",
+    "0x7FF88C605B89  mov     [rsp+2258h+var_4A8], rax",
+    "0x7FF88C605B91  mov     dword ptr [rsp+2258h+var_2238], 0FFFFFFFFh",
+    "0x7FF88C605B99  mov     r9, [rsp+2258h+var_4A0]",
+    "0x7FF88C605BA1  mov     r8, [rsp+2258h+var_4A8]",
+    "0x7FF88C605BA9  mov     rdx, [rsp+2258h+var_1050]",
+    "0x7FF88C605BB1  mov     rcx, [rsp+2258h+var_198]"
+   ]
+  },
+  {
+   "call": "0x7FF88C7B0466",
+   "func": "0x7FF88C7B0020",
+   "target": "8A4550",
+   "ctx": [
+    "0x7FF88C7B0414  or      eax, 0FF00h",
+    "0x7FF88C7B0419  or      eax, 0FFh",
+    "0x7FF88C7B041E  mov     [rsp+3C8h+var_80], eax",
+    "0x7FF88C7B0425  lea     rcx, unk_7FF88CE164C8",
+    "0x7FF88C7B042C  call    sub_7FF88C635DC0",
+    "0x7FF88C7B0431  mov     rcx, rax",
+    "0x7FF88C7B0434  call    sub_7FF88C7FA310",
+    "0x7FF88C7B0439  mov     [rsp+3C8h+var_78], rax",
+    "0x7FF88C7B0441  mov     eax, [rsp+3C8h+var_80]",
+    "0x7FF88C7B0448  mov     dword ptr [rsp+3C8h+var_3A8], eax",
+    "0x7FF88C7B044C  mov     r9, [rsp+3C8h+var_358]",
+    "0x7FF88C7B0451  mov     r8, [rsp+3C8h+var_360]",
+    "0x7FF88C7B0456  mov     rdx, [rsp+3C8h+var_78]",
+    "0x7FF88C7B045E  mov     rcx, [rsp+3C8h+var_88]"
+   ]
+  },
+  {
+   "call": "0x7FF88C7B3C22",
+   "func": "0x7FF88C7B3710",
+   "target": "8A4550",
+   "ctx": [
+    "0x7FF88C7B3BC3  mov     [rsp+0DB8h+var_C00], rax",
+    "0x7FF88C7B3BCB  mov     rax, [rsp+0DB8h+var_C00]",
+    "0x7FF88C7B3BD3  mov     [rsp+0DB8h+var_BF0], rax",
+    "0x7FF88C7B3BDB  lea     rcx, unk_7FF88CE164C8",
+    "0x7FF88C7B3BE2  call    sub_7FF88C635DC0",
+    "0x7FF88C7B3BE7  mov     rcx, rax",
+    "0x7FF88C7B3BEA  call    sub_7FF88C7FA310",
+    "0x7FF88C7B3BEF  mov     [rsp+0DB8h+var_3B0], rax",
+    "0x7FF88C7B3BF7  mov     eax, [rsp+0DB8h+var_3B8]",
+    "0x7FF88C7B3BFE  mov     [rsp+0DB8h+var_D98], eax",
+    "0x7FF88C7B3C02  mov     r9, [rsp+0DB8h+var_BE8]",
+    "0x7FF88C7B3C0A  mov     r8, [rsp+0DB8h+var_BF0]",
+    "0x7FF88C7B3C12  mov     rdx, [rsp+0DB8h+var_3B0]",
+    "0x7FF88C7B3C1A  mov     rcx, [rsp+0DB8h+var_3C0]"
+   ]
+  },
+  {
+   "call": "0x7FF88C7B6AEC",
+   "func": "0x7FF88C7B6360",
+   "target": "8A4E30",
+   "ctx": [
+    "0x7FF88C7B6A8D  mov     rax, [rax+0Ch]",
+    "0x7FF88C7B6A91  mov     [rsp+558h+var_310], rax",
+    "0x7FF88C7B6A99  mov     rax, [rsp+558h+var_470]",
+    "0x7FF88C7B6AA1  mov     rax, [rax+4]",
+    "0x7FF88C7B6AA5  mov     [rsp+558h+var_318], rax",
+    "0x7FF88C7B6AAD  mov     rax, [rsp+558h+var_470]",
+    "0x7FF88C7B6AB5  mov     rax, [rax+70h]",
+    "0x7FF88C7B6AB9  mov     [rsp+558h+var_130], rax",
+    "0x7FF88C7B6AC1  mov     eax, [rsp+558h+var_138]",
+    "0x7FF88C7B6AC8  mov     [rsp+558h+var_538], eax",
+    "0x7FF88C7B6ACC  mov     r9, [rsp+558h+var_310]",
+    "0x7FF88C7B6AD4  mov     r8, [rsp+558h+var_318]",
+    "0x7FF88C7B6ADC  mov     rdx, [rsp+558h+var_130]",
+    "0x7FF88C7B6AE4  mov     rcx, [rsp+558h+var_140]"
+   ]
+  },
+  {
+   "call": "0x7FF88C7B71DD",
+   "func": "0x7FF88C7B6360",
+   "target": "8A4E30",
+   "ctx": [
+    "0x7FF88C7B717E  mov     rax, [rax+0Ch]",
+    "0x7FF88C7B7182  mov     [rsp+558h+var_250], rax",
+    "0x7FF88C7B718A  mov     rax, [rsp+558h+var_418]",
+    "0x7FF88C7B7192  mov     rax, [rax+4]",
+    "0x7FF88C7B7196  mov     [rsp+558h+var_258], rax",
+    "0x7FF88C7B719E  mov     rax, [rsp+558h+var_418]",
+    "0x7FF88C7B71A6  mov     rax, [rax+70h]",
+    "0x7FF88C7B71AA  mov     [rsp+558h+var_80], rax",
+    "0x7FF88C7B71B2  mov     eax, [rsp+558h+var_88]",
+    "0x7FF88C7B71B9  mov     [rsp+558h+var_538], eax",
+    "0x7FF88C7B71BD  mov     r9, [rsp+558h+var_250]",
+    "0x7FF88C7B71C5  mov     r8, [rsp+558h+var_258]",
+    "0x7FF88C7B71CD  mov     rdx, [rsp+558h+var_80]",
+    "0x7FF88C7B71D5  mov     rcx, [rsp+558h+var_90]"
+   ]
+  },
+  {
+   "call": "0x7FF88C7C3EB6",
+   "func": "0x7FF88C7C38D0",
+   "target": "8A4E30",
+   "ctx": [
+    "0x7FF88C7C3E5C  mov     [rsp+2D8h+var_C0], rax",
+    "0x7FF88C7C3E64  mov     rax, [rsp+2D8h+var_C0]",
+    "0x7FF88C7C3E6C  mov     [rsp+2D8h+var_B0], rax",
+    "0x7FF88C7C3E74  mov     eax, [rsp+2D8h+var_214]",
+    "0x7FF88C7C3E7B  and     eax, 0FFh",
+    "0x7FF88C7C3E80  shl     eax, 18h",
+    "0x7FF88C7C3E83  or      eax, 0FF0000h",
+    "0x7FF88C7C3E88  or      eax, 0FF00h",
+    "0x7FF88C7C3E8D  or      eax, 0FFh",
+    "0x7FF88C7C3E92  mov     [rsp+2D8h+var_2B8], eax",
+    "0x7FF88C7C3E96  mov     r9, [rsp+2D8h+var_A8]",
+    "0x7FF88C7C3E9E  mov     r8, [rsp+2D8h+var_B0]",
+    "0x7FF88C7C3EA6  mov     rdx, [rsp+2D8h+var_1B0]",
+    "0x7FF88C7C3EAE  mov     rcx, [rsp+2D8h+var_30]"
+   ]
+  },
+  {
+   "call": "0x7FF88C7C449F",
+   "func": "0x7FF88C7C3EF0",
+   "target": "8A4E30",
+   "ctx": [
+    "0x7FF88C7C4445  mov     [rsp+388h+var_110], rax",
+    "0x7FF88C7C444D  mov     rax, [rsp+388h+var_110]",
+    "0x7FF88C7C4455  mov     [rsp+388h+var_100], rax",
+    "0x7FF88C7C445D  mov     eax, [rsp+388h+var_2C4]",
+    "0x7FF88C7C4464  and     eax, 0FFh",
+    "0x7FF88C7C4469  shl     eax, 18h",
+    "0x7FF88C7C446C  or      eax, 0FF0000h",
+    "0x7FF88C7C4471  or      eax, 0FF00h",
+    "0x7FF88C7C4476  or      eax, 0FFh",
+    "0x7FF88C7C447B  mov     [rsp+388h+var_368], eax",
+    "0x7FF88C7C447F  mov     r9, [rsp+388h+var_F8]",
+    "0x7FF88C7C4487  mov     r8, [rsp+388h+var_100]",
+    "0x7FF88C7C448F  mov     rdx, [rsp+388h+arg_8]",
+    "0x7FF88C7C4497  mov     rcx, [rsp+388h+var_40]"
+   ]
+  },
+  {
+   "call": "0x7FF88C7D3519",
+   "func": "0x7FF88C7D2CC0",
+   "target": "8A4E30",
+   "ctx": [
+    "0x7FF88C7D34BF  mov     [rsp+498h+var_280], rax",
+    "0x7FF88C7D34C7  mov     rax, [rsp+498h+var_280]",
+    "0x7FF88C7D34CF  mov     [rsp+498h+var_270], rax",
+    "0x7FF88C7D34D7  mov     eax, [rsp+498h+var_3F4]",
+    "0x7FF88C7D34DE  and     eax, 0FFh",
+    "0x7FF88C7D34E3  shl     eax, 18h",
+    "0x7FF88C7D34E6  or      eax, 0FF0000h",
+    "0x7FF88C7D34EB  or      eax, 0FF00h",
+    "0x7FF88C7D34F0  or      eax, 0FFh",
+    "0x7FF88C7D34F5  mov     [rsp+498h+var_478], eax",
+    "0x7FF88C7D34F9  mov     r9, [rsp+498h+var_268]",
+    "0x7FF88C7D3501  mov     r8, [rsp+498h+var_270]",
+    "0x7FF88C7D3509  mov     rdx, [rsp+498h+arg_20]",
+    "0x7FF88C7D3511  mov     rcx, [rsp+498h+var_E0]"
+   ]
+  },
+  {
+   "call": "0x7FF88C7D3B76",
+   "func": "0x7FF88C7D2CC0",
+   "target": "8A4E30",
+   "ctx": [
+    "0x7FF88C7D3B1C  mov     [rsp+498h+var_198], rax",
+    "0x7FF88C7D3B24  mov     rax, [rsp+498h+var_198]",
+    "0x7FF88C7D3B2C  mov     [rsp+498h+var_188], rax",
+    "0x7FF88C7D3B34  mov     eax, [rsp+498h+var_3F4]",
+    "0x7FF88C7D3B3B  and     eax, 0FFh",
+    "0x7FF88C7D3B40  shl     eax, 18h",
+    "0x7FF88C7D3B43  or      eax, 960000h",
+    "0x7FF88C7D3B48  or      eax, 9600h",
+    "0x7FF88C7D3B4D  or      eax, 96h",
+    "0x7FF88C7D3B52  mov     [rsp+498h+var_478], eax",
+    "0x7FF88C7D3B56  mov     r9, [rsp+498h+var_180]",
+    "0x7FF88C7D3B5E  mov     r8, [rsp+498h+var_188]",
+    "0x7FF88C7D3B66  mov     rdx, [rsp+498h+arg_20]",
+    "0x7FF88C7D3B6E  mov     rcx, [rsp+498h+var_68]"
+   ]
+  },
+  {
+   "call": "0x7FF88C7D47E2",
+   "func": "0x7FF88C7D3DB0",
+   "target": "8A4E30",
+   "ctx": [
+    "0x7FF88C7D477F  lea     rcx, [rsp+768h+var_408]",
+    "0x7FF88C7D4787  call    sub_7FF88C6306F0",
+    "0x7FF88C7D478C  mov     rax, [rax]",
+    "0x7FF88C7D478F  mov     [rsp+768h+var_400], rax",
+    "0x7FF88C7D4797  mov     rax, [rsp+768h+var_400]",
+    "0x7FF88C7D479F  mov     [rsp+768h+var_3F0], rax",
+    "0x7FF88C7D47A7  mov     rax, [rsp+768h+var_3F0]",
+    "0x7FF88C7D47AF  mov     [rsp+768h+var_3E0], rax",
+    "0x7FF88C7D47B7  mov     eax, [rsp+768h+var_F0]",
+    "0x7FF88C7D47BE  mov     dword ptr [rsp+768h+var_748], eax",
+    "0x7FF88C7D47C2  mov     r9, [rsp+768h+var_3D8]",
+    "0x7FF88C7D47CA  mov     r8, [rsp+768h+var_3E0]",
+    "0x7FF88C7D47D2  mov     rdx, [rsp+768h+arg_20]",
+    "0x7FF88C7D47DA  mov     rcx, [rsp+768h+var_F8]"
+   ]
+  },
+  {
+   "call": "0x7FF88C7D5E27",
+   "func": "0x7FF88C7D5310",
+   "target": "8A4E30",
+   "ctx": [
+    "0x7FF88C7D5DC4  mov     rcx, [rsp+588h+var_78]",
+    "0x7FF88C7D5DCC  call    sub_7FF88C637480",
+    "0x7FF88C7D5DD1  mov     rax, [rax]",
+    "0x7FF88C7D5DD4  mov     [rsp+588h+var_170], rax",
+    "0x7FF88C7D5DDC  mov     rax, [rsp+588h+var_170]",
+    "0x7FF88C7D5DE4  mov     [rsp+588h+var_160], rax",
+    "0x7FF88C7D5DEC  mov     rax, [rsp+588h+var_160]",
+    "0x7FF88C7D5DF4  mov     [rsp+588h+var_150], rax",
+    "0x7FF88C7D5DFC  mov     eax, [rsp+588h+var_80]",
+    "0x7FF88C7D5E03  mov     dword ptr [rsp+588h+var_568], eax",
+    "0x7FF88C7D5E07  mov     r9, [rsp+588h+var_148]",
+    "0x7FF88C7D5E0F  mov     r8, [rsp+588h+var_150]",
+    "0x7FF88C7D5E17  mov     rdx, [rsp+588h+var_4A0]",
+    "0x7FF88C7D5E1F  mov     rcx, [rsp+588h+var_88]"
+   ]
+  },
+  {
+   "call": "0x7FF88C7DAFC9",
+   "func": "0x7FF88C7DAD30",
+   "target": "8A4550",
+   "ctx": [
+    "0x7FF88C7DAF6A  mov     [rsp+678h+var_368], rax",
+    "0x7FF88C7DAF72  mov     rax, [rsp+678h+var_368]",
+    "0x7FF88C7DAF7A  mov     [rsp+678h+var_358], rax",
+    "0x7FF88C7DAF82  lea     rcx, unk_7FF88CE164C8",
+    "0x7FF88C7DAF89  call    sub_7FF88C635DC0",
+    "0x7FF88C7DAF8E  mov     rcx, rax",
+    "0x7FF88C7DAF91  call    sub_7FF88C7FA310",
+    "0x7FF88C7DAF96  mov     [rsp+678h+var_188], rax",
+    "0x7FF88C7DAF9E  mov     eax, [rsp+678h+var_190]",
+    "0x7FF88C7DAFA5  mov     dword ptr [rsp+678h+var_658], eax",
+    "0x7FF88C7DAFA9  mov     r9, [rsp+678h+var_350]",
+    "0x7FF88C7DAFB1  mov     r8, [rsp+678h+var_358]",
+    "0x7FF88C7DAFB9  mov     rdx, [rsp+678h+var_188]",
+    "0x7FF88C7DAFC1  mov     rcx, [rsp+678h+var_198]"
+   ]
+  },
+  {
+   "call": "0x7FF88C815235",
+   "func": "0x7FF88C814F20",
+   "target": "8A4550",
+   "ctx": [
+    "0x7FF88C8151D6  mov     [rsp+558h+var_358], rax",
+    "0x7FF88C8151DE  mov     rax, [rsp+558h+var_358]",
+    "0x7FF88C8151E6  mov     [rsp+558h+var_348], rax",
+    "0x7FF88C8151EE  lea     rcx, unk_7FF88CE164C8",
+    "0x7FF88C8151F5  call    sub_7FF88C635DC0",
+    "0x7FF88C8151FA  mov     rcx, rax",
+    "0x7FF88C8151FD  call    sub_7FF88C7FA310",
+    "0x7FF88C815202  mov     [rsp+558h+var_108], rax",
+    "0x7FF88C81520A  mov     eax, [rsp+558h+var_110]",
+    "0x7FF88C815211  mov     [rsp+558h+var_538], eax",
+    "0x7FF88C815215  mov     r9, [rsp+558h+var_340]",
+    "0x7FF88C81521D  mov     r8, [rsp+558h+var_348]",
+    "0x7FF88C815225  mov     rdx, [rsp+558h+var_108]",
+    "0x7FF88C81522D  mov     rcx, [rsp+558h+var_118]"
+   ]
+  },
+  {
+   "call": "0x7FF88C8282B2",
+   "func": "0x7FF88C826892",
+   "target": "8A4E30",
+   "ctx": [
+    "0x7FF88C82824F  lea     rcx, [rsp+arg_8070]",
+    "0x7FF88C828257  call    sub_7FF88C6306F0",
+    "0x7FF88C82825C  mov     rax, [rax]",
+    "0x7FF88C82825F  mov     [rsp+arg_8078], rax",
+    "0x7FF88C828267  mov     rax, [rsp+arg_8078]",
+    "0x7FF88C82826F  mov     [rsp+arg_8088], rax",
+    "0x7FF88C828277  mov     rax, [rsp+arg_8088]",
+    "0x7FF88C82827F  mov     [rsp+arg_8098], rax",
+    "0x7FF88C828287  mov     eax, [rsp+arg_9860]",
+    "0x7FF88C82828E  mov     dword ptr [rsp+arg_18], eax",
+    "0x7FF88C828292  mov     r9, [rsp+arg_80A0]",
+    "0x7FF88C82829A  mov     r8, [rsp+arg_8098]",
+    "0x7FF88C8282A2  mov     rdx, [rsp+arg_68D0]",
+    "0x7FF88C8282AA  mov     rcx, [rsp+arg_9858]"
+   ]
+  },
+  {
+   "call": "0x7FF88C8283C2",
+   "func": "0x7FF88C826892",
+   "target": "8A4E30",
+   "ctx": [
+    "0x7FF88C82835F  lea     rcx, [rsp+arg_80B0]",
+    "0x7FF88C828367  call    sub_7FF88C6306F0",
+    "0x7FF88C82836C  mov     rax, [rax]",
+    "0x7FF88C82836F  mov     [rsp+arg_80B8], rax",
+    "0x7FF88C828377  mov     rax, [rsp+arg_80B8]",
+    "0x7FF88C82837F  mov     [rsp+arg_80C8], rax",
+    "0x7FF88C828387  mov     rax, [rsp+arg_80C8]",
+    "0x7FF88C82838F  mov     [rsp+arg_80D8], rax",
+    "0x7FF88C828397  mov     eax, [rsp+arg_9870]",
+    "0x7FF88C82839E  mov     dword ptr [rsp+arg_18], eax",
+    "0x7FF88C8283A2  mov     r9, [rsp+arg_80E0]",
+    "0x7FF88C8283AA  mov     r8, [rsp+arg_80D8]",
+    "0x7FF88C8283B2  mov     rdx, [rsp+arg_68D8]",
+    "0x7FF88C8283BA  mov     rcx, [rsp+arg_9868]"
+   ]
+  },
+  {
+   "call": "0x7FF88C842980",
+   "func": "0x7FF88C842700",
+   "target": "8A4E30",
+   "ctx": [
+    "0x7FF88C842920  mov     [rsp+0E8h+var_20], rax",
+    "0x7FF88C842928  mov     rax, [rsp+0E8h+var_90]",
+    "0x7FF88C84292D  mov     [rsp+0E8h+var_50], rax",
+    "0x7FF88C842935  mov     rax, [rsp+0E8h+var_B0]",
+    "0x7FF88C84293A  mov     [rsp+0E8h+var_58], rax",
+    "0x7FF88C842942  mov     rax, [rsp+0E8h+arg_0]",
+    "0x7FF88C84294A  mov     rax, [rax]",
+    "0x7FF88C84294D  mov     [rsp+0E8h+var_18], rax",
+    "0x7FF88C842955  mov     eax, [rsp+0E8h+arg_18]",
+    "0x7FF88C84295C  mov     [rsp+0E8h+var_C8], eax",
+    "0x7FF88C842960  mov     r9, [rsp+0E8h+var_50]",
+    "0x7FF88C842968  mov     r8, [rsp+0E8h+var_58]",
+    "0x7FF88C842970  mov     rdx, [rsp+0E8h+var_18]",
+    "0x7FF88C842978  mov     rcx, [rsp+0E8h+var_20]"
+   ]
+  },
+  {
+   "call": "0x7FF88C87684D",
+   "func": "0x7FF88C8765C0",
+   "target": "8A4550",
+   "ctx": [
+    "0x7FF88C8767EB  mov     [rsp+3E8h+var_278], rax",
+    "0x7FF88C8767F3  mov     rax, [rsp+3E8h+var_278]",
+    "0x7FF88C8767FB  mov     [rsp+3E8h+var_268], rax",
+    "0x7FF88C876803  mov     rax, [rsp+3E8h+var_268]",
+    "0x7FF88C87680B  mov     [rsp+3E8h+var_258], rax",
+    "0x7FF88C876813  mov     rcx, [rsp+3E8h+var_398]",
+    "0x7FF88C876818  call    sub_7FF88C7FA310",
+    "0x7FF88C87681D  mov     [rsp+3E8h+var_68], rax",
+    "0x7FF88C876825  mov     eax, [rsp+3E8h+var_70]",
+    "0x7FF88C87682C  mov     [rsp+3E8h+var_3C8], eax",
+    "0x7FF88C876830  mov     r9, [rsp+3E8h+var_250]",
+    "0x7FF88C876838  mov     r8, [rsp+3E8h+var_258]",
+    "0x7FF88C876840  mov     rdx, [rsp+3E8h+var_68]",
+    "0x7FF88C876848  mov     rcx, [rsp+3E8h+var_398]"
+   ]
+  },
+  {
+   "call": "0x7FF88C8A570D",
+   "func": "0x7FF88C8A5660",
+   "target": "8A4E30",
+   "ctx": [
+    "0x7FF88C8A56BD  jz      short loc_7FF88C8A56CE",
+    "0x7FF88C8A56BF  mov     rax, [rsp+2F8h+arg_0]",
+    "0x7FF88C8A56C7  cmp     qword ptr [rax+28h], 0",
+    "0x7FF88C8A56CC  jnz     short loc_7FF88C8A56D3",
+    "0x7FF88C8A56CE  jmp     loc_7FF88C8A5EA7",
+    "0x7FF88C8A56D3  mov     rax, [rsp+2F8h+arg_0]",
+    "0x7FF88C8A56DB  cmp     qword ptr [rax+60h], 0",
+    "0x7FF88C8A56E0  jnz     short loc_7FF88C8A5718",
+    "0x7FF88C8A56E2  mov     eax, [rsp+2F8h+arg_20]",
+    "0x7FF88C8A56E9  mov     dword ptr [rsp+2F8h+var_2D8], eax",
+    "0x7FF88C8A56ED  mov     r9, [rsp+2F8h+arg_18]",
+    "0x7FF88C8A56F5  mov     r8, [rsp+2F8h+arg_10]",
+    "0x7FF88C8A56FD  mov     rdx, [rsp+2F8h+arg_8]",
+    "0x7FF88C8A5705  mov     rcx, [rsp+2F8h+arg_0]"
+   ]
+  }
+ ],
+ "decomp": {
+  "8A4E30": "signed int sub_7FF88C8A4E30(_QWORD *a1, ...)\n{\n  char *v1; // rdi\n  __int64 i; // rcx\n  signed int result; // eax\n  char v4; // [rsp+30h] [rbp-2C8h] BYREF\n  unsigned int v5; // [rsp+34h] [rbp-2C4h] BYREF\n  unsigned int v6; // [rsp+54h] [rbp-2A4h] BYREF\n  unsigned int v7; // [rsp+74h] [rbp-284h] BYREF\n  _DWORD v8[11]; // [rsp+94h] [rbp-264h] BYREF\n  _QWORD Src[16]; // [rsp+C0h] [rbp-238h] BYREF\n  void *v10; // [rsp+158h] [rbp-1A0h] BYREF\n  int v11[8]; // [rsp+184h] [rbp-174h] BYREF\n  _DWORD v12[9]; // [rsp+1A4h] [rbp-154h] BYREF\n  _BYTE v13[40]; // [rsp+1C8h] [rbp-130h] BYREF\n  __int64 v14; // [rsp+1F0h] [rbp-108h]\n  __int64 (__fastcall *v15)(__int64, _QWORD, _QWORD, __int64, _DWORD, void **); // [rsp+1F8h] [rbp-100h]\n  __int64 v16; // [rsp+200h] [rbp-F8h]\n  void (__fastcall *v17)(__int64, _QWORD, _QWORD); // [rsp+208h] [rbp-F0h]\n  __int64 v18; // [rsp+210h] [rbp-E8h]\n  void (__fastcall *v19)(__int64, _QWORD); // [rsp+218h] [rbp-E0h]\n  __int64 v20; // [rsp+220h] [rbp-D8h]\n  void (__fastcall *v21)(__int64, _QWORD, __int64, _QWORD *, int *, _DWORD *); // [rsp+228h] [rbp-D0h]\n  __int64 v22; // [rsp+230h] [rbp-C8h]\n  void (__fastcall *v23)(__int64, __int64); // [rsp+238h] [rbp-C0h]\n  __int64 v24; // [rsp+240h] [rbp-B8h]\n  void (__fastcall *v25)(__int64, _QWORD, _QWORD, _QWORD); // [rsp+248h] [rbp-B0h]\n  __int64 v26; // [rsp+250h] [rbp-A8h]\n  void (__fastcall *v27)(__int64, _QWORD, __int64, _QWORD *); // [rsp+258h] [rbp-A0h]\n  __int64 v28; // [rsp+260h] [rbp-98h]\n  void (__fastcall *v29)(__int64, __int64, __int64, _QWORD *); // [rsp+268h] [rbp-90h]\n  __int64 v30; // [rsp+270h] [rbp-88h]\n  void (__fastcall *v31)(__int64, _QWORD, _QWORD, _QWORD); // [rsp+278h] [rbp-80h]\n  __int64 v32; // [rsp+280h] [rbp-78h]\n  void (__fastcall *v33)(__int64, _QWORD, __int64, __int64 *); // [rsp+288h] [rbp-70h]\n  __int64 v34; // [rsp+290h] [rbp-68h]\n  void (__fastcall *v35)(__int64, _QWORD, __int64, _QWORD *); // [rsp+298h] [rbp-60h]\n  __int64 v36; // [rsp+2A0h] [rbp-58h]\n  void (__fastcall *v37)(__int64, _QWORD); // [rsp+2A8h] [rbp-50h]\n  __int64 v38; // [rsp+2B0h] [rbp-48h]\n  void (__fastcall *v39)(__int64, _QWORD, _QWORD); // [rsp+2B8h] [rbp-40h]\n  __int64 v40; // [rsp+2C0h] [rbp-38h]\n  void (__fastcall *v41)(__int64, _QWORD, _BYTE *, __int64); // [rsp+2C8h] [rbp-30h]\n  __int64 v43; // [rsp+308h] [rbp+10h] BYREF\n  va_list va; // [rsp+308h] [rbp+10h]\n  __int64 v45; // [rsp+310h] [rbp+18h]\n  __int64 v46; // [rsp+318h] [rbp+20h]\n  __int64 v47; // [rsp+320h] [rbp+28h]\n  va_list va1; // [rsp+328h] [rbp+30h] BYREF\n\n  va_start(va1, a1);\n  va_start(va, a1);\n  v43 = va_arg(va1, _QWORD);\n  v45 = va_arg(va1, _QWORD);\n  v46 = va_arg(va1, _QWORD);\n  v47 = va_arg(va1, _QWORD);\n  v1 = &v4;\n  for ( i = 176; i != 0; --i )\n  {\n    *(_DWORD *)v1 = -858993460;\n    v1 += 4;\n  }\n  result = _CheckForDebuggerJustMyCode(byte_7FF88CEB18E3);\n  if ( v43 != 0 )\n  {\n    result = (int)a1;\n    if ( a1[5] != 0 )\n    {\n      sub_7FF88C8AA080(v47, (unsigned int)&v5, (unsigned int)&v6, (unsigned int)&v7, (__int64)v8);\n      Src[0] = v45;\n      Src[1] = __PAIR64__(v6, v5);\n      Src[2] = __PAIR64__(v8[0], v7);\n      Src[3] = 0;\n      *(float *)&Src[4] = *(float *)&v45 + *(float *)&v46;\n      HIDWORD(Src[4]) = HIDWORD(v45);\n      Src[5] = __PAIR64__(v6, v5);\n      Src[6] = __PAIR64__(v8[0], v7);\n      Src[7] = (unsigned int)dword_7FF88CA57BA4;\n      LODWORD(Src[8]) = v45;\n      *((float *)&Src[8] + 1) = *((float *)&v45 + 1) + *((float *)&v46 + 1);\n      Src[9] = __PAIR64__(v6, v5);\n      Src[10] = __PAIR64__(v8[0], v7);\n      LODWORD(Src[11]) = 0;\n      HIDWORD(Src[11]) = dword_7FF88CA57BA4;\n      *(float *)&Src[12] = *(float *)&v45 + *(float *)&v46;\n      *((float *)&Src[12] + 1) = *((float *)&v45 + 1) + *((float *)&v46 + 1);\n      Src[13] = __PAIR64__(v6, v5);\n      Src[14] = __PAIR64__(v8[0], v7);\n      LODWORD(Src[15]) = dword_7FF88CA57BA4;\n      HIDWORD(Src[15]) = dword_7FF88CA57BA4;\n      v14 = a1[4];\n      v15 = *(__int64 (__fastcall **)(__int64, _QWORD, _QWORD, __int64, _DWORD, void **))(*(_QWORD *)a1[4] + 112LL);\n      result = v15(v14, a1[5], 0, 4, 0, &v10);\n      if ( result >= 0 )\n      {\n        memcpy(v10, Src, 0x80u);\n        v16 = a1[4];\n        v17 = *(void (__fastcall **)(__int64, _QWORD, _QWORD))(*(_QWORD *)a1[4] + 120LL);\n        v17(v16, a1[5], 0);\n        v11[0] = 32;\n        v12[0] = 0;\n        v18 = a1[4];\n        v19 = *(void (__fastcall **)(__int64, _QWORD))(*(_QWORD *)a1[4] + 136LL);\n        v19(v18, a1[14]);\n        v20 = a1[4];\n        v21 = *(void (__fastcall **)(__int64, _QWORD, __int64, _QWORD *, int *, _DWORD *))(*(_QWORD *)a1[4] + 144LL);\n        v21(v20, 0, 1, a1 + 5, v11, v12);\n        v22 = a1[4];\n        v23 = *(void (__fastcall **)(__int64, __int64))(*(_QWORD *)a1[4] + 192LL);\n        v23(v22, 5);\n        v24 = a1[4];\n        v25 = *(void (__fastcall **)(__int64, _QWORD, _QWORD, _QWORD))(*(_QWORD *)a1[4] + 88LL);\n        v25(v24, a1[6], 0, 0);\n        v26 = a1[4];\n        v27 = *(void (__fastcall **)(__int64, _QWORD, __int64, _QWORD *))(*(_QWORD *)a1[4] + 56LL);\n        v27(v26, 0, 1, a1 + 17);\n        v28 = a1[4];\n        v29 = *(void (__fastcall **)(__int64, __int64, __int64, _QWORD *))(*(_QWORD *)a1[4] + 56LL);\n        v29(v28, 1, 1, a1 + 18);\n        v30 = a1[4];\n        v31 = *(void (__fastcall **)(__int64, _QWORD, _QWORD, _QWORD))(*(_QWORD *)a1[4] + 72LL);\n        v31(v30, a1[11], 0, 0);\n        v32 = a1[4];\n        v33 = *(void (__fastcall **)(__int64, _QWORD, __int64, __int64 *))(*(_QWORD *)a1[4] + 64LL);\n        v33(v32, 0, 1, (__int64 *)va);\n        v34 = a1[4];\n        v35 = *(void (__fastcall **)(__int64, _QWORD, __int64, _QWORD *))(*(_QWORD *)a1[4] + 80LL);\n        v35(v34, 0, 1, a1 + 21);\n        v36 = a1[4];\n        v37 = *(void (__fastcall **)(__int64, _QWORD))(*(_QWORD *)a1[4] + 344LL);\n        v37(v36, a1[19]);\n        v38 = a1[4];\n        v39 = *(void (__fastcall **)(__int64, _QWORD, _QWORD))(*(_QWORD *)a1[4] + 288LL);\n        v39(v38, a1[20], 0);\n        memset(v13, 0, 0x10u);\n        v40 = a1[4];\n        v41 = *(void (__fastcall **)(__int64, _QWORD, _BYTE *, __int64))(*(_QWORD *)a1[4] + 280LL);\n        v41(v40, a1[15], v13, 0xFFFFFFFFLL);\n        return (*(__int64 (__fastcall **)(_QWORD, __int64, _QWORD))(*(_QWORD *)a1[4] + 104LL))(a1[4], 4, 0);\n      }\n    }\n  }\n  return result;\n}\n",
+  "8A4550": "signed int sub_7FF88C8A4550(_QWORD *a1, ...)\n{\n  char *v1; // rdi\n  __int64 i; // rcx\n  signed int result; // eax\n  char v4; // [rsp+30h] [rbp-2D8h] BYREF\n  unsigned int v5; // [rsp+34h] [rbp-2D4h] BYREF\n  unsigned int v6; // [rsp+54h] [rbp-2B4h] BYREF\n  unsigned int v7; // [rsp+74h] [rbp-294h] BYREF\n  float v8[7]; // [rsp+94h] [rbp-274h] BYREF\n  __int64 v9; // [rsp+B0h] [rbp-258h]\n  _QWORD Src[16]; // [rsp+D0h] [rbp-238h] BYREF\n  void *v11; // [rsp+168h] [rbp-1A0h] BYREF\n  int v12[8]; // [rsp+194h] [rbp-174h] BYREF\n  _DWORD v13[9]; // [rsp+1B4h] [rbp-154h] BYREF\n  _BYTE v14[40]; // [rsp+1D8h] [rbp-130h] BYREF\n  __int64 v15; // [rsp+200h] [rbp-108h]\n  __int64 (__fastcall *v16)(__int64, _QWORD, _QWORD, __int64, _DWORD, void **); // [rsp+208h] [rbp-100h]\n  __int64 v17; // [rsp+210h] [rbp-F8h]\n  void (__fastcall *v18)(__int64, _QWORD, _QWORD); // [rsp+218h] [rbp-F0h]\n  __int64 v19; // [rsp+220h] [rbp-E8h]\n  void (__fastcall *v20)(__int64, _QWORD); // [rsp+228h] [rbp-E0h]\n  __int64 v21; // [rsp+230h] [rbp-D8h]\n  void (__fastcall *v22)(__int64, _QWORD, __int64, _QWORD *, int *, _DWORD *); // [rsp+238h] [rbp-D0h]\n  __int64 v23; // [rsp+240h] [rbp-C8h]\n  void (__fastcall *v24)(__int64, __int64); // [rsp+248h] [rbp-C0h]\n  __int64 v25; // [rsp+250h] [rbp-B8h]\n  void (__fastcall *v26)(__int64, _QWORD, _QWORD, _QWORD); // [rsp+258h] [rbp-B0h]\n  __int64 v27; // [rsp+260h] [rbp-A8h]\n  void (__fastcall *v28)(__int64, _QWORD, __int64, _QWORD *); // [rsp+268h] [rbp-A0h]\n  __int64 v29; // [rsp+270h] [rbp-98h]\n  void (__fastcall *v30)(__int64, __int64, __int64, _QWORD *); // [rsp+278h] [rbp-90h]\n  __int64 v31; // [rsp+280h] [rbp-88h]\n  void (__fastcall *v32)(__int64, _QWORD, _QWORD, _QWORD); // [rsp+288h] [rbp-80h]\n  __int64 v33; // [rsp+290h] [rbp-78h]\n  void (__fastcall *v34)(__int64, _QWORD, __int64, __int64 *); // [rsp+298h] [rbp-70h]\n  __int64 v35; // [rsp+2A0h] [rbp-68h]\n  void (__fastcall *v36)(__int64, _QWORD, __int64, _QWORD *); // [rsp+2A8h] [rbp-60h]\n  __int64 v37; // [rsp+2B0h] [rbp-58h]\n  void (__fastcall *v38)(__int64, _QWORD); // [rsp+2B8h] [rbp-50h]\n  __int64 v39; // [rsp+2C0h] [rbp-48h]\n  void (__fastcall *v40)(__int64, _QWORD, _QWORD); // [rsp+2C8h] [rbp-40h]\n  __int64 v41; // [rsp+2D0h] [rbp-38h]\n  void (__fastcall *v42)(__int64, _QWORD, _BYTE *, __int64); // [rsp+2D8h] [rbp-30h]\n  __int64 v44; // [rsp+318h] [rbp+10h] BYREF\n  va_list va; // [rsp+318h] [rbp+10h]\n  __int64 v46; // [rsp+320h] [rbp+18h]\n  __int64 v47; // [rsp+328h] [rbp+20h]\n  __int64 v48; // [rsp+330h] [rbp+28h]\n  va_list va1; // [rsp+338h] [rbp+30h] BYREF\n\n  va_start(va1, a1);\n  va_start(va, a1);\n  v44 = va_arg(va1, _QWORD);\n  v46 = va_arg(va1, _QWORD);\n  v47 = va_arg(va1, _QWORD);\n  v48 = va_arg(va1, _QWORD);\n  v1 = &v4;\n  for ( i = 180; i != 0; --i )\n  {\n    *(_DWORD *)v1 = -858993460;\n    v1 += 4;\n  }\n  result = _CheckForDebuggerJustMyCode(byte_7FF88CEB18E3);\n  if ( v44 != 0 )\n  {\n    result = (int)a1;\n    if ( a1[5] != 0 )\n    {\n      sub_7FF88C8AA080(v48, (unsigned int)&v5, (unsigned int)&v6, (unsigned int)&v7, (__int64)v8);\n      LODWORD(v8[4]) = dword_7FF88CA8C858;\n      v8[5] = *(float *)&v46 / *(float *)&dword_7FF88CA8C858;\n      v8[6] = *((float *)&v46 + 1) / *(float *)&dword_7FF88CA8C858;\n      *(float *)&v9 = (float)(*(float *)&v46 + *(float *)&v47) / *(float *)&dword_7FF88CA8C858;\n      *((float *)&v9 + 1) = (float)(*((float *)&v46 + 1) + *((float *)&v47 + 1)) / *(float *)&dword_7FF88CA8C858;\n      Src[0] = v46;\n      Src[1] = __PAIR64__(v6, v5);\n      Src[2] = __PAIR64__(LODWORD(v8[0]), v7);\n      *(float *)&Src[3] = *(float *)&v46 / *(float *)&dword_7FF88CA8C858;\n      *((float *)&Src[3] + 1) = *((float *)&v46 + 1) / *(float *)&dword_7FF88CA8C858;\n      *(float *)&Src[4] = *(float *)&v46 + *(float *)&v47;\n      HIDWORD(Src[4]) = HIDWORD(v46);\n      Src[5] = __PAIR64__(v6, v5);\n      Src[6] = __PAIR64__(LODWORD(v8[0]), v7);\n      *(float *)&Src[7] = *(float *)&v9;\n      *((float *)&Src[7] + 1) = *((float *)&v46 + 1) / *(float *)&dword_7FF88CA8C858;\n      LODWORD(Src[8]) = v46;\n      *((float *)&Src[8] + 1) = *((float *)&v46 + 1) + *((float *)&v47 + 1);\n      Src[9] = __PAIR64__(v6, v5);\n      Src[10] = __PAIR64__(LODWORD(v8[0]), v7);\n      *(float *)&Src[11] = *(float *)&v46 / *(float *)&dword_7FF88CA8C858;\n      *((float *)&Src[11] + 1) = *((float *)&v9 + 1);\n      *(float *)&Src[12] = *(float *)&v46 + *(float *)&v47;\n      *((float *)&Src[12] + 1) = *((float *)&v46 + 1) + *((float *)&v47 + 1);\n      Src[13] = __PAIR64__(v6, v5);\n      Src[14] = __PAIR64__(LODWORD(v8[0]), v7);\n      Src[15] = v9;\n      v15 = a1[4];\n      v16 = *(__int64 (__fastcall **)(__int64, _QWORD, _QWORD, __int64, _DWORD, void **))(*(_QWORD *)a1[4] + 112LL);\n      result = v16(v15, a1[5], 0, 4, 0, &v11);\n      if ( result >= 0 )\n      {\n        memcpy(v11, Src, 0x80u);\n        v17 = a1[4];\n        v18 = *(void (__fastcall **)(__int64, _QWORD, _QWORD))(*(_QWORD *)a1[4] + 120LL);\n        v18(v17, a1[5], 0);\n        v12[0] = 32;\n        v13[0] = 0;\n        v19 = a1[4];\n        v20 = *(void (__fastcall **)(__int64, _QWORD))(*(_QWORD *)a1[4] + 136LL);\n        v20(v19, a1[14]);\n        v21 = a1[4];\n        v22 = *(void (__fastcall **)(__int64, _QWORD, __int64, _QWORD *, int *, _DWORD *))(*(_QWORD *)a1[4] + 144LL);\n        v22(v21, 0, 1, a1 + 5, v12, v13);\n        v23 = a1[4];\n        v24 = *(void (__fastcall **)(__int64, __int64))(*(_QWORD *)a1[4] + 192LL);\n        v24(v23, 5);\n        v25 = a1[4];\n        v26 = *(void (__fastcall **)(__int64, _QWORD, _QWORD, _QWORD))(*(_QWORD *)a1[4] + 88LL);\n        v26(v25, a1[6], 0, 0);\n        v27 = a1[4];\n        v28 = *(void (__fastcall **)(__int64, _QWORD, __int64, _QWORD *))(*(_QWORD *)a1[4] + 56LL);\n        v28(v27, 0, 1, a1 + 17);\n        v29 = a1[4];\n        v30 = *(void (__fastcall **)(__int64, __int64, __int64, _QWORD *))(*(_QWORD *)a1[4] + 56LL);\n        v30(v29, 1, 1, a1 + 18);\n        v31 = a1[4];\n        v32 = *(void (__fastcall **)(__int64, _QWORD, _QWORD, _QWORD))(*(_QWORD *)a1[4] + 72LL);\n        v32(v31, a1[11], 0, 0);\n        v33 = a1[4];\n        v34 = *(void (__fastcall **)(__int64, _QWORD, __int64, __int64 *))(*(_QWORD *)a1[4] + 64LL);\n        v34(v33, 0, 1, (__int64 *)va);\n        v35 = a1[4];\n        v36 = *(void (__fastcall **)(__int64, _QWORD, __int64, _QWORD *))(*(_QWORD *)a1[4] + 80LL);\n        v36(v35, 0, 1, a1 + 21);\n        v37 = a1[4];\n        v38 = *(void (__fastcall **)(__int64, _QWORD))(*(_QWORD *)a1[4] + 344LL);\n        v38(v37, a1[19]);\n        v39 = a1[4];\n        v40 = *(void (__fastcall **)(__int64, _QWORD, _QWORD))(*(_QWORD *)a1[4] + 288LL);\n        v40(v39, a1[20], 0);\n        memset(v14, 0, 0x10u);\n        v41 = a1[4];\n        v42 = *(void (__fastcall **)(__int64, _QWORD, _BYTE *, __int64))(*(_QWORD *)a1[4] + 280LL);\n        v42(v41, a1[15], v14, 0xFFFFFFFFLL);\n        return (*(__int64 (__fastcall **)(_QWORD, __int64, _QWORD))(*(_QWORD *)a1[4] + 104LL))(a1[4], 4, 0);\n      }\n    }\n  }\n  return result;\n}\n"
+ }
+}

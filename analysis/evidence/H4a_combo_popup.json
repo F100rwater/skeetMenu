@@ -1,0 +1,7 @@
+{
+    "init":  0,
+    "key":  "rage_double_tap_mode",
+    "row":  1,
+    "after_hide":  "1",
+    "after_exit":  "1"
+}

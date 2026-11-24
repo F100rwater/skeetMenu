@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "aeee41527d3a",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\58b14b3fc67a.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "[\n {\n  \"slot\": \"0x7ff88caded6c\",\n  \"ptr\": \"0xa287ee00a087ee\",\n  \"text\": \"ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ\"\n },\n {\n  \"slot\": \"0x7ff88caded70\",\n  \"ptr\": \"0xa884ee00a287ee\",\n  \"text\": \"ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ\"\n },\n {\n  \"slot\": \"0x7ff88caded74\",\n  \"ptr\": \"0xa884ee\",\n  \"text\": \"ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ\"\n },\n {\n  \"slot\": \"0x7ff88caca900\",\n  \"ptr\": \"0x4700000041\",\n  \"text\": \"ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ\"\n },\n {\n  \"raw_region\": \"000000006f74686572000000ee87a000ee87a200ee84a800000000000100000003000000040000000500000006000000\"\n }\n]\n",
+    "stderr": ""
+  }
+}

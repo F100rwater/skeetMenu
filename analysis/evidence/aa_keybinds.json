@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "32d2ba5668c0",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\25f63cf905a8.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\n \"aAaEnabled\": \"aa_enabled\",\n \"aAaEnabled_1\": \"aa_enabled\",\n \"aAaEnabled_2\": \"aa_enabled\",\n \"aAaEnabled_3\": \"aa_enabled\",\n \"aAaFreestanding_4\": \"aa_freestanding\",\n \"aAaFreestanding_5\": \"aa_freestanding_style\",\n \"aAaFreestanding_6\": \"aa_freestanding_key\",\n \"aAaManualLeft_1\": \"aa_manual_left\",\n \"aAaManualLeftst_1\": \"aa_manual_leftstyle\",\n \"aAaManualRight_1\": \"aa_manual_right\",\n \"aAaManualRights_1\": \"aa_manual_rightstyle\",\n \"aAaManualForwar_3\": \"aa_manual_forwardstyle\",\n \"aAaManualForwar_4\": \"aa_manual_forward\",\n \"aAaJitter_1\": \"aa_jitter\",\n \"aAaJitter_2\": \"aa_jitter\",\n \"aAaSpin_1\": \"aa_spin\",\n \"aAaSpin_2\": \"aa_spin\",\n \"aAaMouseOverrid_1\": \"aa_mouse_override\",\n \"aAaYaw\": \"##aa_yaw\",\n \"aAaYawOffset\": \"aa_yaw_offset\",\n \"aAaPitch\": \"aa_pitch\",\n \"aAaDisablers\": \"aa_disablers\"\n}\n",
+    "stderr": ""
+  }
+}

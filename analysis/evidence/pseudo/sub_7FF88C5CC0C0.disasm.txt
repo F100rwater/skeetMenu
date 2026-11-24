@@ -1,0 +1,19 @@
+0x7ff88c5cc0c0  mov     [rsp+arg_8], rdx
+0x7ff88c5cc0c5  mov     [rsp+arg_0], rcx
+0x7ff88c5cc0ca  push    rdi
+0x7ff88c5cc0cb  sub     rsp, 30h
+0x7ff88c5cc0cf  lea     rcx, unk_7FF88CEAD2DB
+0x7ff88c5cc0d6  call    __CheckForDebuggerJustMyCode
+0x7ff88c5cc0db  mov     rdx, [rsp+38h+arg_8]
+0x7ff88c5cc0e0  mov     rcx, [rsp+38h+arg_0]
+0x7ff88c5cc0e5  call    sub_7FF88C5CC090
+0x7ff88c5cc0ea  movzx   eax, al
+0x7ff88c5cc0ed  test    eax, eax
+0x7ff88c5cc0ef  jnz     short loc_7FF88C5CC0FB
+0x7ff88c5cc0f1  mov     [rsp+38h+var_18], 1
+0x7ff88c5cc0f9  jmp     short loc_7FF88C5CC103
+0x7ff88c5cc0fb  mov     [rsp+38h+var_18], 0
+0x7ff88c5cc103  movzx   eax, byte ptr [rsp+38h+var_18]
+0x7ff88c5cc108  add     rsp, 30h
+0x7ff88c5cc10c  pop     rdi
+0x7ff88c5cc10d  retn

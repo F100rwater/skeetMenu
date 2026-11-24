@@ -1,0 +1,19 @@
+{
+ "found": [
+  {
+   "needle": "background texture loaded",
+   "ea": "0x7FF88CAF6080",
+   "s": "[*] background texture loaded %dx%d"
+  },
+  {
+   "needle": "NoiseInput",
+   "ea": "0x7FF88CB1D4BF",
+   "s": "NoiseInput"
+  },
+  {
+   "needle": "NOISE_TURB_NONE",
+   "ea": "0x7FF88CB1D515",
+   "s": "NOISE_TURB_NONE&"
+  }
+ ]
+}

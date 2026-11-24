@@ -1,0 +1,84 @@
+0x7ff88c7b26f0  mov     [rsp+arg_0], rcx
+0x7ff88c7b26f5  push    rdi
+0x7ff88c7b26f6  sub     rsp, 50h
+0x7ff88c7b26fa  lea     rcx, byte_7FF88CEB0EEE
+0x7ff88c7b2701  call    __CheckForDebuggerJustMyCode
+0x7ff88c7b2706  mov     rax, [rsp+58h+arg_0]
+0x7ff88c7b270b  mov     [rsp+58h+var_38], rax
+0x7ff88c7b2710  mov     rax, [rsp+58h+var_38]
+0x7ff88c7b2715  mov     byte ptr [rax], 1
+0x7ff88c7b2718  mov     rax, [rsp+58h+var_38]
+0x7ff88c7b271d  mov     byte ptr [rax+60h], 0
+0x7ff88c7b2721  mov     rax, [rsp+58h+var_38]
+0x7ff88c7b2726  mov     byte ptr [rax+61h], 0
+0x7ff88c7b272a  xorps   xmm2, xmm2
+0x7ff88c7b272d  xorps   xmm1, xmm1
+0x7ff88c7b2730  lea     rcx, [rsp+58h+var_30]
+0x7ff88c7b2735  call    sub_7FF88C6306F0
+0x7ff88c7b273a  mov     rax, [rax]
+0x7ff88c7b273d  mov     rcx, [rsp+58h+var_38]
+0x7ff88c7b2742  mov     [rcx+64h], rax
+0x7ff88c7b2746  mov     rax, [rsp+58h+var_38]
+0x7ff88c7b274b  mov     dword ptr [rax+6Ch], 0FFh
+0x7ff88c7b2752  mov     rax, [rsp+58h+var_38]
+0x7ff88c7b2757  movss   xmm0, cs:dword_7FF88CA57BA4
+0x7ff88c7b275f  movss   dword ptr [rax+74h], xmm0
+0x7ff88c7b2764  mov     rax, [rsp+58h+var_38]
+0x7ff88c7b2769  mov     dword ptr [rax+78h], 0FFh
+0x7ff88c7b2770  mov     rax, [rsp+58h+var_38]
+0x7ff88c7b2775  xorps   xmm0, xmm0
+0x7ff88c7b2778  movss   dword ptr [rax+294h], xmm0
+0x7ff88c7b2780  mov     rax, [rsp+58h+var_38]
+0x7ff88c7b2785  mov     qword ptr [rax+48h], 0
+0x7ff88c7b278d  xorps   xmm2, xmm2
+0x7ff88c7b2790  xorps   xmm1, xmm1
+0x7ff88c7b2793  lea     rcx, [rsp+58h+var_28]
+0x7ff88c7b2798  call    sub_7FF88C6306F0
+0x7ff88c7b279d  mov     rax, [rax]
+0x7ff88c7b27a0  mov     rcx, [rsp+58h+var_38]
+0x7ff88c7b27a5  mov     [rcx+27Ch], rax
+0x7ff88c7b27ac  xorps   xmm2, xmm2
+0x7ff88c7b27af  xorps   xmm1, xmm1
+0x7ff88c7b27b2  lea     rcx, [rsp+58h+var_20]
+0x7ff88c7b27b7  call    sub_7FF88C6306F0
+0x7ff88c7b27bc  mov     rax, [rax]
+0x7ff88c7b27bf  mov     rcx, [rsp+58h+var_38]
+0x7ff88c7b27c4  mov     [rcx+28Ch], rax
+0x7ff88c7b27cb  xorps   xmm2, xmm2
+0x7ff88c7b27ce  xorps   xmm1, xmm1
+0x7ff88c7b27d1  lea     rcx, [rsp+58h+var_18]
+0x7ff88c7b27d6  call    sub_7FF88C6306F0
+0x7ff88c7b27db  mov     rax, [rax]
+0x7ff88c7b27de  mov     rcx, [rsp+58h+var_38]
+0x7ff88c7b27e3  mov     [rcx+284h], rax
+0x7ff88c7b27ea  mov     rax, [rsp+58h+var_38]
+0x7ff88c7b27ef  mov     byte ptr [rax+298h], 0
+0x7ff88c7b27f6  mov     rax, [rsp+58h+var_38]
+0x7ff88c7b27fb  mov     dword ptr [rax+29Ch], 0
+0x7ff88c7b2805  mov     rax, [rsp+58h+var_38]
+0x7ff88c7b280a  movss   xmm0, cs:dword_7FF88CA57BA4
+0x7ff88c7b2812  movss   dword ptr [rax+344h], xmm0
+0x7ff88c7b281a  mov     rax, [rsp+58h+var_38]
+0x7ff88c7b281f  add     rax, 8
+0x7ff88c7b2823  mov     rcx, rax
+0x7ff88c7b2826  call    sub_7FF88C75E5E0
+0x7ff88c7b282b  mov     rax, [rsp+58h+var_38]
+0x7ff88c7b2830  add     rax, 28h ; '('
+0x7ff88c7b2834  mov     rcx, rax
+0x7ff88c7b2837  call    sub_7FF88C5FC6F0
+0x7ff88c7b283c  mov     rax, [rsp+58h+var_38]
+0x7ff88c7b2841  add     rax, 7Ch ; '|'
+0x7ff88c7b2845  mov     r8d, 100h; Size
+0x7ff88c7b284b  xor     edx, edx; Val
+0x7ff88c7b284d  mov     rcx, rax; void *
+0x7ff88c7b2850  call    memset
+0x7ff88c7b2855  mov     rax, [rsp+58h+var_38]
+0x7ff88c7b285a  add     rax, 17Ch
+0x7ff88c7b2860  mov     r8d, 100h; Size
+0x7ff88c7b2866  xor     edx, edx; Val
+0x7ff88c7b2868  mov     rcx, rax; void *
+0x7ff88c7b286b  call    memset
+0x7ff88c7b2870  nop
+0x7ff88c7b2871  add     rsp, 50h
+0x7ff88c7b2875  pop     rdi
+0x7ff88c7b2876  retn

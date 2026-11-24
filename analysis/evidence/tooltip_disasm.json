@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "c6225a1e9f23",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\b7c8f9e2b0d9.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\sub_7FF88C7BF2B0_tooltip.disasm.txt\", \"lines\": 540, \"floats\": {\"dword_7FF88CA69F8C\": 5.0, \"dword_7FF88CA69F88\": 3.0, \"dword_7FF88CA69F90\": 10.0, \"dword_7FF88CA69FA0\": 100.0, \"dword_7FF88CA69F94\": 12.0}}\n",
+    "stderr": ""
+  }
+}

@@ -1,0 +1,15 @@
+0x7ff88c822040  lea     rcx, [rsp+9BE8h+var_7A98]
+0x7ff88c822047  call    sub_7FF88C591570
+0x7ff88c82204c  nop
+0x7ff88c82204d  lea     rdx, [rsp+9BE8h+var_7A98]
+0x7ff88c822055  mov     rcx, [rsp+9BE8h+var_980]
+0x7ff88c82205d  call    sub_7FF88C593880
+0x7ff88c822062  mov     [rsp+9BE8h+var_978], rax
+0x7ff88c82206a  xorps   xmm3, xmm3
+0x7ff88c82206d  mov     r8, [rsp+9BE8h+var_988]
+0x7ff88c822075  mov     rdx, [rsp+9BE8h+var_978]
+0x7ff88c82207d  lea     rcx, aStopedgeKey; "stopedge_key"
+0x7ff88c822084  call    sub_7FF88C7C8CD0
+0x7ff88c822089  nop
+0x7ff88c82208a  lea     rcx, [rsp+9BE8h+var_7A98]
+0x7ff88c822092  call    sub_7FF88C592D60

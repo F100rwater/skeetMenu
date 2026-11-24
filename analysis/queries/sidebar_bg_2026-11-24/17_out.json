@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "4194bc366eaa",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\b131d31ce859.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\n \"ACAD7C\": [\n  {\n   \"from\": \"0x7FF88C7B4913\",\n   \"func\": \"0x7FF88C7B3710\",\n   \"type\": 3\n  },\n  {\n   \"from\": \"0x7FF88C7B4977\",\n   \"func\": \"0x7FF88C7B3710\",\n   \"type\": 3\n  },\n  {\n   \"from\": \"0x7FF88C7B4AC9\",\n   \"func\": \"0x7FF88C7B3710\",\n   \"type\": 3\n  }\n ],\n \"ACAD80\": [\n  {\n   \"from\": \"0x7FF88C7B4C09\",\n   \"func\": \"0x7FF88C7B3710\",\n   \"type\": 3\n  }\n ],\n \"ACAD6C\": [\n  {\n   \"from\": \"0x7FF88C80A175\",\n   \"func\": \"0x7FF88C80A140\",\n   \"type\": 3\n  }\n ],\n \"ACAD08\": [\n  {\n   \"from\": \"0x7FF88C7B47E2\",\n   \"func\": \"0x7FF88C7B3710\",\n   \"type\": 3\n  },\n  {\n   \"from\": \"0x7FF88C7B4853\",\n   \"func\": \"0x7FF88C7B3710\",\n   \"type\": 3\n  },\n  {\n   \"from\": \"0x7FF88C7B4BA0\",\n   \"func\": \"0x7FF88C7B3710\",\n   \"type\": 3\n  },\n  {\n   \"from\": \"0x7FF88C7B4C11\",\n   \"func\": \"0x7FF88C7B3710\",\n   \"type\": 3\n  }\n ],\n \"A8F54C\": [\n  {\n   \"from\": \"0x7FF88C6AA589\",\n   \"func\": \"0x7FF88C6A9670\",\n   \"type\": 3\n  },\n  {\n   \"from\": \"0x7FF88C6AA5AE\",\n   \"func\": \"0x7FF88C6A9670\",\n   \"type\": 3\n  },\n  {\n   \"from\": \"0x7FF88C6AA606\",\n   \"func\": \"0x7FF88C6A9670\",\n   \"type\": 3\n  },\n  {\n   \"from\": \"0x7FF88C7B46AF\",\n   \"func\": \"0x7FF88C7B3710\",\n   \"type\": 3\n  },\n  {\n   \"from\": \"0x7FF88C7B4720\",\n   \"func\": \"0x7FF88C7B3710\",\n   \"type\": 3\n  },\n  {\n   \"from\": \"0x7FF88C7B4A60\",\n   \"func\": \"0x7FF88C7B3710\",\n   \"type\": 3\n  },\n  {\n   \"from\": \"0x7FF88C7B4AD1\",\n   \"func\": \"0x7FF88C7B3710\",\n   \"type\": 3\n  },\n  {\n   \"from\": \"0x7FF88C7D0BC8\",\n   \"func\": \"0x7FF88C7D0AD0\",\n   \"type\": 3\n  },\n  {\n   \"from\": \"0x7FF88C826B31\",\n   \"func\": \"0x7FF88C826892\",\n   \"type\": 3\n  },\n  {\n   \"from\": \"0x7FF88C826B82\",\n   \"func\": \"0x7FF88C826892\",\n   \"type\": 3\n  },\n  {\n   \"from\": \"0x7FF88C82AAAA\",\n   \"func\": \"0x7FF88C82A699\",\n   \"type\": 3\n  },\n  {\n   \"from\": \"0x7FF88C87281F\",\n   \"func\": \"0x7FF88C872440\",\n   \"type\": 3\n  },\n  {\n   \"from\": \"0x7FF88C91607B\",\n   \"func\": \"0x7FF88C914B40\",\n   \"type\": 3\n  },\n  {\n   \"from\": \"0x7FF88C96BB26\",\n   \"func\": \"0x7FF88C96B2E0\",\n   \"type\": 3\n  }\n ]\n}\n",
+    "stderr": ""
+  }
+}

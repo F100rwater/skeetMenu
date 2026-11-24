@@ -1,0 +1,314 @@
+0x7FF88C7BBC01  cmp     [rax], ecx
+0x7FF88C7BBC03  jz      loc_7FF88C7BBFAC
+0x7FF88C7BBC09  mov     eax, [rsp+968h+arg_10]
+0x7FF88C7BBC10  dec     eax
+0x7FF88C7BBC12  mov     rcx, [rsp+968h+arg_8]
+0x7FF88C7BBC1A  cmp     [rcx], eax
+0x7FF88C7BBC1C  jnz     short loc_7FF88C7BBC31
+0x7FF88C7BBC1E  movss   xmm0, cs:dword_7FF88CA57BA4   ; dword_7FF88CA57BA4 f=1 u32=0x3F800000
+0x7FF88C7BBC26  movss   [rsp+968h+var_1E8], xmm0
+0x7FF88C7BBC2F  jmp     short loc_7FF88C7BBC3D
+0x7FF88C7BBC31  xorps   xmm0, xmm0
+0x7FF88C7BBC34  movss   [rsp+968h+var_1E8], xmm0
+0x7FF88C7BBC3D  movss   xmm0, [rsp+968h+var_1E8]
+0x7FF88C7BBC46  movss   [rsp+968h+var_814], xmm0
+0x7FF88C7BBC4F  lea     rcx, unk_7FF88CE164C8
+0x7FF88C7BBC56  call    sub_7FF88C635DC0
+0x7FF88C7BBC5B  mov     [rsp+968h+var_1E0], rax
+0x7FF88C7BBC63  mov     rax, [rsp+968h+var_918]
+0x7FF88C7BBC68  mov     eax, [rax+6Ch]
+0x7FF88C7BBC6B  and     eax, 0FFh
+0x7FF88C7BBC70  shl     eax, 18h
+0x7FF88C7BBC73  or      eax, 280000h
+0x7FF88C7BBC78  or      eax, 2800h
+0x7FF88C7BBC7D  or      eax, 28h
+0x7FF88C7BBC80  mov     [rsp+968h+var_1D8], eax
+0x7FF88C7BBC87  movss   xmm0, [rsp+968h+var_8F0+4]
+0x7FF88C7BBC8D  addss   xmm0, dword ptr [rsp+968h+var_8D0+4]
+0x7FF88C7BBC96  addss   xmm0, cs:dword_7FF88CA57BA4   ; dword_7FF88CA57BA4 f=1 u32=0x3F800000
+0x7FF88C7BBC9E  movss   xmm1, [rsp+968h+var_8F0]
+0x7FF88C7BBCA4  addss   xmm1, dword ptr [rsp+968h+var_8D0]
+0x7FF88C7BBCAD  movaps  xmm2, xmm0
+0x7FF88C7BBCB0  lea     rcx, [rsp+968h+var_50C]
+0x7FF88C7BBCB8  call    sub_7FF88C6306F0
+0x7FF88C7BBCBD  mov     rax, [rax]
+0x7FF88C7BBCC0  mov     [rsp+968h+var_4F0], rax
+0x7FF88C7BBCC8  mov     rax, [rsp+968h+var_4F0]
+0x7FF88C7BBCD0  mov     [rsp+968h+var_4E0], rax
+0x7FF88C7BBCD8  mov     rax, [rsp+968h+var_4E0]
+0x7FF88C7BBCE0  mov     [rsp+968h+var_4D0], rax
+0x7FF88C7BBCE8  movss   xmm0, [rsp+968h+var_8F0+4]
+0x7FF88C7BBCEE  subss   xmm0, cs:dword_7FF88CA57BA4   ; dword_7FF88CA57BA4 f=1 u32=0x3F800000
+0x7FF88C7BBCF6  addss   xmm0, [rsp+968h+var_814]
+0x7FF88C7BBCFF  movss   xmm1, [rsp+968h+var_8F0]
+0x7FF88C7BBD05  addss   xmm1, dword ptr [rsp+968h+var_8D0]
+0x7FF88C7BBD0E  movaps  xmm2, xmm0
+0x7FF88C7BBD11  lea     rcx, [rsp+968h+var_504]
+0x7FF88C7BBD19  call    sub_7FF88C6306F0
+0x7FF88C7BBD1E  mov     rax, [rax]
+0x7FF88C7BBD21  mov     [rsp+968h+var_4F8], rax
+0x7FF88C7BBD29  mov     rax, [rsp+968h+var_4F8]
+0x7FF88C7BBD31  mov     [rsp+968h+var_4E8], rax
+0x7FF88C7BBD39  mov     rax, [rsp+968h+var_4E8]
+0x7FF88C7BBD41  mov     [rsp+968h+var_4D8], rax
+0x7FF88C7BBD49  mov     r9d, [rsp+968h+var_1D8]
+0x7FF88C7BBD51  mov     r8, [rsp+968h+var_4D0]
+0x7FF88C7BBD59  mov     rdx, [rsp+968h+var_4D8]
+0x7FF88C7BBD61  mov     rcx, [rsp+968h+var_1E0]
+0x7FF88C7BBD69  call    sub_7FF88C89C5D0
+0x7FF88C7BBD6E  nop
+0x7FF88C7BBD6F  lea     rcx, unk_7FF88CE164C8
+0x7FF88C7BBD76  call    sub_7FF88C635DC0
+0x7FF88C7BBD7B  mov     [rsp+968h+var_1D0], rax
+0x7FF88C7BBD83  mov     rax, [rsp+968h+var_918]
+0x7FF88C7BBD88  mov     eax, [rax+6Ch]
+0x7FF88C7BBD8B  and     eax, 0FFh
+0x7FF88C7BBD90  shl     eax, 18h
+0x7FF88C7BBD93  mov     [rsp+968h+var_1C8], eax
+0x7FF88C7BBD9A  movss   xmm0, [rsp+968h+var_8F0+4]
+0x7FF88C7BBDA0  addss   xmm0, dword ptr [rsp+968h+var_8D0+4]
+0x7FF88C7BBDA9  addss   xmm0, cs:dword_7FF88CA57BA4   ; dword_7FF88CA57BA4 f=1 u32=0x3F800000
+0x7FF88C7BBDB1  movss   xmm1, [rsp+968h+var_8F0]
+0x7FF88C7BBDB7  addss   xmm1, dword ptr [rsp+968h+var_8D0]
+0x7FF88C7BBDC0  subss   xmm1, cs:dword_7FF88CA57BA4   ; dword_7FF88CA57BA4 f=1 u32=0x3F800000
+0x7FF88C7BBDC8  movaps  xmm2, xmm0
+0x7FF88C7BBDCB  lea     rcx, [rsp+968h+var_4C8]
+0x7FF88C7BBDD3  call    sub_7FF88C6306F0
+0x7FF88C7BBDD8  mov     rax, [rax]
+0x7FF88C7BBDDB  mov     [rsp+968h+var_4B0], rax
+0x7FF88C7BBDE3  mov     rax, [rsp+968h+var_4B0]
+0x7FF88C7BBDEB  mov     [rsp+968h+var_4A0], rax
+0x7FF88C7BBDF3  mov     rax, [rsp+968h+var_4A0]
+0x7FF88C7BBDFB  mov     [rsp+968h+var_490], rax
+0x7FF88C7BBE03  movss   xmm0, [rsp+968h+var_8F0+4]
+0x7FF88C7BBE09  addss   xmm0, [rsp+968h+var_814]
+0x7FF88C7BBE12  movss   xmm1, [rsp+968h+var_8F0]
+0x7FF88C7BBE18  addss   xmm1, dword ptr [rsp+968h+var_8D0]
+0x7FF88C7BBE21  subss   xmm1, cs:dword_7FF88CA57BA4   ; dword_7FF88CA57BA4 f=1 u32=0x3F800000
+0x7FF88C7BBE29  movaps  xmm2, xmm0
+0x7FF88C7BBE2C  lea     rcx, [rsp+968h+var_4C0]
+0x7FF88C7BBE34  call    sub_7FF88C6306F0
+0x7FF88C7BBE39  mov     rax, [rax]
+0x7FF88C7BBE3C  mov     [rsp+968h+var_4B8], rax
+0x7FF88C7BBE44  mov     rax, [rsp+968h+var_4B8]
+0x7FF88C7BBE4C  mov     [rsp+968h+var_4A8], rax
+0x7FF88C7BBE54  mov     rax, [rsp+968h+var_4A8]
+0x7FF88C7BBE5C  mov     [rsp+968h+var_498], rax
+0x7FF88C7BBE64  mov     r9d, [rsp+968h+var_1C8]
+0x7FF88C7BBE6C  mov     r8, [rsp+968h+var_490]
+0x7FF88C7BBE74  mov     rdx, [rsp+968h+var_498]
+0x7FF88C7BBE7C  mov     rcx, [rsp+968h+var_1D0]
+0x7FF88C7BBE84  call    sub_7FF88C89C5D0
+0x7FF88C7BBE89  nop
+0x7FF88C7BBE8A  lea     rcx, unk_7FF88CE164C8
+0x7FF88C7BBE91  call    sub_7FF88C635DC0
+0x7FF88C7BBE96  mov     [rsp+968h+var_1C0], rax
+0x7FF88C7BBE9E  mov     rax, [rsp+968h+var_918]
+0x7FF88C7BBEA3  mov     eax, [rax+6Ch]
+0x7FF88C7BBEA6  and     eax, 0FFh
+0x7FF88C7BBEAB  shl     eax, 18h
+0x7FF88C7BBEAE  or      eax, 0C0000h
+0x7FF88C7BBEB3  or      eax, 0C00h
+0x7FF88C7BBEB8  or      eax, 0Ch
+0x7FF88C7BBEBB  mov     [rsp+968h+var_1B8], eax
+0x7FF88C7BBEC2  movss   xmm2, [rsp+968h+var_814]
+0x7FF88C7BBECB  movss   xmm1, cs:dword_7FF88CA57BA4   ; dword_7FF88CA57BA4 f=1 u32=0x3F800000
+0x7FF88C7BBED3  lea     rcx, [rsp+968h+var_488]
+0x7FF88C7BBEDB  call    sub_7FF88C6306F0
+0x7FF88C7BBEE0  mov     r8, rax
+0x7FF88C7BBEE3  lea     rdx, [rsp+968h+var_480]
+0x7FF88C7BBEEB  lea     rcx, [rsp+968h+var_8D0]
+0x7FF88C7BBEF3  call    sub_7FF88C637420
+0x7FF88C7BBEF8  mov     rax, [rax]
+0x7FF88C7BBEFB  mov     [rsp+968h+var_460], rax
+0x7FF88C7BBF03  mov     rax, [rsp+968h+var_460]
+0x7FF88C7BBF0B  mov     [rsp+968h+var_450], rax
+0x7FF88C7BBF13  mov     rax, [rsp+968h+var_450]
+0x7FF88C7BBF1B  mov     [rsp+968h+var_440], rax
+0x7FF88C7BBF23  movss   xmm2, [rsp+968h+var_814]
+0x7FF88C7BBF2C  xorps   xmm1, xmm1
+0x7FF88C7BBF2F  lea     rcx, [rsp+968h+var_478]
+0x7FF88C7BBF37  call    sub_7FF88C6306F0
+0x7FF88C7BBF3C  mov     r8, rax
+0x7FF88C7BBF3F  lea     rdx, [rsp+968h+var_470]
+0x7FF88C7BBF47  lea     rcx, [rsp+968h+var_8F0]
+0x7FF88C7BBF4C  call    sub_7FF88C637480
+0x7FF88C7BBF51  mov     rax, [rax]
+0x7FF88C7BBF54  mov     [rsp+968h+var_468], rax
+0x7FF88C7BBF5C  mov     rax, [rsp+968h+var_468]
+0x7FF88C7BBF64  mov     [rsp+968h+var_458], rax
+0x7FF88C7BBF6C  mov     rax, [rsp+968h+var_458]
+0x7FF88C7BBF74  mov     [rsp+968h+var_448], rax
+0x7FF88C7BBF7C  mov     byte ptr [rsp+968h+var_948], 0
+0x7FF88C7BBF81  mov     r9d, [rsp+968h+var_1B8]
+0x7FF88C7BBF89  mov     r8, [rsp+968h+var_440]
+0x7FF88C7BBF91  mov     rdx, [rsp+968h+var_448]
+0x7FF88C7BBF99  mov     rcx, [rsp+968h+var_1C0]
+0x7FF88C7BBFA1  call    sub_7FF88C89D7C0
+0x7FF88C7BBFA6  nop
+0x7FF88C7BBFA7  jmp     loc_7FF88C7BC3A7
+0x7FF88C7BBFAC  lea     rcx, unk_7FF88CE164C8
+0x7FF88C7BBFB3  call    sub_7FF88C635DC0
+0x7FF88C7BBFB8  mov     [rsp+968h+var_1B0], rax
+0x7FF88C7BBFC0  mov     rax, [rsp+968h+var_918]
+0x7FF88C7BBFC5  mov     eax, [rax+6Ch]
+0x7FF88C7BBFC8  and     eax, 0FFh
+0x7FF88C7BBFCD  shl     eax, 18h
+0x7FF88C7BBFD0  mov     [rsp+968h+var_1A8], eax
+0x7FF88C7BBFD7  movss   xmm0, [rsp+968h+var_8F0+4]
+0x7FF88C7BBFDD  subss   xmm0, cs:dword_7FF88CA57BA4   ; dword_7FF88CA57BA4 f=1 u32=0x3F800000
+0x7FF88C7BBFE5  movss   xmm1, [rsp+968h+var_8F0]
+0x7FF88C7BBFEB  addss   xmm1, dword ptr [rsp+968h+var_8D0]
+0x7FF88C7BBFF4  movaps  xmm2, xmm0
+0x7FF88C7BBFF7  lea     rcx, [rsp+968h+var_438]
+0x7FF88C7BBFFF  call    sub_7FF88C6306F0
+0x7FF88C7BC004  mov     rax, [rax]
+0x7FF88C7BC007  mov     [rsp+968h+var_420], rax
+0x7FF88C7BC00F  mov     rax, [rsp+968h+var_420]
+0x7FF88C7BC017  mov     [rsp+968h+var_410], rax
+0x7FF88C7BC01F  mov     rax, [rsp+968h+var_410]
+0x7FF88C7BC027  mov     [rsp+968h+var_400], rax
+0x7FF88C7BC02F  movss   xmm0, [rsp+968h+var_8F0+4]
+0x7FF88C7BC035  subss   xmm0, cs:dword_7FF88CA57BA4   ; dword_7FF88CA57BA4 f=1 u32=0x3F800000
+0x7FF88C7BC03D  movaps  xmm2, xmm0
+0x7FF88C7BC040  movss   xmm1, [rsp+968h+var_8F0]
+0x7FF88C7BC046  lea     rcx, [rsp+968h+var_430]
+0x7FF88C7BC04E  call    sub_7FF88C6306F0
+0x7FF88C7BC053  mov     rax, [rax]
+0x7FF88C7BC056  mov     [rsp+968h+var_428], rax
+0x7FF88C7BC05E  mov     rax, [rsp+968h+var_428]
+0x7FF88C7BC066  mov     [rsp+968h+var_418], rax
+0x7FF88C7BC06E  mov     rax, [rsp+968h+var_418]
+0x7FF88C7BC076  mov     [rsp+968h+var_408], rax
+0x7FF88C7BC07E  mov     r9d, [rsp+968h+var_1A8]
+0x7FF88C7BC086  mov     r8, [rsp+968h+var_400]
+0x7FF88C7BC08E  mov     rdx, [rsp+968h+var_408]
+0x7FF88C7BC096  mov     rcx, [rsp+968h+var_1B0]
+0x7FF88C7BC09E  call    sub_7FF88C89C5D0
+0x7FF88C7BC0A3  nop
+0x7FF88C7BC0A4  lea     rcx, unk_7FF88CE164C8
+0x7FF88C7BC0AB  call    sub_7FF88C635DC0
+0x7FF88C7BC0B0  mov     [rsp+968h+var_1A0], rax
+0x7FF88C7BC0B8  mov     rax, [rsp+968h+var_918]
+0x7FF88C7BC0BD  mov     eax, [rax+6Ch]
+0x7FF88C7BC0C0  and     eax, 0FFh
+0x7FF88C7BC0C5  shl     eax, 18h
+0x7FF88C7BC0C8  or      eax, 280000h
+0x7FF88C7BC0CD  or      eax, 2800h
+0x7FF88C7BC0D2  or      eax, 28h
+0x7FF88C7BC0D5  mov     [rsp+968h+var_198], eax
+0x7FF88C7BC0DC  movss   xmm0, [rsp+968h+var_8F0]
+0x7FF88C7BC0E2  addss   xmm0, dword ptr [rsp+968h+var_8D0]
+0x7FF88C7BC0EB  movss   xmm2, [rsp+968h+var_8F0+4]
+0x7FF88C7BC0F1  movaps  xmm1, xmm0
+0x7FF88C7BC0F4  lea     rcx, [rsp+968h+var_3F8]
+0x7FF88C7BC0FC  call    sub_7FF88C6306F0
+0x7FF88C7BC101  mov     rax, [rax]
+0x7FF88C7BC104  mov     [rsp+968h+var_3E0], rax
+0x7FF88C7BC10C  mov     rax, [rsp+968h+var_3E0]
+0x7FF88C7BC114  mov     [rsp+968h+var_3D0], rax
+0x7FF88C7BC11C  mov     rax, [rsp+968h+var_3D0]
+0x7FF88C7BC124  mov     [rsp+968h+var_3C0], rax
+0x7FF88C7BC12C  movss   xmm2, [rsp+968h+var_8F0+4]
+0x7FF88C7BC132  movss   xmm1, [rsp+968h+var_8F0]
+0x7FF88C7BC138  lea     rcx, [rsp+968h+var_3F0]
+0x7FF88C7BC140  call    sub_7FF88C6306F0
+0x7FF88C7BC145  mov     rax, [rax]
+0x7FF88C7BC148  mov     [rsp+968h+var_3E8], rax
+0x7FF88C7BC150  mov     rax, [rsp+968h+var_3E8]
+0x7FF88C7BC158  mov     [rsp+968h+var_3D8], rax
+0x7FF88C7BC160  mov     rax, [rsp+968h+var_3D8]
+0x7FF88C7BC168  mov     [rsp+968h+var_3C8], rax
+0x7FF88C7BC170  mov     r9d, [rsp+968h+var_198]
+0x7FF88C7BC178  mov     r8, [rsp+968h+var_3C0]
+0x7FF88C7BC180  mov     rdx, [rsp+968h+var_3C8]
+0x7FF88C7BC188  mov     rcx, [rsp+968h+var_1A0]
+0x7FF88C7BC190  call    sub_7FF88C89C5D0
+0x7FF88C7BC195  nop
+0x7FF88C7BC196  lea     rcx, unk_7FF88CE164C8
+0x7FF88C7BC19D  call    sub_7FF88C635DC0
+0x7FF88C7BC1A2  mov     [rsp+968h+var_190], rax
+0x7FF88C7BC1AA  mov     rax, [rsp+968h+var_918]
+0x7FF88C7BC1AF  mov     eax, [rax+6Ch]
+0x7FF88C7BC1B2  and     eax, 0FFh
+0x7FF88C7BC1B7  shl     eax, 18h
+0x7FF88C7BC1BA  or      eax, 280000h
+0x7FF88C7BC1BF  or      eax, 2800h
+0x7FF88C7BC1C4  or      eax, 28h
+0x7FF88C7BC1C7  mov     [rsp+968h+var_188], eax
+0x7FF88C7BC1CE  movss   xmm0, [rsp+968h+var_8F0+4]
+0x7FF88C7BC1D4  addss   xmm0, dword ptr [rsp+968h+var_8D0+4]
+0x7FF88C7BC1DD  movss   xmm1, [rsp+968h+var_8F0]
+0x7FF88C7BC1E3  addss   xmm1, dword ptr [rsp+968h+var_8D0]
+0x7FF88C7BC1EC  movaps  xmm2, xmm0
+0x7FF88C7BC1EF  lea     rcx, [rsp+968h+var_3B8]
+0x7FF88C7BC1F7  call    sub_7FF88C6306F0
+0x7FF88C7BC1FC  mov     rax, [rax]
+0x7FF88C7BC1FF  mov     [rsp+968h+var_3A0], rax
+0x7FF88C7BC207  mov     rax, [rsp+968h+var_3A0]
+0x7FF88C7BC20F  mov     [rsp+968h+var_390], rax
+0x7FF88C7BC217  mov     rax, [rsp+968h+var_390]
+0x7FF88C7BC21F  mov     [rsp+968h+var_380], rax
+0x7FF88C7BC227  movss   xmm0, [rsp+968h+var_8F0+4]
+0x7FF88C7BC22D  addss   xmm0, dword ptr [rsp+968h+var_8D0+4]
+0x7FF88C7BC236  movaps  xmm2, xmm0
+0x7FF88C7BC239  movss   xmm1, [rsp+968h+var_8F0]
+0x7FF88C7BC23F  lea     rcx, [rsp+968h+var_3B0]
+0x7FF88C7BC247  call    sub_7FF88C6306F0
+0x7FF88C7BC24C  mov     rax, [rax]
+0x7FF88C7BC24F  mov     [rsp+968h+var_3A8], rax
+0x7FF88C7BC257  mov     rax, [rsp+968h+var_3A8]
+0x7FF88C7BC25F  mov     [rsp+968h+var_398], rax
+0x7FF88C7BC267  mov     rax, [rsp+968h+var_398]
+0x7FF88C7BC26F  mov     [rsp+968h+var_388], rax
+0x7FF88C7BC277  mov     r9d, [rsp+968h+var_188]
+0x7FF88C7BC27F  mov     r8, [rsp+968h+var_380]
+0x7FF88C7BC287  mov     rdx, [rsp+968h+var_388]
+0x7FF88C7BC28F  mov     rcx, [rsp+968h+var_190]
+0x7FF88C7BC297  call    sub_7FF88C89C5D0
+0x7FF88C7BC29C  nop
+0x7FF88C7BC29D  lea     rcx, unk_7FF88CE164C8
+0x7FF88C7BC2A4  call    sub_7FF88C635DC0
+0x7FF88C7BC2A9  mov     [rsp+968h+var_180], rax
+0x7FF88C7BC2B1  mov     rax, [rsp+968h+var_918]
+0x7FF88C7BC2B6  mov     eax, [rax+6Ch]
+0x7FF88C7BC2B9  and     eax, 0FFh
+0x7FF88C7BC2BE  shl     eax, 18h
+0x7FF88C7BC2C1  mov     [rsp+968h+var_178], eax
+0x7FF88C7BC2C8  movss   xmm0, [rsp+968h+var_8F0+4]
+0x7FF88C7BC2CE  addss   xmm0, dword ptr [rsp+968h+var_8D0+4]
+0x7FF88C7BC2D7  addss   xmm0, cs:dword_7FF88CA57BA4   ; dword_7FF88CA57BA4 f=1 u32=0x3F800000
+0x7FF88C7BC2DF  movss   xmm1, [rsp+968h+var_8F0]
+0x7FF88C7BC2E5  addss   xmm1, dword ptr [rsp+968h+var_8D0]
+0x7FF88C7BC2EE  movaps  xmm2, xmm0
+0x7FF88C7BC2F1  lea     rcx, [rsp+968h+var_378]
+0x7FF88C7BC2F9  call    sub_7FF88C6306F0
+0x7FF88C7BC2FE  mov     rax, [rax]
+0x7FF88C7BC301  mov     [rsp+968h+var_360], rax
+0x7FF88C7BC309  mov     rax, [rsp+968h+var_360]
+0x7FF88C7BC311  mov     [rsp+968h+var_350], rax
+0x7FF88C7BC319  mov     rax, [rsp+968h+var_350]
+0x7FF88C7BC321  mov     [rsp+968h+var_340], rax
+0x7FF88C7BC329  movss   xmm0, [rsp+968h+var_8F0+4]
+0x7FF88C7BC32F  addss   xmm0, dword ptr [rsp+968h+var_8D0+4]
+0x7FF88C7BC338  addss   xmm0, cs:dword_7FF88CA57BA4   ; dword_7FF88CA57BA4 f=1 u32=0x3F800000
+0x7FF88C7BC340  movaps  xmm2, xmm0
+0x7FF88C7BC343  movss   xmm1, [rsp+968h+var_8F0]
+0x7FF88C7BC349  lea     rcx, [rsp+968h+var_370]
+0x7FF88C7BC351  call    sub_7FF88C6306F0
+0x7FF88C7BC356  mov     rax, [rax]
+0x7FF88C7BC359  mov     [rsp+968h+var_368], rax
+0x7FF88C7BC361  mov     rax, [rsp+968h+var_368]
+0x7FF88C7BC369  mov     [rsp+968h+var_358], rax
+0x7FF88C7BC371  mov     rax, [rsp+968h+var_358]
+0x7FF88C7BC379  mov     [rsp+968h+var_348], rax
+0x7FF88C7BC381  mov     r9d, [rsp+968h+var_178]
+0x7FF88C7BC389  mov     r8, [rsp+968h+var_340]
+0x7FF88C7BC391  mov     rdx, [rsp+968h+var_348]
+0x7FF88C7BC399  mov     rcx, [rsp+968h+var_180]
+0x7FF88C7BC3A1  call    sub_7FF88C89C5D0
+0x7FF88C7BC3A6  nop
+0x7FF88C7BC3A7  mov     [rsp+968h+var_804], 0
+0x7FF88C7BC3AF  mov     [rsp+968h+var_7E4], 0
+0x7FF88C7BC3B7  mov     [rsp+968h+var_7D4], 0
+0x7FF88C7BC3BF  movzx   eax, [rsp+968h+var_8C4]

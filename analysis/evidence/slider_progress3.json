@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "684cf8aed72a",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\248c874b6e8e.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\"uses\": [{\"at\": \"0x7ff88c7e1d65\", \"line\": \"mov     [rsp+0AF8h+var_8C0], rax\"}, {\"at\": \"0x7ff88c7e1f4c\", \"line\": \"mov     rax, [rsp+0AF8h+var_8C0]\"}, {\"at\": \"0x7ff88c7e1fa6\", \"line\": \"mov     rax, [rsp+0AF8h+var_8C0]\"}, {\"at\": \"0x7ff88c7e1fdf\", \"line\": \"mov     rcx, [rsp+0AF8h+var_8C0]\"}, {\"at\": \"0x7ff88c7e1fef\", \"line\": \"mov     rax, [rsp+0AF8h+var_8C0]\"}, {\"at\": \"0x7ff88c7e218f\", \"line\": \"mov     rax, [rsp+0AF8h+var_8C0]\"}, {\"at\": \"0x7ff88c7e26e4\", \"line\": \"mov     rax, [rsp+0AF8h+var_8C0]\"}, {\"at\": \"0x7ff88c7e3b3e\", \"line\": \"mov     rax, [rsp+0AF8h+var_8C0]\"}], \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\slider_progress3.disasm.txt\", \"lines\": 92}\n",
+    "stderr": ""
+  }
+}

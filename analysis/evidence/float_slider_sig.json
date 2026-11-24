@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "713096506032",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\9fd1a27efd06.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\"head\": \"// Hidden C++ exception states: #wind=6\\n__int64 __fastcall sub_7FF88C7E3BF0(\\n        _BYTE *a1,\\n        float *a2,\\n        float a3,\\n        float a4,\\n        const char *a5,\\n        int a6,\\n        float a7,\\n        int a8,\\n        char a9,\\n        float a10)\\n{\\n  __int64 *v10; // rdi\\n  __int64 i; // rcx\\n  __int64 v12; // rax\\n  float *v13; // rax\\n  __int64 v14; // rax\\n  _DWORD *v15; // rax\\n  DWORD *v16; // rax\\n  float *v17; // rax\\n  __int64 v18; // rdx\\n  float *v19; // rax\\n  __int64 v20; // rcx\\n  __int64 v21; // rax\\n  int v22; // eax\\n  __int64 v23; // rcx\\n  __int64 v24; // rax\\n  unsigned __int8 v25; // eax^2\\n  __int64 v26; // rax\\n  unsigned __int8 v27; // ah\\n  __int64 v28; // rax\\n  unsigned \"}\n",
+    "stderr": ""
+  }
+}

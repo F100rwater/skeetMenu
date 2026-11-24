@@ -1,0 +1,65 @@
+0x7ff88c7c6140  mov     [rsp+0CB8h+var_20], rax
+0x7ff88c7c6148  lea     rcx, byte_7FF88CEB0EEE
+0x7ff88c7c614f  call    __CheckForDebuggerJustMyCode
+0x7ff88c7c6154  nop
+0x7ff88c7c6155  mov     rax, cs:qword_7FF88CE0D2C0
+0x7ff88c7c615c  mov     [rsp+0CB8h+var_C78], rax
+0x7ff88c7c6161  call    sub_7FF88C7B3380
+0x7ff88c7c6166  mov     [rsp+0CB8h+var_C70], rax
+0x7ff88c7c616b  mov     eax, [rsp+0CB8h+arg_10]
+0x7ff88c7c6172  or      eax, 8040h
+0x7ff88c7c6177  mov     [rsp+0CB8h+arg_10], eax
+0x7ff88c7c617e  mov     rax, [rsp+0CB8h+var_C70]
+0x7ff88c7c6183  mov     rcx, [rsp+0CB8h+var_C70]
+0x7ff88c7c6188  movss   xmm0, dword ptr [rax+2Ch]
+0x7ff88c7c618d  addss   xmm0, dword ptr [rcx+34h]
+0x7ff88c7c6192  subss   xmm0, cs:dword_7FF88CA771CC
+0x7ff88c7c619a  cvtsi2ss xmm1, [rsp+0CB8h+arg_18]
+0x7ff88c7c61a3  addss   xmm0, xmm1
+0x7ff88c7c61a7  movss   xmm1, cs:dword_7FF88CACAC7C
+0x7ff88c7c61af  movss   dword ptr [rsp+0CB8h+var_C98], xmm1
+0x7ff88c7c61b5  movss   xmm3, cs:dword_7FF88CACAC90
+0x7ff88c7c61bd  mov     rax, [rsp+0CB8h+var_C70]
+0x7ff88c7c61c2  movss   xmm2, dword ptr [rax+48h]
+0x7ff88c7c61c7  movaps  xmm1, xmm0
+0x7ff88c7c61ca  lea     rcx, [rsp+0CB8h+var_C60]
+0x7ff88c7c61cf  call    sub_7FF88C7F5C40
+0x7ff88c7c61d4  lea     rax, [rsp+0CB8h+var_208]
+0x7ff88c7c61dc  lea     rcx, [rsp+0CB8h+var_C60]
+0x7ff88c7c61e1  mov     rdi, rax
+0x7ff88c7c61e4  mov     rsi, rcx
+0x7ff88c7c61e7  mov     ecx, 10h
+0x7ff88c7c61ec  rep movsb
+0x7ff88c7c61ee  mov     dword ptr [rsp+0CB8h+var_C90], 8008h
+0x7ff88c7c61f6  lea     rax, [rsp+0CB8h+var_C14]
+0x7ff88c7c61fe  mov     [rsp+0CB8h+var_C98], rax
+0x7ff88c7c6203  lea     r9, [rsp+0CB8h+var_C34]
+0x7ff88c7c620b  lea     r8, [rsp+0CB8h+var_208]
+0x7ff88c7c6213  mov     rdx, [rsp+0CB8h+arg_0]
+0x7ff88c7c621b  mov     rcx, [rsp+0CB8h+var_C70]
+0x7ff88c7c6220  call    sub_7FF88C7AF320
+0x7ff88c7c6225  mov     [rsp+0CB8h+var_C04], al
+0x7ff88c7c622c  mov     eax, 1DC8h
+0x7ff88c7c6231  mov     eax, eax
+0x7ff88c7c6233  mov     ecx, cs:TlsIndex
+0x7ff88c7c6239  mov     rdx, gs:58h
+0x7ff88c7c6242  mov     rcx, [rdx+rcx*8]
+0x7ff88c7c6246  mov     eax, [rax+rcx]
+0x7ff88c7c6249  cmp     cs:dword_7FF88CE156B0, eax
+0x7ff88c7c624f  jle     short loc_7FF88C7C629D
+0x7ff88c7c6251  lea     rcx, dword_7FF88CE156B0
+0x7ff88c7c6258  call    _Init_thread_header
+0x7ff88c7c625d  cmp     cs:dword_7FF88CE156B0, 0FFFFFFFFh
+0x7ff88c7c6264  jnz     short loc_7FF88C7C629D
+0x7ff88c7c6266  mov     edx, 50h ; 'P'
+0x7ff88c7c626b  lea     rcx, unk_7FF88CE15660
+0x7ff88c7c6272  call    sub_7FF88C5FAB80
+0x7ff88c7c6277  lea     rcx, unk_7FF88CE15660
+0x7ff88c7c627e  call    sub_7FF88C591B20
+0x7ff88c7c6283  lea     rcx, sub_7FF88CA4FD00; void (__cdecl *)()
+0x7ff88c7c628a  call    atexit
+0x7ff88c7c628f  nop
+0x7ff88c7c6290  lea     rcx, dword_7FF88CE156B0
+0x7ff88c7c6297  call    _Init_thread_footer
+0x7ff88c7c629c  nop
+0x7ff88c7c629d  cmp     [rsp+0CB8h+arg_0], 0

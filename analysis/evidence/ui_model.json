@@ -1,0 +1,6805 @@
+{
+ "widgets": {
+  "sub_7FF88C7BE890": "checkbox",
+  "sub_7FF88C7C8CD0": "keybind",
+  "sub_7FF88C7C08D0": "slider",
+  "sub_7FF88C7C0A00": "combo",
+  "sub_7FF88C7B76D0": "section_tabs",
+  "sub_7FF88C7CA440": "group",
+  "sub_7FF88C7C6100": "color",
+  "sub_7FF88C7D3DB0": "weapon_combo",
+  "sub_7FF88C7B9C60": "end_section"
+ },
+ "defaults": {
+  "vis_esp_preview": {
+   "kind": "bool",
+   "default": "1",
+   "symbol": "aVisEspPreview"
+  },
+  "shadow_strength": {
+   "kind": "int",
+   "default": "5",
+   "symbol": "aShadowStrength"
+  },
+  "verdana_shadow_strength": {
+   "kind": "int",
+   "default": "2",
+   "symbol": "aVerdanaShadowS"
+  },
+  "bold_shadow_strength": {
+   "kind": "int",
+   "default": "7",
+   "symbol": "aBoldShadowStre"
+  },
+  "watermark_fps_y_offset": {
+   "kind": "int",
+   "default": "1",
+   "symbol": "aWatermarkFpsYO"
+  },
+  "flag_font_size": {
+   "kind": "int",
+   "default": "15",
+   "symbol": "aFlagFontSize"
+  },
+  "flag_font_shadow": {
+   "kind": "bool",
+   "default": "1",
+   "symbol": "aFlagFontShadow_0"
+  },
+  "flag_font_quality": {
+   "kind": "int",
+   "default": "2",
+   "symbol": "aFlagFontQualit"
+  },
+  "rage_multi_point_amount": {
+   "kind": "int",
+   "default": "2",
+   "symbol": "aRageMultiPoint"
+  },
+  "rage_multi_point_scale": {
+   "kind": "int",
+   "default": "90",
+   "symbol": "aRageMultiPoint_0"
+  },
+  "rage_dynamic_points": {
+   "kind": "bool",
+   "default": "1",
+   "symbol": "aRageDynamicPoi"
+  },
+  "rage_gap_scan": {
+   "kind": "bool",
+   "default": "1",
+   "symbol": "aRageGapScan"
+  },
+  "rage_hitchance": {
+   "kind": "int",
+   "default": "50",
+   "symbol": "aRageHitchance"
+  },
+  "rage_mindmg": {
+   "kind": "int",
+   "default": "10",
+   "symbol": "aRageMindmg"
+  },
+  "rage_fov": {
+   "kind": "int",
+   "default": "180",
+   "symbol": "aRageFov_0"
+  },
+  "rage_log_misses": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aRageLogMisses"
+  },
+  "rage_debug_logs": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aRageDebugLogs"
+  },
+  "rage_hitbox_dots": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aRageHitboxDots"
+  },
+  "rage_damage_text": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aRageDamageText"
+  },
+  "rage_enabled": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aRageEnabled"
+  },
+  "rage_auto_fire": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aRageAutoFire"
+  },
+  "rage_force_body": {
+   "kind": "bool",
+   "default": "1",
+   "symbol": "aRageForceBody_0"
+  },
+  "rage_prefer_body": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aRagePreferBody"
+  },
+  "rage_aim_walls": {
+   "kind": "bool",
+   "default": "1",
+   "symbol": "aRageAimWalls"
+  },
+  "rage_silent_aim": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aRageSilentAim"
+  },
+  "rage_remove_spread": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aRageRemoveSpre"
+  },
+  "rage_quickstop": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aRageQuickstop"
+  },
+  "rage_backtrack": {
+   "kind": "bool",
+   "default": "1",
+   "symbol": "aRageBacktrack"
+  },
+  "rage_backtrack_ms": {
+   "kind": "int",
+   "default": "200",
+   "symbol": "aRageBacktrackM"
+  },
+  "rage_refine_shot": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aRageRefineShot"
+  },
+  "rage_force_lethal": {
+   "kind": "bool",
+   "default": "1",
+   "symbol": "aRageForceLetha"
+  },
+  "rage_force_shoot": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aRageForceShoot"
+  },
+  "rage_autoscope": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aRageAutoscope"
+  },
+  "rage_multipoint": {
+   "kind": "int",
+   "default": "0",
+   "symbol": "aRageMultipoint_0"
+  },
+  "rage_min_visible": {
+   "kind": "int",
+   "default": "0",
+   "symbol": "aRageMinVisible"
+  },
+  "rage_matchmaking_restrictions": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aRageMatchmakin"
+  },
+  "rage_extrapolation": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aRageExtrapolat"
+  },
+  "rage_extrapolation_ticks": {
+   "kind": "int",
+   "default": "17",
+   "symbol": "aRageExtrapolat_0"
+  },
+  "rage_limiter_max_kills": {
+   "kind": "int",
+   "default": "0",
+   "symbol": "aRageLimiterMax"
+  },
+  "rage_limiter_kill_delay": {
+   "kind": "int",
+   "default": "0",
+   "symbol": "aRageLimiterKil"
+  },
+  "rage_quick_peek_distance": {
+   "kind": "int",
+   "default": "200",
+   "symbol": "aRageQuickPeekD"
+  },
+  "rage_dt_hitchance": {
+   "kind": "int",
+   "default": "50",
+   "symbol": "aRageDtHitchanc"
+  },
+  "rage_dt_fakelag_limit": {
+   "kind": "int",
+   "default": "2",
+   "symbol": "aRageDtFakelagL"
+  },
+  "aa_yaw_180": {
+   "kind": "int",
+   "default": "8",
+   "symbol": "aAaYaw180"
+  },
+  "aa_yaw_spin": {
+   "kind": "int",
+   "default": "80",
+   "symbol": "aAaYawSpin"
+  },
+  "aa_fake_yaw_limit": {
+   "kind": "int",
+   "default": "60",
+   "symbol": "aAaFakeYawLimit"
+  },
+  "aa_fakelag_limit": {
+   "kind": "int",
+   "default": "13",
+   "symbol": "aAaFakelagLimit"
+  },
+  "vis_enemy_enabled_key": {
+   "kind": "int",
+   "default": "0",
+   "symbol": "aVisEnemyEnable"
+  },
+  "vis_enemy_enabled_style": {
+   "kind": "int",
+   "default": "0",
+   "symbol": "aVisEnemyEnable_0"
+  },
+  "visuals_player_esp_health_bar_style": {
+   "kind": "int",
+   "default": "0",
+   "symbol": "aVisualsPlayerE_7"
+  },
+  "vis_enemy_hpbar_style": {
+   "kind": "int",
+   "default": "0",
+   "symbol": "aVisEnemyHpbarS"
+  },
+  "vis_enemy_hpbar": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aVisEnemyHpbar"
+  },
+  "vis_team_hpbar_style": {
+   "kind": "int",
+   "default": "0",
+   "symbol": "aVisTeamHpbarSt"
+  },
+  "vis_team_hpbar": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aVisTeamHpbar"
+  },
+  "vis_team_model_player": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aVisTeamModelPl"
+  },
+  "vis_team_model_xqz": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aVisTeamModelXq"
+  },
+  "vis_team_chams_material": {
+   "kind": "int",
+   "default": "0",
+   "symbol": "aVisTeamChamsMa"
+  },
+  "vis_team_chams_material_invis": {
+   "kind": "int",
+   "default": "0",
+   "symbol": "aVisTeamChamsMa_0"
+  },
+  "vis_local_model_player": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aVisLocalModelP"
+  },
+  "vis_local_weapon": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aVisLocalWeapon"
+  },
+  "vis_local_arms": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aVisLocalArms"
+  },
+  "vis_local_gloves": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aVisLocalGloves"
+  },
+  "vis_local_transparency": {
+   "kind": "int",
+   "default": "60",
+   "symbol": "aVisLocalTransp"
+  },
+  "vis_local_transparency_mode": {
+   "kind": "int",
+   "default": "0",
+   "symbol": "aVisLocalTransp_0"
+  },
+  "rage_selection": {
+   "kind": "int",
+   "default": "0",
+   "symbol": "aRageSelection"
+  },
+  "rage_mp_amount": {
+   "kind": "int",
+   "default": "1",
+   "symbol": "aRageMpAmount"
+  },
+  "mp_scale": {
+   "kind": "int",
+   "default": "90",
+   "symbol": "aMpScale"
+  },
+  "min_hit_chan": {
+   "kind": "int",
+   "default": "50",
+   "symbol": "aMinHitChan"
+  },
+  "min_hit_dam": {
+   "kind": "int",
+   "default": "10",
+   "symbol": "aMinHitDam"
+  },
+  "aa_yaw_val": {
+   "kind": "int",
+   "default": "0",
+   "symbol": "aAaYawVal"
+  },
+  "aa_yaw_jit": {
+   "kind": "int",
+   "default": "0",
+   "symbol": "aAaYawJit"
+  },
+  "aa_body_yaw_value": {
+   "kind": "int",
+   "default": "0",
+   "symbol": "aAaBodyYawValue"
+  },
+  "rollaa_value": {
+   "kind": "int",
+   "default": "0",
+   "symbol": "aRollaaValue"
+  },
+  "fl_variance": {
+   "kind": "int",
+   "default": "0",
+   "symbol": "aFlVariance"
+  },
+  "fl_limit": {
+   "kind": "int",
+   "default": "13",
+   "symbol": "aFlLimit"
+  },
+  "legit_speedscale": {
+   "kind": "int",
+   "default": "50",
+   "symbol": "aLegitSpeedscal"
+  },
+  "legit_max_lockontime": {
+   "kind": "int",
+   "default": "200",
+   "symbol": "aLegitMaxLockon"
+  },
+  "legit_reactiontime": {
+   "kind": "int",
+   "default": "100",
+   "symbol": "aLegitReactiont"
+  },
+  "legit_recoilcomp1": {
+   "kind": "int",
+   "default": "50",
+   "symbol": "aLegitRecoilcom"
+  },
+  "legit_recoilcomp2": {
+   "kind": "int",
+   "default": "50",
+   "symbol": "aLegitRecoilcom_0"
+  },
+  "legit_head_hb": {
+   "kind": "bool",
+   "default": "1",
+   "symbol": "aLegitHeadHb"
+  },
+  "legit_visiblecheck": {
+   "kind": "bool",
+   "default": "1",
+   "symbol": "aLegitVisiblech"
+  },
+  "legit_penetration": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aLegitPenetrati"
+  },
+  "legit_smokecheck": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aLegitSmokechec"
+  },
+  "legit_flashcheck": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aLegitFlashchec"
+  },
+  "legit_enabled": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aLegitEnabled"
+  },
+  "seed_pred": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aSeedPred"
+  },
+  "lb_key": {
+   "kind": "int",
+   "default": "0",
+   "symbol": "aLbKey"
+  },
+  "lb_key_style": {
+   "kind": "int",
+   "default": "0",
+   "symbol": "aLbKeyStyle"
+  },
+  "legit_chest_hb": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aLegitChestHb"
+  },
+  "legit_stomach_hb": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aLegitStomachHb"
+  },
+  "legit_quickstop": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aLegitQuickstop"
+  },
+  "trigger_enabled": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aTriggerEnabled"
+  },
+  "tg_key": {
+   "kind": "int",
+   "default": "0",
+   "symbol": "aTgKey"
+  },
+  "tg_key_style": {
+   "kind": "int",
+   "default": "0",
+   "symbol": "aTgKeyStyle"
+  },
+  "trigger_chest_hb": {
+   "kind": "bool",
+   "default": "1",
+   "symbol": "aTriggerChestHb"
+  },
+  "trigger_stomach_hb": {
+   "kind": "bool",
+   "default": "1",
+   "symbol": "aTriggerStomach"
+  },
+  "tb_burst": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aTbBurst"
+  },
+  "trigger_penetration": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aTriggerPenetra"
+  },
+  "trigger_hitchance": {
+   "kind": "int",
+   "default": "50",
+   "symbol": "aTriggerHitchan"
+  },
+  "trigger_reactiontime": {
+   "kind": "int",
+   "default": "100",
+   "symbol": "aTriggerReactio"
+  },
+  "trigger_mindamage": {
+   "kind": "int",
+   "default": "1",
+   "symbol": "aTriggerMindama"
+  },
+  "trigger_head_hb": {
+   "kind": "bool",
+   "default": "1",
+   "symbol": "aTriggerHeadHb"
+  },
+  "trigger_smokecheck": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aTriggerSmokech"
+  },
+  "trigger_flashcheck": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aTriggerFlashch"
+  },
+  "legit_active_weapon": {
+   "kind": "int",
+   "default": "0",
+   "symbol": "aLegitActiveWea"
+  },
+  "cfg_version": {
+   "kind": "int",
+   "default": "2",
+   "symbol": "aCfgVersion"
+  },
+  "oofsize": {
+   "kind": "int",
+   "default": "12",
+   "symbol": "aOofsize"
+  },
+  "oofradius": {
+   "kind": "int",
+   "default": "50",
+   "symbol": "aOofradius"
+  },
+  "misc_fov_over": {
+   "kind": "int",
+   "default": "90",
+   "symbol": "aMiscFovOver"
+  },
+  "misc_over_zoom_fov": {
+   "kind": "int",
+   "default": "0",
+   "symbol": "aMiscOverZoomFo"
+  },
+  "misc_pingspike_val": {
+   "kind": "int",
+   "default": "100",
+   "symbol": "aMiscPingspikeV"
+  },
+  "misc_age_val": {
+   "kind": "int",
+   "default": "0",
+   "symbol": "aMiscAgeVal"
+  },
+  "strafer_smoothing": {
+   "kind": "int",
+   "default": "50",
+   "symbol": "aStraferSmoothi"
+  },
+  "airducksel": {
+   "kind": "int",
+   "default": "0",
+   "symbol": "aAirducksel"
+  },
+  "menu_key": {
+   "kind": "int",
+   "default": "45",
+   "symbol": "aMenuKey"
+  },
+  "anti_untrusted_mode": {
+   "kind": "int",
+   "default": "0",
+   "symbol": "aAntiUntrustedM"
+  },
+  "visuals_skybox_changer": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aVisualsSkyboxC"
+  },
+  "visuals_skybox_texture": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aVisualsSkyboxT"
+  },
+  "visuals_skybox_index": {
+   "kind": "int",
+   "default": "0",
+   "symbol": "aVisualsSkyboxI_0"
+  },
+  "visuals_world_modulation": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aVisualsWorldMo"
+  },
+  "visuals_sky_modulation": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aVisualsSkyModu"
+  },
+  "visuals_light_modulation": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aVisualsLightMo"
+  },
+  "visuals_fog_enabled": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aVisualsFogEnab"
+  },
+  "visuals_world_exposure": {
+   "kind": "int",
+   "default": "0",
+   "symbol": "aVisualsWorldEx"
+  },
+  "visuals_thirdperson": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aVisualsThirdpe"
+  },
+  "visuals_thirdperson_key": {
+   "kind": "int",
+   "default": "0",
+   "symbol": "aVisualsThirdpe_2"
+  },
+  "visuals_thirdperson_key_style": {
+   "kind": "int",
+   "default": "0",
+   "symbol": "aVisualsThirdpe_3"
+  },
+  "misc_straight_throw": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aMiscStraightTh"
+  },
+  "misc_grenade_release": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aMiscGrenadeRel"
+  },
+  "misc_grenade_release_damage": {
+   "kind": "int",
+   "default": "25",
+   "symbol": "aMiscGrenadeRel_0"
+  },
+  "vis_nades_in_air": {
+   "kind": "bool",
+   "default": "1",
+   "symbol": "aVisNadesInAir"
+  },
+  "vis_nades_in_air_proximity": {
+   "kind": "bool",
+   "default": "1",
+   "symbol": "aVisNadesInAirP"
+  },
+  "vis_smoke_radius": {
+   "kind": "bool",
+   "default": "1",
+   "symbol": "aVisSmokeRadius"
+  },
+  "vis_molotov_radius": {
+   "kind": "bool",
+   "default": "1",
+   "symbol": "aVisMolotovRadi"
+  },
+  "vis_bomb_esp": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aVisBombEsp"
+  },
+  "misc_hit_sound": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aMiscHitSound"
+  },
+  "misc_hit_sound_type": {
+   "kind": "int",
+   "default": "0",
+   "symbol": "aMiscHitSoundTy"
+  },
+  "misc_hit_sound_vol": {
+   "kind": "int",
+   "default": "60",
+   "symbol": "aMiscHitSoundVo"
+  },
+  "misc_hs_sound": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aMiscHsSound"
+  },
+  "misc_hs_sound_type": {
+   "kind": "int",
+   "default": "0",
+   "symbol": "aMiscHsSoundTyp"
+  },
+  "misc_hs_sound_vol": {
+   "kind": "int",
+   "default": "60",
+   "symbol": "aMiscHsSoundVol"
+  },
+  "misc_kill_sound": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aMiscKillSound"
+  },
+  "misc_kill_sound_type": {
+   "kind": "int",
+   "default": "0",
+   "symbol": "aMiscKillSoundT"
+  },
+  "misc_kill_sound_vol": {
+   "kind": "int",
+   "default": "60",
+   "symbol": "aMiscKillSoundV"
+  },
+  "hud_spectators": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aHudSpectators"
+  },
+  "hud_radar": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aHudRadar"
+  },
+  "hud_persistent_killfeed": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aHudPersistentK"
+  },
+  "hud_radar_key": {
+   "kind": "int",
+   "default": "0",
+   "symbol": "aHudRadarKey"
+  },
+  "hud_radar_key_style": {
+   "kind": "int",
+   "default": "0",
+   "symbol": "aHudRadarKeySty"
+  },
+  "vis_team_enabled_key": {
+   "kind": "int",
+   "default": "0",
+   "symbol": "aVisTeamEnabled"
+  },
+  "vis_team_enabled_style": {
+   "kind": "int",
+   "default": "0",
+   "symbol": "aVisTeamEnabled_0"
+  },
+  "misc_auto_buy": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aMiscAutoBuy"
+  },
+  "misc_auto_accept": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aMiscAutoAccept_1"
+  },
+  "misc_auto_accept_mode": {
+   "kind": "int",
+   "default": "0",
+   "symbol": "aMiscAutoAccept_2"
+  },
+  "misc_autobuy_primary": {
+   "kind": "int",
+   "default": "0",
+   "symbol": "aMiscAutobuyPri"
+  },
+  "misc_autobuy_secondary": {
+   "kind": "int",
+   "default": "0",
+   "symbol": "aMiscAutobuySec"
+  },
+  "misc_clantag": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aMiscClantag"
+  },
+  "misc_afk_kick": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aMiscAfkKick"
+  },
+  "misc_new_round_alert": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aMiscNewRoundAl"
+  },
+  "misc_new_round_alert_mode": {
+   "kind": "int",
+   "default": "0",
+   "symbol": "aMiscNewRoundAl_0"
+  },
+  "misc_slowwalk": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aMiscSlowwalk"
+  },
+  "misc_slowwalk_key": {
+   "kind": "int",
+   "default": "0",
+   "symbol": "aMiscSlowwalkKe"
+  },
+  "misc_slowwalk_key_style": {
+   "kind": "int",
+   "default": "1",
+   "symbol": "aMiscSlowwalkKe_0"
+  },
+  "misc_fast_ladder": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aMiscFastLadder"
+  },
+  "misc_jump_bug": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aMiscJumpBug"
+  },
+  "misc_jumpbug_key": {
+   "kind": "int",
+   "default": "0",
+   "symbol": "aMiscJumpbugKey"
+  },
+  "misc_jumpbug_key_style": {
+   "kind": "int",
+   "default": "1",
+   "symbol": "aMiscJumpbugKey_0"
+  },
+  "edgejump": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aEdgejump"
+  },
+  "misc_edgejump_key": {
+   "kind": "int",
+   "default": "0",
+   "symbol": "aMiscEdgejumpKe"
+  },
+  "misc_edgejump_key_style": {
+   "kind": "int",
+   "default": "1",
+   "symbol": "aMiscEdgejumpKe_0"
+  },
+  "misc_stop_edge": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aMiscStopEdge"
+  },
+  "misc_stopedge_key": {
+   "kind": "int",
+   "default": "0",
+   "symbol": "aMiscStopedgeKe"
+  },
+  "misc_stopedge_key_style": {
+   "kind": "int",
+   "default": "1",
+   "symbol": "aMiscStopedgeKe_0"
+  },
+  "misc_Knifebot": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aMiscKnifebot"
+  },
+  "misc_knifebot_key": {
+   "kind": "int",
+   "default": "0",
+   "symbol": "aMiscKnifebotKe"
+  },
+  "misc_knifebot_key_style": {
+   "kind": "int",
+   "default": "1",
+   "symbol": "aMiscKnifebotKe_0"
+  },
+  "misc_knifebot_mode": {
+   "kind": "int",
+   "default": "0",
+   "symbol": "aMiscKnifebotMo"
+  },
+  "misc_knifebot_fov": {
+   "kind": "int",
+   "default": "180",
+   "symbol": "aMiscKnifebotFo"
+  },
+  "misc_zeusbot": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aMiscZeusbot"
+  },
+  "misc_zeusbot_key": {
+   "kind": "int",
+   "default": "0",
+   "symbol": "aMiscZeusbotKey"
+  },
+  "misc_zeusbot_key_style": {
+   "kind": "int",
+   "default": "1",
+   "symbol": "aMiscZeusbotKey_0"
+  },
+  "misc_zeusbot_fov": {
+   "kind": "int",
+   "default": "180",
+   "symbol": "aMiscZeusbotFov"
+  },
+  "misc_zeusbot_drop": {
+   "kind": "bool",
+   "default": "1",
+   "symbol": "aMiscZeusbotDro"
+  },
+  "misc_watermark": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aMiscWatermark"
+  },
+  "misc_watermark_x": {
+   "kind": "int",
+   "default": "1716",
+   "symbol": "aMiscWatermarkX"
+  },
+  "misc_watermark_y": {
+   "kind": "int",
+   "default": "7",
+   "symbol": "aMiscWatermarkY"
+  },
+  "hud_watermark_server_ip": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aHudWatermarkSe"
+  },
+  "visuals_chams_enabled": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aVisualsChamsEn"
+  },
+  "visuals_chams_material": {
+   "kind": "int",
+   "default": "0",
+   "symbol": "aVisualsChamsMa"
+  },
+  "visuals_chams_material_invis": {
+   "kind": "int",
+   "default": "0",
+   "symbol": "aVisualsChamsMa_0"
+  },
+  "visuals_chams_team": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aVisualsChamsTe"
+  },
+  "visuals_chams_enemy": {
+   "kind": "bool",
+   "default": "1",
+   "symbol": "aVisualsChamsEn_0"
+  },
+  "visuals_chams_ignorez": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aVisualsChamsIg"
+  },
+  "rage_accuracy_boost": {
+   "kind": "int",
+   "default": "1",
+   "symbol": "aRageAccuracyBo"
+  },
+  "rage_aim_speed": {
+   "kind": "int",
+   "default": "0",
+   "symbol": "aRageAimSpeed"
+  },
+  "rage_weapon_type": {
+   "kind": "int",
+   "default": "0",
+   "symbol": "aRageWeaponType"
+  },
+  "rage_active_weapon_cfg": {
+   "kind": "int",
+   "default": "0",
+   "symbol": "aRageActiveWeap"
+  },
+  "aa_pitch": {
+   "kind": "int",
+   "default": "3",
+   "symbol": "aAaPitch"
+  },
+  "aa_enabled": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aAaEnabled"
+  },
+  "aa_enabled_key": {
+   "kind": "int",
+   "default": "0",
+   "symbol": "aAaEnabledKey"
+  },
+  "aa_enabled_style": {
+   "kind": "int",
+   "default": "0",
+   "symbol": "aAaEnabledStyle"
+  },
+  "aa_manual_left": {
+   "kind": "int",
+   "default": "90",
+   "symbol": "aAaManualLeft"
+  },
+  "aa_manual_right": {
+   "kind": "int",
+   "default": "67",
+   "symbol": "aAaManualRight"
+  },
+  "aa_manual_leftstyle": {
+   "kind": "int",
+   "default": "2",
+   "symbol": "aAaManualLeftst"
+  },
+  "aa_manual_rightstyle": {
+   "kind": "int",
+   "default": "2",
+   "symbol": "aAaManualRights"
+  },
+  "aa_hide_shots": {
+   "kind": "bool",
+   "default": "1",
+   "symbol": "aAaHideShots"
+  },
+  "aa_manual_forward": {
+   "kind": "int",
+   "default": "0",
+   "symbol": "aAaManualForwar"
+  },
+  "aa_manual_forwardstyle": {
+   "kind": "int",
+   "default": "1",
+   "symbol": "aAaManualForwar_0"
+  },
+  "aa_yaw_auto": {
+   "kind": "int",
+   "default": "0",
+   "symbol": "aAaYawAuto"
+  },
+  "aa_yaw_offset": {
+   "kind": "int",
+   "default": "0",
+   "symbol": "aAaYawOffset"
+  },
+  "aa_freestanding": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aAaFreestanding_0"
+  },
+  "aa_mouse_override": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aAaMouseOverrid"
+  },
+  "aa_jitter": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aAaJitter_0"
+  },
+  "aa_jitter_override_pitch": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aAaJitterOverri"
+  },
+  "aa_spin": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aAaSpin_0"
+  },
+  "aa_spin_override_pitch": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aAaSpinOverride"
+  },
+  "aa_leg_movement": {
+   "kind": "int",
+   "default": "0",
+   "symbol": "aAaLegMovement"
+  },
+  "aa_remove_breathing": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aAaRemoveBreath"
+  },
+  "aa_cancel_switch": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aAaCancelSwitch"
+  },
+  "aa_yaw_base": {
+   "kind": "int",
+   "default": "1",
+   "symbol": "aAaYawBase"
+  },
+  "aa_jitter_mode": {
+   "kind": "int",
+   "default": "1",
+   "symbol": "aAaJitterMode"
+  },
+  "aa_jitter_range": {
+   "kind": "int",
+   "default": "120",
+   "symbol": "aAaJitterRange"
+  },
+  "aa_spin_speed": {
+   "kind": "int",
+   "default": "16",
+   "symbol": "aAaSpinSpeed"
+  },
+  "sc_quality": {
+   "kind": "int",
+   "default": "100",
+   "symbol": "aScQuality"
+  },
+  "sc_filter_weapon": {
+   "kind": "bool",
+   "default": "1",
+   "symbol": "aScFilterWeapon"
+  },
+  "sc_sort_mode": {
+   "kind": "int",
+   "default": "1",
+   "symbol": "aScSortMode"
+  },
+  "vis_colorize_explosions": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aVisColorizeExp"
+  },
+  "vis_colorize_particles": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aVisColorizePar"
+  },
+  "vis_override_fov_val": {
+   "kind": "int",
+   "default": "90",
+   "symbol": "aVisOverrideFov"
+  },
+  "vis_vm_fov_val": {
+   "kind": "int",
+   "default": "68",
+   "symbol": "aVisVmFovVal"
+  },
+  "vis_scoped_fov_1": {
+   "kind": "int",
+   "default": "90",
+   "symbol": "aVisScopedFov1"
+  },
+  "vis_scoped_fov_2": {
+   "kind": "int",
+   "default": "90",
+   "symbol": "aVisScopedFov2"
+  },
+  "vis_vm_angles": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aVisVmAngles"
+  },
+  "vis_vm_fov": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aVisVmFov"
+  },
+  "vis_vm_position": {
+   "kind": "bool",
+   "default": "0",
+   "symbol": "aVisVmPosition"
+  },
+  "vis_vm_x": {
+   "kind": "int",
+   "default": "0",
+   "symbol": "aVisVmX"
+  },
+  "vis_vm_y": {
+   "kind": "int",
+   "default": "0",
+   "symbol": "aVisVmY"
+  },
+  "vis_vm_z": {
+   "kind": "int",
+   "default": "0",
+   "symbol": "aVisVmZ"
+  },
+  "vis_weather_type": {
+   "kind": "int",
+   "default": "0",
+   "symbol": "aVisWeatherType"
+  },
+  "menu_confirmations": {
+   "kind": "bool",
+   "default": "1",
+   "symbol": "aMenuConfirmati"
+  },
+  "misc_slow_motion_val": {
+   "kind": "int",
+   "default": "50",
+   "symbol": "aMiscSlowMotion"
+  },
+  "vis_free_cam_key_style": {
+   "kind": "int",
+   "default": "1",
+   "symbol": "aVisFreeCamKeyS_0"
+  },
+  "misc_log_miss": {
+   "kind": "bool",
+   "default": "1",
+   "symbol": "aMiscLogMiss"
+  },
+  "plr_wl_color": {
+   "kind": "color",
+   "rgba": [
+    130,
+    null,
+    null,
+    null
+   ]
+  },
+  "plr_prio_color": {
+   "kind": "color",
+   "rgba": [
+    224,
+    null,
+    null,
+    null
+   ]
+  },
+  "quick_peek_assist_colorpicker": {
+   "kind": "color",
+   "rgba": [
+    255,
+    null,
+    null,
+    null
+   ]
+  },
+  "visuals_player_esp_bounding_box_color": {
+   "kind": "color",
+   "rgba": [
+    255,
+    null,
+    null,
+    null
+   ]
+  },
+  "visuals_player_esp_name_color": {
+   "kind": "color",
+   "rgba": [
+    255,
+    null,
+    null,
+    null
+   ]
+  },
+  "vis_enemy_bbox_color": {
+   "kind": "color",
+   "rgba": [
+    255,
+    null,
+    null,
+    null
+   ]
+  },
+  "vis_enemy_name_color": {
+   "kind": "color",
+   "rgba": [
+    255,
+    null,
+    null,
+    null
+   ]
+  },
+  "vis_enemy_skeleton_color": {
+   "kind": "color",
+   "rgba": [
+    255,
+    null,
+    null,
+    null
+   ]
+  },
+  "vis_enemy_weapon_color": {
+   "kind": "color",
+   "rgba": [
+    255,
+    null,
+    null,
+    null
+   ]
+  },
+  "vis_enemy_flags_color1": {
+   "kind": "color",
+   "rgba": [
+    255,
+    null,
+    null,
+    null
+   ]
+  },
+  "vis_enemy_flags_color2": {
+   "kind": "color",
+   "rgba": [
+    100,
+    null,
+    null,
+    null
+   ]
+  },
+  "vis_enemy_flags_color3": {
+   "kind": "color",
+   "rgba": [
+    220,
+    null,
+    null,
+    null
+   ]
+  },
+  "vis_enemy_ammo_color": {
+   "kind": "color",
+   "rgba": [
+    100,
+    null,
+    null,
+    null
+   ]
+  },
+  "vis_enemy_nextshot_color": {
+   "kind": "color",
+   "rgba": [
+    255,
+    null,
+    null,
+    null
+   ]
+  },
+  "vis_enemy_distance_color": {
+   "kind": "color",
+   "rgba": [
+    255,
+    null,
+    null,
+    null
+   ]
+  },
+  "vis_enemy_oof_color": {
+   "kind": "color",
+   "rgba": [
+    255,
+    null,
+    null,
+    null
+   ]
+  },
+  "vis_enemy_visaimbot_color": {
+   "kind": "color",
+   "rgba": [
+    220,
+    null,
+    null,
+    null
+   ]
+  },
+  "vis_enemy_tracers_color": {
+   "kind": "color",
+   "rgba": [
+    160,
+    null,
+    null,
+    null
+   ]
+  },
+  "vis_enemy_model_player_color": {
+   "kind": "color",
+   "rgba": [
+    50,
+    null,
+    null,
+    null
+   ]
+  },
+  "vis_enemy_model_xqz_color": {
+   "kind": "color",
+   "rgba": [
+    100,
+    null,
+    null,
+    null
+   ]
+  },
+  "vis_enemy_glow_color": {
+   "kind": "color",
+   "rgba": [
+    255,
+    null,
+    null,
+    null
+   ]
+  },
+  "vis_enemy_shadow_color": {
+   "kind": "color",
+   "rgba": [
+    255,
+    null,
+    null,
+    null
+   ]
+  },
+  "vis_enemy_shadow_glow_color": {
+   "kind": "color",
+   "rgba": [
+    255,
+    null,
+    null,
+    null
+   ]
+  },
+  "vis_enemy_onshot_color": {
+   "kind": "color",
+   "rgba": [
+    100,
+    null,
+    null,
+    null
+   ]
+  },
+  "vis_enemy_hpbar_color1": {
+   "kind": "color",
+   "rgba": [
+    100,
+    null,
+    null,
+    null
+   ]
+  },
+  "vis_enemy_hpbar_color2": {
+   "kind": "color",
+   "rgba": [
+    255,
+    null,
+    null,
+    null
+   ]
+  },
+  "vis_enemy_hpbar_color3": {
+   "kind": "color",
+   "rgba": [
+    255,
+    null,
+    null,
+    null
+   ]
+  },
+  "vis_team_bbox_color": {
+   "kind": "color",
+   "rgba": [
+    255,
+    null,
+    null,
+    null
+   ]
+  },
+  "vis_team_hpbar_color1": {
+   "kind": "color",
+   "rgba": [
+    100,
+    null,
+    null,
+    null
+   ]
+  },
+  "vis_team_hpbar_color2": {
+   "kind": "color",
+   "rgba": [
+    255,
+    null,
+    null,
+    null
+   ]
+  },
+  "vis_team_hpbar_color3": {
+   "kind": "color",
+   "rgba": [
+    255,
+    null,
+    null,
+    null
+   ]
+  },
+  "vis_team_name_color": {
+   "kind": "color",
+   "rgba": [
+    255,
+    null,
+    null,
+    null
+   ]
+  },
+  "vis_team_flags_color1": {
+   "kind": "color",
+   "rgba": [
+    255,
+    null,
+    null,
+    null
+   ]
+  },
+  "vis_team_flags_color2": {
+   "kind": "color",
+   "rgba": [
+    100,
+    null,
+    null,
+    null
+   ]
+  },
+  "vis_team_flags_color3": {
+   "kind": "color",
+   "rgba": [
+    220,
+    null,
+    null,
+    null
+   ]
+  },
+  "vis_team_skeleton_color": {
+   "kind": "color",
+   "rgba": [
+    50,
+    null,
+    null,
+    null
+   ]
+  },
+  "vis_team_weapon_color": {
+   "kind": "color",
+   "rgba": [
+    255,
+    null,
+    null,
+    null
+   ]
+  },
+  "vis_team_ammo_color": {
+   "kind": "color",
+   "rgba": [
+    100,
+    null,
+    null,
+    null
+   ]
+  },
+  "vis_team_nextshot_color": {
+   "kind": "color",
+   "rgba": [
+    255,
+    null,
+    null,
+    null
+   ]
+  },
+  "vis_team_distance_color": {
+   "kind": "color",
+   "rgba": [
+    255,
+    null,
+    null,
+    null
+   ]
+  },
+  "vis_team_tracers_color": {
+   "kind": "color",
+   "rgba": [
+    255,
+    null,
+    null,
+    null
+   ]
+  },
+  "vis_team_model_player_color": {
+   "kind": "color",
+   "rgba": [
+    0,
+    null,
+    null,
+    null
+   ]
+  },
+  "vis_team_model_xqz_color": {
+   "kind": "color",
+   "rgba": [
+    255,
+    null,
+    null,
+    null
+   ]
+  },
+  "vis_team_glow_color": {
+   "kind": "color",
+   "rgba": [
+    50,
+    null,
+    null,
+    null
+   ]
+  },
+  "vis_local_model_player_color": {
+   "kind": "color",
+   "rgba": [
+    50,
+    null,
+    null,
+    null
+   ]
+  },
+  "vis_local_glow_color": {
+   "kind": "color",
+   "rgba": [
+    100,
+    null,
+    null,
+    null
+   ]
+  },
+  "vis_local_inner_glow_color": {
+   "kind": "color",
+   "rgba": [
+    50,
+    null,
+    null,
+    null
+   ]
+  },
+  "vis_local_weapon_color": {
+   "kind": "color",
+   "rgba": [
+    100,
+    null,
+    null,
+    null
+   ]
+  },
+  "vis_local_gloves_color": {
+   "kind": "color",
+   "rgba": [
+    255,
+    null,
+    null,
+    null
+   ]
+  },
+  "vis_local_arms_color": {
+   "kind": "color",
+   "rgba": [
+    255,
+    null,
+    null,
+    null
+   ]
+  },
+  "visuals_skybox_color": {
+   "kind": "color",
+   "rgba": [
+    255,
+    null,
+    null,
+    null
+   ]
+  },
+  "visuals_skybox_sun_color": {
+   "kind": "color",
+   "rgba": [
+    255,
+    null,
+    null,
+    null
+   ]
+  },
+  "visuals_skybox_clouds_color": {
+   "kind": "color",
+   "rgba": [
+    255,
+    null,
+    null,
+    null
+   ]
+  },
+  "visuals_world_modulation_color": {
+   "kind": "color",
+   "rgba": [
+    255,
+    null,
+    null,
+    null
+   ]
+  },
+  "visuals_sky_color": {
+   "kind": "color",
+   "rgba": [
+    255,
+    null,
+    null,
+    null
+   ]
+  },
+  "visuals_clouds_color": {
+   "kind": "color",
+   "rgba": [
+    255,
+    null,
+    null,
+    null
+   ]
+  },
+  "visuals_sun_color": {
+   "kind": "color",
+   "rgba": [
+    255,
+    null,
+    null,
+    null
+   ]
+  },
+  "visuals_light_color": {
+   "kind": "color",
+   "rgba": [
+    255,
+    null,
+    null,
+    null
+   ]
+  },
+  "visuals_fog_color": {
+   "kind": "color",
+   "rgba": [
+    147,
+    null,
+    null,
+    null
+   ]
+  },
+  "vis_bomb_color": {
+   "kind": "color",
+   "rgba": [
+    150,
+    null,
+    null,
+    null
+   ]
+  },
+  "vis_bomb_panel_color": {
+   "kind": "color",
+   "rgba": [
+    100,
+    null,
+    null,
+    null
+   ]
+  },
+  "visuals_chams_color_vis": {
+   "kind": "color",
+   "rgba": [
+    170,
+    null,
+    null,
+    null
+   ]
+  },
+  "visuals_chams_color_invis": {
+   "kind": "color",
+   "rgba": [
+    83,
+    null,
+    null,
+    null
+   ]
+  }
+ },
+ "pages": {
+  "top": [
+   {
+    "source": "sub_7FF88C819DA0_full.c:2006",
+    "tab": 0,
+    "fn": "sub_7FF88C7B76D0",
+    "kind": "section_tabs",
+    "label": "Weapon type",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aWeaponType, (float *)&v1310, 0x400000, 0.0, 0.0, 0.0, 0.0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2029",
+    "tab": 0,
+    "fn": "sub_7FF88C7D3DB0",
+    "kind": "weapon_combo",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "(unsigned int)aRageWeaponType_0, v1370, v1368, v1366, v1362"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2032",
+    "tab": 0,
+    "fn": "sub_7FF88C7B9C60",
+    "kind": "end_section",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": ""
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2164",
+    "tab": 0,
+    "fn": "sub_7FF88C7B76D0",
+    "kind": "section_tabs",
+    "label": "Other",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aOther, (float *)&v1312, 0, 0.0, 0.0, 0.0, 0.0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2169",
+    "tab": 0,
+    "fn": "sub_7FF88C7CA440",
+    "kind": "group",
+    "label": "Accuracy boost",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aAccuracyBoost, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2182",
+    "tab": 0,
+    "fn": "sub_7FF88C7C0A00",
+    "kind": "combo",
+    "label": "##rage_accboost",
+    "key": "rage_accuracy_boost",
+    "options": [
+     "Off",
+     "Low",
+     "Medium",
+     "High"
+    ],
+    "args": "(int)aRageAccboost, v1387, v1386, 0.0, dword_7FF88CA771C0, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2184",
+    "tab": 0,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Refine shot",
+    "key": "rage_refine_shot",
+    "options": [],
+    "args": "(__int64)aRefineShot, v9, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2187",
+    "tab": 0,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Automatic fire",
+    "key": "rage_auto_fire",
+    "options": [],
+    "args": "(__int64)aAutomaticFire, v10, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2189",
+    "tab": 0,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Aim through walls",
+    "key": "rage_aim_walls",
+    "options": [],
+    "args": "(__int64)aAimThroughWall, v11, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2191",
+    "tab": 0,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Silent aim",
+    "key": "rage_silent_aim",
+    "options": [],
+    "args": "(__int64)aSilentAim, v12, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2194",
+    "tab": 0,
+    "fn": "sub_7FF88C7C8CD0",
+    "kind": "keybind",
+    "label": "##rb_silent_kb",
+    "key": "rage_silent_key",
+    "options": [],
+    "args": "(__int64)aRbSilentKb, v1389, v1388, 0.0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2197",
+    "tab": 0,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Remove recoil",
+    "key": "rage_remove_recoil",
+    "options": [],
+    "args": "(__int64)aRemoveRecoil, v13, 1"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2200",
+    "tab": 0,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Remove spread",
+    "key": "rage_remove_spread",
+    "options": [],
+    "args": "(__int64)aRemoveSpread, v14, 1"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2203",
+    "tab": 0,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Double tap",
+    "key": "rage_double_tap",
+    "options": [],
+    "args": "(__int64)aDoubleTap, v15, 1"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2206",
+    "tab": 0,
+    "fn": "sub_7FF88C7C8CD0",
+    "kind": "keybind",
+    "label": "##rb_doubletap_kb",
+    "key": "rage_doubletap_key",
+    "options": [],
+    "args": "(__int64)aRbDoubletapKb, v1391, v1390, 0.0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2222",
+    "tab": 0,
+    "fn": "sub_7FF88C7C0A00",
+    "kind": "combo",
+    "label": "##rage_dt_mode",
+    "key": "rage_double_tap_mode",
+    "options": [
+     "Aimbot only",
+     "Always"
+    ],
+    "args": "(int)aRageDtMode, v1396, v1395, 0.0, dword_7FF88CA771C0, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2226",
+    "tab": 0,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Extrapolation",
+    "key": "rage_extrapolation",
+    "options": [],
+    "args": "(__int64)aExtrapolation, v17, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2232",
+    "tab": 0,
+    "fn": "sub_7FF88C7CA440",
+    "kind": "group",
+    "label": "Maximum extrapolation",
+    "key": "rage_extrapolation",
+    "options": [],
+    "args": "(__int64)aMaximumExtrapo, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2238",
+    "tab": 0,
+    "fn": "sub_7FF88C7C08D0",
+    "kind": "slider",
+    "label": "##rage_extrapolation_ticks",
+    "key": "rage_extrapolation_ticks",
+    "options": [],
+    "args": "(int)aRageExtrapolat_8, v19, 1, 17, v1397, 0, 1, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2242",
+    "tab": 0,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Quick peek assist",
+    "key": "rage_quick_peek",
+    "options": [],
+    "args": "(__int64)aQuickPeekAssis_1, v20, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2245",
+    "tab": 0,
+    "fn": "sub_7FF88C7C8CD0",
+    "kind": "keybind",
+    "label": "##rb_quickpeek_kb",
+    "key": "rage_quickpeek_key",
+    "options": [],
+    "args": "(__int64)aRbQuickpeekKb, v1399, v1398, 0.0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2247",
+    "tab": 0,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Duck peek assist",
+    "key": "rage_duck_peek",
+    "options": [],
+    "args": "(__int64)aDuckPeekAssist, v21, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2250",
+    "tab": 0,
+    "fn": "sub_7FF88C7C8CD0",
+    "kind": "keybind",
+    "label": "##rb_duckpeek_kb",
+    "key": "rage_duckpeek_key",
+    "options": [],
+    "args": "(__int64)aRbDuckpeekKb, v1401, v1400, 0.0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2253",
+    "tab": 0,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Log missed shots",
+    "key": "rage_log_missed",
+    "options": [],
+    "args": "(__int64)aLogMissedShots, v22, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2258",
+    "tab": 0,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": "rage_log_missed",
+    "options": [],
+    "args": "aMiscLogMissCol_0, v23, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2260",
+    "tab": 0,
+    "fn": "sub_7FF88C7CA440",
+    "kind": "group",
+    "label": "Maximum FOV",
+    "key": "rage_log_missed",
+    "options": [],
+    "args": "(__int64)aMaximumFov, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2262",
+    "tab": 0,
+    "fn": "sub_7FF88C7C08D0",
+    "kind": "slider",
+    "label": "##rage_maxfov",
+    "key": "rage_fov",
+    "options": [],
+    "args": "(int)aRageMaxfov, v24, 0, 180, aD_14, 0, 1, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2264",
+    "tab": 0,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Matchmaking restrictions",
+    "key": "rage_matchmaking_restrictions",
+    "options": [],
+    "args": "(__int64)aMatchmakingRes, v25, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2298",
+    "tab": 0,
+    "fn": "sub_7FF88C7B9C60",
+    "kind": "end_section",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": ""
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2305",
+    "tab": 1,
+    "fn": "sub_7FF88C7B76D0",
+    "kind": "section_tabs",
+    "label": "Anti-aimbot angles",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aAntiAimbotAngl, (float *)&v1316, 0, 0.0, 0.0, 0.0, 0.0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2311",
+    "tab": 1,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Enabled",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aEnabled_16, v27, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2319",
+    "tab": 1,
+    "fn": "sub_7FF88C7C8CD0",
+    "kind": "keybind",
+    "label": "aa_enabled",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aAaEnabled_4, v1411, v1409, 0.0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2322",
+    "tab": 1,
+    "fn": "sub_7FF88C7CA440",
+    "kind": "group",
+    "label": "Pitch",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aPitch, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2339",
+    "tab": 1,
+    "fn": "sub_7FF88C7C0A00",
+    "kind": "combo",
+    "label": "##aa_pitch",
+    "key": null,
+    "options": [
+     "Up",
+     "Down",
+     "Minimal",
+     "Zero"
+    ],
+    "args": "(int)aAaPitch_2, v1417, v1415, 0.0, dword_7FF88CA771C0, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2341",
+    "tab": 1,
+    "fn": "sub_7FF88C7CA440",
+    "kind": "group",
+    "label": "Yaw",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aYaw, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2357",
+    "tab": 1,
+    "fn": "sub_7FF88C7C0A00",
+    "kind": "combo",
+    "label": "##aa_yaw",
+    "key": null,
+    "options": [
+     "Local view",
+     "At targets",
+     "Backwards",
+     "Spin"
+    ],
+    "args": "(int)aAaYaw, v1423, v1421, 0.0, dword_7FF88CA771C0, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2362",
+    "tab": 1,
+    "fn": "sub_7FF88C7C08D0",
+    "kind": "slider",
+    "label": "##aa_yaw_offset",
+    "key": null,
+    "options": [],
+    "args": "(int)aAaYawOffset_2, v28, -180, 180, aD_10, 0, 1, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2364",
+    "tab": 1,
+    "fn": "sub_7FF88C7CA440",
+    "kind": "group",
+    "label": "Yaw auto adjust",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aYawAutoAdjust, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2377",
+    "tab": 1,
+    "fn": "sub_7FF88C7C0A00",
+    "kind": "combo",
+    "label": "##aa_yaw_auto",
+    "key": null,
+    "options": [
+     "Off",
+     "On"
+    ],
+    "args": "(int)aAaYawAuto_2, v1430, v1428, 0.0, dword_7FF88CA771C0, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2382",
+    "tab": 1,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Freestanding",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aFreestanding, v29, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2390",
+    "tab": 1,
+    "fn": "sub_7FF88C7C8CD0",
+    "kind": "keybind",
+    "label": "aa_freestanding",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aAaFreestanding_4, v1435, v1433, 0.0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2396",
+    "tab": 1,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Mouse override",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aMouseOverride, v30, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2398",
+    "tab": 1,
+    "fn": "sub_7FF88C7CA440",
+    "kind": "group",
+    "label": "Manual yaw (left / right)",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aManualYawLeftR, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2405",
+    "tab": 1,
+    "fn": "sub_7FF88C7C8CD0",
+    "kind": "keybind",
+    "label": "Manual yaw (left)",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aManualYawLeft, v1440, v1438, *(float *)&dword_7FF88CAE22F8"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2414",
+    "tab": 1,
+    "fn": "sub_7FF88C7C8CD0",
+    "kind": "keybind",
+    "label": "Manual yaw (right)",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aManualYawRight, v1444, v1442, 0.0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2417",
+    "tab": 1,
+    "fn": "sub_7FF88C7CA440",
+    "kind": "group",
+    "label": "Manual yaw (forward)",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aManualYawForwa, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2424",
+    "tab": 1,
+    "fn": "sub_7FF88C7C8CD0",
+    "kind": "keybind",
+    "label": "Manual yaw (forward)",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aManualYawForwa, v1448, v1446, 0.0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2427",
+    "tab": 1,
+    "fn": "sub_7FF88C7CA440",
+    "kind": "group",
+    "label": "Disablers",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aDisablers, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2447",
+    "tab": 1,
+    "fn": "sub_7FF88C7B9C60",
+    "kind": "end_section",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": ""
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2452",
+    "tab": 1,
+    "fn": "sub_7FF88C7B76D0",
+    "kind": "section_tabs",
+    "label": "Modifiers",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aModifiers, (float *)&v1321, 0, 0.0, 0.0, 0.0, 0.0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2456",
+    "tab": 1,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Jitter",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aJitter, v31, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2464",
+    "tab": 1,
+    "fn": "sub_7FF88C7C8CD0",
+    "kind": "keybind",
+    "label": "aa_jitter",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aAaJitter_2, v1461, v1459, 0.0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2482",
+    "tab": 1,
+    "fn": "sub_7FF88C7C0A00",
+    "kind": "combo",
+    "label": "##aa_jitter_mode",
+    "key": null,
+    "options": [
+     "Center",
+     "Edge",
+     "Random",
+     "Offset"
+    ],
+    "args": "(int)aAaJitterMode_2, v1467, v1465, 0.0, dword_7FF88CA771C0, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2487",
+    "tab": 1,
+    "fn": "sub_7FF88C7C08D0",
+    "kind": "slider",
+    "label": "##aa_jitter_range",
+    "key": null,
+    "options": [],
+    "args": "(int)aAaJitterRange_2, v32, -180, 180, aD_10, 0, 1, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2489",
+    "tab": 1,
+    "fn": "sub_7FF88C7CA440",
+    "kind": "group",
+    "label": "Jitter disablers",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aJitterDisabler, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2510",
+    "tab": 1,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Override pitch on jitter",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aOverridePitchO, v33, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2515",
+    "tab": 1,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Spin",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aSpin, v34, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2523",
+    "tab": 1,
+    "fn": "sub_7FF88C7C8CD0",
+    "kind": "keybind",
+    "label": "aa_spin",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aAaSpin_2, v1480, v1478, 0.0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2526",
+    "tab": 1,
+    "fn": "sub_7FF88C7CA440",
+    "kind": "group",
+    "label": "Spin speed",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aSpinSpeed, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2530",
+    "tab": 1,
+    "fn": "sub_7FF88C7C08D0",
+    "kind": "slider",
+    "label": "##aa_spin_speed",
+    "key": null,
+    "options": [],
+    "args": "(int)aAaSpinSpeed_2, v35, -60, 60, aD_10, 0, 1, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2535",
+    "tab": 1,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Override pitch on spin",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aOverridePitchO_0, v36, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2538",
+    "tab": 1,
+    "fn": "sub_7FF88C7B9C60",
+    "kind": "end_section",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": ""
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2543",
+    "tab": 1,
+    "fn": "sub_7FF88C7B76D0",
+    "kind": "section_tabs",
+    "label": "Other#AA",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aOtherAa, (float *)&v1324, 0, 0.0, 0.0, 0.0, 0.0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2544",
+    "tab": 1,
+    "fn": "sub_7FF88C7CA440",
+    "kind": "group",
+    "label": "Leg movement",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aLegMovement, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2558",
+    "tab": 1,
+    "fn": "sub_7FF88C7C0A00",
+    "kind": "combo",
+    "label": "##aa_leg_movement",
+    "key": null,
+    "options": [
+     "Default",
+     "Always slide",
+     "Never slide"
+    ],
+    "args": "(int)aAaLegMovement_2, v1490, v1488, 0.0, dword_7FF88CA771C0, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2563",
+    "tab": 1,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Remove breathing animation",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aRemoveBreathin, v37, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2568",
+    "tab": 1,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Fast weapon animations",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aFastWeaponAnim, v38, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2571",
+    "tab": 1,
+    "fn": "sub_7FF88C7B9C60",
+    "kind": "end_section",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": ""
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2581",
+    "tab": 2,
+    "fn": "sub_7FF88C7B76D0",
+    "kind": "section_tabs",
+    "label": "Weapon type#Legit",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aWeaponTypeLegi, (float *)&v1326, 8388614, 0.0, 0.0, *(float *)&dword_7FF88CAE2284, 0.0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2632",
+    "tab": 2,
+    "fn": "sub_7FF88C7B9C60",
+    "kind": "end_section",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": ""
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2759",
+    "tab": 3,
+    "fn": "sub_7FF88C7B76D0",
+    "kind": "section_tabs",
+    "label": "Category#Visuals",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aCategoryVisual, (float *)&v1327, 2097158, 0.0, 0.0, *(float *)&v1504, v1503"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2783",
+    "tab": 3,
+    "fn": "sub_7FF88C7B9C60",
+    "kind": "end_section",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": ""
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2902",
+    "tab": 4,
+    "fn": "sub_7FF88C7B76D0",
+    "kind": "section_tabs",
+    "label": "Miscellaneous",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aMiscellaneous, (float *)&v1328, 0, 0.0, 0.0, 0.0, 0.0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2906",
+    "tab": 4,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Prevent AFK kick",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aPreventAfkKick, v52, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2912",
+    "tab": 4,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "New round alert",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aNewRoundAlert, v53, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2935",
+    "tab": 4,
+    "fn": "sub_7FF88C7C0A00",
+    "kind": "combo",
+    "label": "##new_round_alert_mode",
+    "key": null,
+    "options": [
+     "Flash windows",
+     "Focus window"
+    ],
+    "args": "(int)aNewRoundAlertM, v1527, v1525, 0.0, dword_7FF88CA771C0, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2942",
+    "tab": 4,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Unlock loadout",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aUnlockLoadout, v55, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2947",
+    "tab": 4,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Disable profanity filter",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aDisableProfani, v56, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2952",
+    "tab": 4,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Panorama UI extensions",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aPanoramaUiExte, v57, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2958",
+    "tab": 4,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Straight throw",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aStraightThrow, v58, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2963",
+    "tab": 4,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Knifebot",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aKnifebot, v59, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2971",
+    "tab": 4,
+    "fn": "sub_7FF88C7C8CD0",
+    "kind": "keybind",
+    "label": "knifebot_key",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aKnifebotKey, v1536, v1534, 0.0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:2995",
+    "tab": 4,
+    "fn": "sub_7FF88C7C0A00",
+    "kind": "combo",
+    "label": "##knifebot_mode",
+    "key": null,
+    "options": [
+     "Swing",
+     "Full stab"
+    ],
+    "args": "(int)aKnifebotMode, v1543, v1541, 0.0, dword_7FF88CA771C0, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3000",
+    "tab": 4,
+    "fn": "sub_7FF88C7C08D0",
+    "kind": "slider",
+    "label": "###knifebot_fov",
+    "key": null,
+    "options": [],
+    "args": "(int)aKnifebotFov, v61, 0, 180, aD_14, 0, 1, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3007",
+    "tab": 4,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Zeusbot",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aZeusbot, v62, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3015",
+    "tab": 4,
+    "fn": "sub_7FF88C7C8CD0",
+    "kind": "keybind",
+    "label": "zeusbot_key",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aZeusbotKey, v1549, v1547, 0.0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3030",
+    "tab": 4,
+    "fn": "sub_7FF88C7C08D0",
+    "kind": "slider",
+    "label": "###zeusbot_fov",
+    "key": null,
+    "options": [],
+    "args": "(int)aZeusbotFov, v64, 0, 180, aD_14, 0, 1, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3035",
+    "tab": 4,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Drop after",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aDropAfter, v65, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3043",
+    "tab": 4,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Blockbot",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aBlockbot, v66, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3051",
+    "tab": 4,
+    "fn": "sub_7FF88C7C8CD0",
+    "kind": "keybind",
+    "label": "blockbot_key",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aBlockbotKey, v1557, v1555, 0.0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3058",
+    "tab": 4,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Automatic weapons",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aAutomaticWeapo, v67, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3071",
+    "tab": 4,
+    "fn": "sub_7FF88C7C08D0",
+    "kind": "slider",
+    "label": "###autowep_delay",
+    "key": null,
+    "options": [],
+    "args": "(int)aAutowepDelay, v69, 0, 500, aDms, 0, 1, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3078",
+    "tab": 4,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Quick switch",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aQuickSwitch, v70, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3083",
+    "tab": 4,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Quick plant",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aQuickPlant, v71, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3088",
+    "tab": 4,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Last second objective",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aLastSecondObje, v72, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3097",
+    "tab": 4,
+    "fn": "sub_7FF88C7C8CD0",
+    "kind": "keybind",
+    "label": "last_sec_obj_key",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aLastSecObjKey, v1567, v1565, 0.0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3103",
+    "tab": 4,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Super toss",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aSuperToss, v73, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3108",
+    "tab": 4,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Automatic grenade release",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aAutomaticGrena, v74, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3116",
+    "tab": 4,
+    "fn": "sub_7FF88C7C8CD0",
+    "kind": "keybind",
+    "label": "autogrenade_key",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aAutogrenadeKey, v1573, v1571, 0.0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3130",
+    "tab": 4,
+    "fn": "sub_7FF88C7C08D0",
+    "kind": "slider",
+    "label": "###grenade_release_dmg",
+    "key": null,
+    "options": [],
+    "args": "(int)aGrenadeRelease, v76, 1, 99, aDhp, 0, 1, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3137",
+    "tab": 4,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Switch knife viewmodel side",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aSwitchKnifeVie, v77, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3142",
+    "tab": 4,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Hit sound",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aHitSound, v78, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3166",
+    "tab": 4,
+    "fn": "sub_7FF88C7C0A00",
+    "kind": "combo",
+    "label": "##hit_sound_type",
+    "key": null,
+    "options": [
+     "Default",
+     "Skeet",
+     "Ding",
+     "ESX"
+    ],
+    "args": "(int)aHitSoundType, v1584, v1582, 0.0, dword_7FF88CA771C0, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3171",
+    "tab": 4,
+    "fn": "sub_7FF88C7C08D0",
+    "kind": "slider",
+    "label": "###hit_sound_vol",
+    "key": null,
+    "options": [],
+    "args": "(int)aHitSoundVol, v80, 0, 100, aD_11, 0, 1, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3178",
+    "tab": 4,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Headshot sound",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aHeadshotSound, v81, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3202",
+    "tab": 4,
+    "fn": "sub_7FF88C7C0A00",
+    "kind": "combo",
+    "label": "##hs_sound_type",
+    "key": null,
+    "options": [
+     "Default",
+     "Skeet",
+     "Ding",
+     "ESX"
+    ],
+    "args": "(int)aHsSoundType, v1593, v1591, 0.0, dword_7FF88CA771C0, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3207",
+    "tab": 4,
+    "fn": "sub_7FF88C7C08D0",
+    "kind": "slider",
+    "label": "###hs_sound_vol",
+    "key": null,
+    "options": [],
+    "args": "(int)aHsSoundVol, v83, 0, 100, aD_11, 0, 1, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3214",
+    "tab": 4,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Kill sound",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aKillSound, v84, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3238",
+    "tab": 4,
+    "fn": "sub_7FF88C7C0A00",
+    "kind": "combo",
+    "label": "##kill_sound_type",
+    "key": null,
+    "options": [
+     "Default",
+     "Skeet",
+     "Ding",
+     "ESX"
+    ],
+    "args": "(int)aKillSoundType, v1602, v1600, 0.0, dword_7FF88CA771C0, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3243",
+    "tab": 4,
+    "fn": "sub_7FF88C7C08D0",
+    "kind": "slider",
+    "label": "###kill_sound_vol",
+    "key": null,
+    "options": [],
+    "args": "(int)aKillSoundVol, v86, 0, 100, aD_11, 0, 1, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3250",
+    "tab": 4,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Auto buy",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aAutoBuy, v87, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3274",
+    "tab": 4,
+    "fn": "sub_7FF88C7C0A00",
+    "kind": "combo",
+    "label": "##autobuy_primary",
+    "key": null,
+    "options": [
+     "AWP",
+     "AK-47 / M4A4",
+     "AK-47 / M4A1-S",
+     "SG 553 / AUG"
+    ],
+    "args": "(int)aAutobuyPrimary, v1611, v1609, 0.0, dword_7FF88CA771C0, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3289",
+    "tab": 4,
+    "fn": "sub_7FF88C7C0A00",
+    "kind": "combo",
+    "label": "##autobuy_secondary",
+    "key": null,
+    "options": [
+     "R8 Revolver",
+     "Desert Eagle",
+     "USP-S / Glock-18"
+    ],
+    "args": "(int)aAutobuySeconda, v1617, v1615, 0.0, dword_7FF88CA771C0, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3316",
+    "tab": 4,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Clan tag spammer",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aClanTagSpammer, v89, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3322",
+    "tab": 4,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Log damage dealt",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aLogDamageDealt, v90, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3327",
+    "tab": 4,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aLogDamCol, v91, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3332",
+    "tab": 4,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Log damage taken",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aLogDamageTaken, v92, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3337",
+    "tab": 4,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aLogDamTakenCol, v93, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3342",
+    "tab": 4,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Log misses",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aLogMisses, v94, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3347",
+    "tab": 4,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aLogMissCol, v95, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3353",
+    "tab": 4,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Log weapon purchases",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aLogWeaponPurch, v96, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3358",
+    "tab": 4,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Log votes",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aLogVotes, v97, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3363",
+    "tab": 4,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Draw logs",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aDrawLogs, v98, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3367",
+    "tab": 4,
+    "fn": "sub_7FF88C7B9C60",
+    "kind": "end_section",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": ""
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3372",
+    "tab": 4,
+    "fn": "sub_7FF88C7B76D0",
+    "kind": "section_tabs",
+    "label": "Movement",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aMovement, (float *)&v1337, 0, 0.0, 0.0, 0.0, 0.0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3376",
+    "tab": 4,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Bunny hop",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aBunnyHop, v99, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3381",
+    "tab": 4,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Air strafe",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aAirStrafe, v100, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3389",
+    "tab": 4,
+    "fn": "sub_7FF88C7C8CD0",
+    "kind": "keybind",
+    "label": "airstrafe_key",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aAirstrafeKey, v1641, v1639, 0.0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3413",
+    "tab": 4,
+    "fn": "sub_7FF88C7C0A00",
+    "kind": "combo",
+    "label": "##strafermode",
+    "key": null,
+    "options": [
+     "Viewangles",
+     "Movement keys"
+    ],
+    "args": "(int)aStrafermode, v1648, v1646, 0.0, dword_7FF88CA771C0, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3420",
+    "tab": 4,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Avoid collisions",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aAvoidCollision, v102, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3428",
+    "tab": 4,
+    "fn": "sub_7FF88C7C8CD0",
+    "kind": "keybind",
+    "label": "avoidcol_key",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aAvoidcolKey, v1653, v1651, 0.0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3434",
+    "tab": 4,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Sub-tick air strafe",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aSubTickAirStra, v103, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3440",
+    "tab": 4,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Jump bug",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aJumpBug, v104, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3448",
+    "tab": 4,
+    "fn": "sub_7FF88C7C8CD0",
+    "kind": "keybind",
+    "label": "jumpbug_key",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aJumpbugKey, v1659, v1657, 0.0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3455",
+    "tab": 4,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "No fall damage",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aNoFallDamage, v105, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3460",
+    "tab": 4,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "No land inaccuracy",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aNoLandInaccura, v106, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3466",
+    "tab": 4,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Crouch in air",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aCrouchInAir, v107, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3474",
+    "tab": 4,
+    "fn": "sub_7FF88C7C8CD0",
+    "kind": "keybind",
+    "label": "crouchair_key",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aCrouchairKey, v1666, v1664, 0.0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3481",
+    "tab": 4,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Air duck",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aAirDuck, v108, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3486",
+    "tab": 4,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Ramp boost",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aRampBoost, v109, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3494",
+    "tab": 4,
+    "fn": "sub_7FF88C7C8CD0",
+    "kind": "keybind",
+    "label": "rampboost_key",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aRampboostKey, v1672, v1670, 0.0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3500",
+    "tab": 4,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Jump at edge",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aJumpAtEdge, v110, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3508",
+    "tab": 4,
+    "fn": "sub_7FF88C7C8CD0",
+    "kind": "keybind",
+    "label": "edgejump_key",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aEdgejumpKey, v1677, v1675, 0.0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3515",
+    "tab": 4,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Stop at edge",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aStopAtEdge, v111, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3523",
+    "tab": 4,
+    "fn": "sub_7FF88C7C8CD0",
+    "kind": "keybind",
+    "label": "stopedge_key",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aStopedgeKey, v1682, v1680, 0.0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3533",
+    "tab": 4,
+    "fn": "sub_7FF88C7C8CD0",
+    "kind": "keybind",
+    "label": "stopedge_key",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aStopedgeKey, v1686, v1684, 0.0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3539",
+    "tab": 4,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Easy strafe",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aEasyStrafe, v112, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3545",
+    "tab": 4,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Fast walk",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aFastWalk, v113, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3551",
+    "tab": 4,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Slow walk",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aSlowWalk, v114, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3559",
+    "tab": 4,
+    "fn": "sub_7FF88C7C8CD0",
+    "kind": "keybind",
+    "label": "slowwalk_key",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aSlowwalkKey, v1693, v1691, 0.0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3582",
+    "tab": 4,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Fast ladder",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aFastLadder, v119, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3587",
+    "tab": 4,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Standalone quick stop",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aStandaloneQuic, v120, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3593",
+    "tab": 4,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Slow motion",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aSlowMotion, v121, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3602",
+    "tab": 4,
+    "fn": "sub_7FF88C7C8CD0",
+    "kind": "keybind",
+    "label": "slowmotion_key",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aSlowmotionKey, v1702, v1700, 0.0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3616",
+    "tab": 4,
+    "fn": "sub_7FF88C7C08D0",
+    "kind": "slider",
+    "label": "###slow_motion_val",
+    "key": null,
+    "options": [],
+    "args": "(int)aSlowMotionVal, v123, 1, 200, aD_11, 0, 1, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3621",
+    "tab": 4,
+    "fn": "sub_7FF88C7B9C60",
+    "kind": "end_section",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": ""
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3626",
+    "tab": 4,
+    "fn": "sub_7FF88C7B76D0",
+    "kind": "section_tabs",
+    "label": "Matchmaking",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aMatchmaking, (float *)&v1339, 0, 0.0, 0.0, 0.0, 0.0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3630",
+    "tab": 4,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Auto-accept matchmaking",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aAutoAcceptMatc, v124, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3652",
+    "tab": 4,
+    "fn": "sub_7FF88C7C0A00",
+    "kind": "combo",
+    "label": "##mm_accept_mode",
+    "key": null,
+    "options": [
+     "Instant",
+     "Delayed"
+    ],
+    "args": "(int)aMmAcceptMode, v1714, v1712, 0.0, dword_7FF88CA771C0, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3659",
+    "tab": 4,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Override matchmaking region",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aOverrideMatchm, v126, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3686",
+    "tab": 4,
+    "fn": "sub_7FF88C7C0A00",
+    "kind": "combo",
+    "label": "##mm_region",
+    "key": null,
+    "options": [
+     "EU West",
+     "EU North",
+     "Asia",
+     "Australia"
+    ],
+    "args": "(int)aMmRegion, v1722, v1720, 0.0, dword_7FF88CA771C0, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3693",
+    "tab": 4,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Reveal matchmaking ranks",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aRevealMatchmak, v128, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3696",
+    "tab": 4,
+    "fn": "sub_7FF88C7B9C60",
+    "kind": "end_section",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": ""
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3705",
+    "tab": 5,
+    "fn": "sub_7FF88C7B76D0",
+    "kind": "section_tabs",
+    "label": "Model customization",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aModelCustomiza, (float *)&v1342, 0, 0.0, 0.0, 0.0, 0.0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3707",
+    "tab": 5,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Player model",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aPlayerModel, (unsigned __int8 *)(v130 + 396), 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3720",
+    "tab": 5,
+    "fn": "sub_7FF88C7CA440",
+    "kind": "group",
+    "label": "Loading item schema...",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aLoadingItemSch, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3930",
+    "tab": 5,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Gloves",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aGloves, (unsigned __int8 *)(v144 + 376), 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3939",
+    "tab": 5,
+    "fn": "sub_7FF88C7CA440",
+    "kind": "group",
+    "label": "Loading item schema...",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aLoadingItemSch, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:3980",
+    "tab": 5,
+    "fn": "sub_7FF88C7C0A00",
+    "kind": "combo",
+    "label": "##glove_sel",
+    "key": null,
+    "options": [],
+    "args": "(int)aGloveSel, v601, v1760, 0.0, dword_7FF88CA771C0, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:4006",
+    "tab": 5,
+    "fn": "sub_7FF88C7C0A00",
+    "kind": "combo",
+    "label": "##glove_paint",
+    "key": null,
+    "options": [],
+    "args": "(int)aGlovePaint, v1767, v1766, 0.0, dword_7FF88CA771C0, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:4012",
+    "tab": 5,
+    "fn": "sub_7FF88C7CA440",
+    "kind": "group",
+    "label": "Quality",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aQuality_1, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:4013",
+    "tab": 5,
+    "fn": "sub_7FF88C7C08D0",
+    "kind": "slider",
+    "label": "##glove_quality",
+    "key": null,
+    "options": [],
+    "args": "(int)aGloveQuality, (int)&v605, 0, 100, aD_11, 0, 1, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:4020",
+    "tab": 5,
+    "fn": "sub_7FF88C7CA440",
+    "kind": "group",
+    "label": "Seed",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aSeed_5, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:4022",
+    "tab": 5,
+    "fn": "sub_7FF88C7C08D0",
+    "kind": "slider",
+    "label": "##glove_seed",
+    "key": null,
+    "options": [],
+    "args": "(int)aGloveSeed, v156 + 392, 0, 1000, aD_9, 0, 1, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:4028",
+    "tab": 5,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Knife",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aKnife_16, v157, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:4037",
+    "tab": 5,
+    "fn": "sub_7FF88C7CA440",
+    "kind": "group",
+    "label": "Loading item schema...",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aLoadingItemSch, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:4046",
+    "tab": 5,
+    "fn": "sub_7FF88C7C0A00",
+    "kind": "combo",
+    "label": "##knife_sel",
+    "key": null,
+    "options": [],
+    "args": "(int)aKnifeSel, v1771, v1770, 0.0, dword_7FF88CA771C0, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:4051",
+    "tab": 5,
+    "fn": "sub_7FF88C7B9C60",
+    "kind": "end_section",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": ""
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:4056",
+    "tab": 5,
+    "fn": "sub_7FF88C7B76D0",
+    "kind": "section_tabs",
+    "label": "Settings##skins",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aSettingsSkins, (float *)&v1343, 0, 0.0, 0.0, 0.0, 0.0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:4060",
+    "tab": 5,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Apply skins to picked up weapons",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aApplySkinsToPi, v161, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:4062",
+    "tab": 5,
+    "fn": "sub_7FF88C7CA440",
+    "kind": "group",
+    "label": "Shared skin changer",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aSharedSkinChan, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:4075",
+    "tab": 5,
+    "fn": "sub_7FF88C7C0A00",
+    "kind": "combo",
+    "label": "##sc_shared",
+    "key": null,
+    "options": [
+     "Off",
+     "On"
+    ],
+    "args": "(int)aScShared_0, v1780, v1778, 0.0, dword_7FF88CA771C0, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:4078",
+    "tab": 5,
+    "fn": "sub_7FF88C7B9C60",
+    "kind": "end_section",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": ""
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:4083",
+    "tab": 5,
+    "fn": "sub_7FF88C7B76D0",
+    "kind": "section_tabs",
+    "label": "Weapon skin",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aWeaponSkin, (float *)&v1345, 0x20000000, 0.0, 0.0, 0.0, 0.0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:4179",
+    "tab": 5,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Enabled",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aEnabled_16, (unsigned __int8 *)(v174 + 408), 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:4241",
+    "tab": 5,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "(__int64)&unk_7FF88CADDA38, v633, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:4245",
+    "tab": 5,
+    "fn": "sub_7FF88C7C08D0",
+    "kind": "slider",
+    "label": "##sc_st_kills",
+    "key": null,
+    "options": [],
+    "args": "(int)aScStKills, v634, 0, 999999, aDKills, 0, 1, 0, v614"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:4256",
+    "tab": 5,
+    "fn": "sub_7FF88C7CA440",
+    "kind": "group",
+    "label": "Quality",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aQuality_1, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:4260",
+    "tab": 5,
+    "fn": "sub_7FF88C7C08D0",
+    "kind": "slider",
+    "label": "##sc_quality",
+    "key": null,
+    "options": [],
+    "args": "(int)aScQuality_1, v178, 0, 100, aD_11, 0, 1, 0x10000000, v614"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:4271",
+    "tab": 5,
+    "fn": "sub_7FF88C7CA440",
+    "kind": "group",
+    "label": "Seed",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aSeed_5, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:4272",
+    "tab": 5,
+    "fn": "sub_7FF88C7C08D0",
+    "kind": "slider",
+    "label": "##sc_seed",
+    "key": null,
+    "options": [],
+    "args": "(int)aScSeed, v631, 0, 1000, aD_9, 0, 1, 0x10000000, v614"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:4284",
+    "tab": 5,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Override skin colors",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aOverrideSkinCo, v639, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:4288",
+    "tab": 5,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aScCp1, v640, 0, v642"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:4289",
+    "tab": 5,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aScCp2, v640 + 16, 0, v642 - 20"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:4290",
+    "tab": 5,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aScCp3, v640 + 32, 0, v642 - 40"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:4291",
+    "tab": 5,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aScCp4, v640 + 48, 0, v642 - 60"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:4301",
+    "tab": 5,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Apply to both teams",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aApplyToBothTea, v181, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:4442",
+    "tab": 5,
+    "fn": "sub_7FF88C7CA440",
+    "kind": "group",
+    "label": "Keychain",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aKeychain, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:4487",
+    "tab": 5,
+    "fn": "sub_7FF88C7CA440",
+    "kind": "group",
+    "label": "Stickers",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aStickers, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:4518",
+    "tab": 5,
+    "fn": "sub_7FF88C7CA440",
+    "kind": "group",
+    "label": "Loading item schema...",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aLoadingItemSch, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:4523",
+    "tab": 5,
+    "fn": "sub_7FF88C7B9C60",
+    "kind": "end_section",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": ""
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:4556",
+    "tab": 6,
+    "fn": "sub_7FF88C7B76D0",
+    "kind": "section_tabs",
+    "label": "Players##pl_tab_left",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aPlayersPlTabLe, (float *)&v1346, 1, 0.0, 0.0, 0.0, 0.0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:4824",
+    "tab": 6,
+    "fn": "sub_7FF88C7B9C60",
+    "kind": "end_section",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": ""
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:4878",
+    "tab": 6,
+    "fn": "sub_7FF88C7B76D0",
+    "kind": "section_tabs",
+    "label": "Information##pl_tab",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aInformationPlT, (float *)&v1347, 1, 0.0, 0.0, *(float *)&dword_7FF88CA771AC, 0.0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:5048",
+    "tab": 6,
+    "fn": "sub_7FF88C7B9C60",
+    "kind": "end_section",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": ""
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:5061",
+    "tab": 6,
+    "fn": "sub_7FF88C7CA440",
+    "kind": "group",
+    "label": "Override player name",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aOverridePlayer, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:5084",
+    "tab": 6,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Add to whitelist",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aAddToWhitelist, v778, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:5088",
+    "tab": 6,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aPlrWlColor_4, v216, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:5090",
+    "tab": 6,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "High priority",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aHighPriority, &v778[1], 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:5094",
+    "tab": 6,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aPlrPrioColor_4, v217, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:5096",
+    "tab": 6,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Disable visuals",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aDisableVisuals, &v778[2], 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:5101",
+    "tab": 6,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Disable model rendering",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aDisableModelRe, &v778[4], 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:5102",
+    "tab": 6,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Prefer body aim",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aPreferBodyAim, &v778[3], 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:5103",
+    "tab": 6,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Override hitbox selection",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aOverrideHitbox, &v778[5], 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:5155",
+    "tab": 6,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Disable force remove spread",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aDisableForceRe, v219, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:5158",
+    "tab": 6,
+    "fn": "sub_7FF88C7B9C60",
+    "kind": "end_section",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": ""
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:5163",
+    "tab": 6,
+    "fn": "sub_7FF88C7B76D0",
+    "kind": "section_tabs",
+    "label": "Actions##pl_tab",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aActionsPlTab, (float *)&v1350, 1, 0.0, *(float *)&dword_7FF88CA771B8, 0.0, 0.0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:5176",
+    "tab": 6,
+    "fn": "sub_7FF88C7B9C60",
+    "kind": "end_section",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": ""
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:5183",
+    "tab": 7,
+    "fn": "sub_7FF88C7B76D0",
+    "kind": "section_tabs",
+    "label": "Presets",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aPresets, (float *)&v1351, 1, 0.0, 0.0, 0.0, 0.0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:5301",
+    "tab": 7,
+    "fn": "sub_7FF88C7B9C60",
+    "kind": "end_section",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": ""
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:5306",
+    "tab": 7,
+    "fn": "sub_7FF88C7B76D0",
+    "kind": "section_tabs",
+    "label": "Settings##cfg",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aSettingsCfg, (float *)&v1352, 0, 0.0, 0.0, 0.0, 0.0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:5307",
+    "tab": 7,
+    "fn": "sub_7FF88C7CA440",
+    "kind": "group",
+    "label": "Menu key",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aMenuKey_1, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:5314",
+    "tab": 7,
+    "fn": "sub_7FF88C7C8CD0",
+    "kind": "keybind",
+    "label": "misc_menu_key",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aMiscMenuKey, v1940, v1938, 0.0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:5317",
+    "tab": 7,
+    "fn": "sub_7FF88C7CA440",
+    "kind": "group",
+    "label": "Menu color",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aMenuColor, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:5318",
+    "tab": 7,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aMenucolor_3, **a1 + 504, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:5327",
+    "tab": 7,
+    "fn": "sub_7FF88C7C08D0",
+    "kind": "slider",
+    "label": "Menu animation speed",
+    "key": null,
+    "options": [],
+    "args": "(int)aMenuAnimationS, (int)&v806, 0, 160, v1942, 0, 1, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:5337",
+    "tab": 7,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Menu confirmations",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aMenuConfirmati_1, v238, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:5339",
+    "tab": 7,
+    "fn": "sub_7FF88C7CA440",
+    "kind": "group",
+    "label": "DPI scale",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aDpiScale, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:5354",
+    "tab": 7,
+    "fn": "sub_7FF88C7C0A00",
+    "kind": "combo",
+    "label": "##menu_dpi",
+    "key": null,
+    "options": [
+     "150%",
+     "175%",
+     "200%",
+     "250%"
+    ],
+    "args": "(int)aMenuDpi, v1949, v1947, 0.0, dword_7FF88CA771C0, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:5355",
+    "tab": 7,
+    "fn": "sub_7FF88C7CA440",
+    "kind": "group",
+    "label": "Anti-untrusted",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aAntiUntrusted_0, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:5369",
+    "tab": 7,
+    "fn": "sub_7FF88C7C0A00",
+    "kind": "combo",
+    "label": "##anti_untrusted",
+    "key": null,
+    "options": [
+     "Automatic",
+     "On",
+     "Off"
+    ],
+    "args": "(int)aAntiUntrusted_1, v1955, v1953, 0.0, dword_7FF88CA771C0, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:5374",
+    "tab": 7,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Streamer mode",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aStreamerMode_6, v239, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:5384",
+    "tab": 7,
+    "fn": "sub_7FF88C7B9C60",
+    "kind": "end_section",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": ""
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:5439",
+    "tab": 8,
+    "fn": "sub_7FF88C7B76D0",
+    "kind": "section_tabs",
+    "label": "Lua scripts##lua_tab",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aLuaScriptsLuaT, (float *)&v1355, 0, 0.0, 0.0, 0.0, 0.0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:5442",
+    "tab": 8,
+    "fn": "sub_7FF88C7CA440",
+    "kind": "group",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "v243, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:5445",
+    "tab": 8,
+    "fn": "sub_7FF88C7CA440",
+    "kind": "group",
+    "label": "no .lua files found",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aNoLuaFilesFoun, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:5552",
+    "tab": 8,
+    "fn": "sub_7FF88C7CA440",
+    "kind": "group",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "v246, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:5557",
+    "tab": 8,
+    "fn": "sub_7FF88C7B9C60",
+    "kind": "end_section",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": ""
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:5562",
+    "tab": 8,
+    "fn": "sub_7FF88C7B76D0",
+    "kind": "section_tabs",
+    "label": "Other##lua_tab",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aOtherLuaTab, (float *)&v1356, 0, 0.0, 0.0, 0.0, 0.0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:5586",
+    "tab": 8,
+    "fn": "sub_7FF88C7B9C60",
+    "kind": "end_section",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": ""
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:5591",
+    "tab": 8,
+    "fn": "sub_7FF88C7B76D0",
+    "kind": "section_tabs",
+    "label": "Elements##lua_tab",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aElementsLuaTab, (float *)&v1357, 0, 0.0, 0.0, 0.0, 0.0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:5641",
+    "tab": 8,
+    "fn": "sub_7FF88C7CA440",
+    "kind": "group",
+    "label": "this script registered no elements",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aThisScriptRegi, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:5645",
+    "tab": 8,
+    "fn": "sub_7FF88C7CA440",
+    "kind": "group",
+    "label": "load a script on the left to see its elements",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aLoadAScriptOnT, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:5650",
+    "tab": 8,
+    "fn": "sub_7FF88C7CA440",
+    "kind": "group",
+    "label": "no Lua runtime - scripting disabled",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aNoLuaRuntimeSc, 0"
+   },
+   {
+    "source": "sub_7FF88C819DA0_full.c:5652",
+    "tab": 8,
+    "fn": "sub_7FF88C7B9C60",
+    "kind": "end_section",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": ""
+   }
+  ],
+  "legit": [
+   {
+    "source": "sub_7FF88C82D3B0.c:353",
+    "tab": 2,
+    "fn": "sub_7FF88C7B76D0",
+    "kind": "section_tabs",
+    "label": "Aimbot#Legit",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aAimbotLegit, (float *)&v156, 0, a3, *(float *)&dword_7FF88CAE22F4, 0.0, 0.0"
+   },
+   {
+    "source": "sub_7FF88C82D3B0.c:359",
+    "tab": 2,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Enabled",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aEnabled_16, v6, 0"
+   },
+   {
+    "source": "sub_7FF88C82D3B0.c:373",
+    "tab": 2,
+    "fn": "sub_7FF88C7C8CD0",
+    "kind": "keybind",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "v177, v175, v172, 0.0"
+   },
+   {
+    "source": "sub_7FF88C82D3B0.c:392",
+    "tab": 2,
+    "fn": "sub_7FF88C7C0A00",
+    "kind": "combo",
+    "label": null,
+    "key": null,
+    "options": [
+     "Head",
+     "Head, Chest, Stomach"
+    ],
+    "args": "v186, v184, v181, 0.0, dword_7FF88CA771C0, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82D3B0.c:431",
+    "tab": 2,
+    "fn": "sub_7FF88C7C08D0",
+    "kind": "slider",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "v206, v204, 0, 100, aD_11, 0, 1, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82D3B0.c:440",
+    "tab": 2,
+    "fn": "sub_7FF88C7C08D0",
+    "kind": "slider",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "v211, v209, 0, 300, aDms, 0, 1, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82D3B0.c:457",
+    "tab": 2,
+    "fn": "sub_7FF88C7C08D0",
+    "kind": "slider",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "v219, v217, 0, 200, v214, 0, 1, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82D3B0.c:460",
+    "tab": 2,
+    "fn": "sub_7FF88C7CA440",
+    "kind": "group",
+    "label": "Recoil compensation",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aRecoilCompensa, 0"
+   },
+   {
+    "source": "sub_7FF88C82D3B0.c:468",
+    "tab": 2,
+    "fn": "sub_7FF88C7C08D0",
+    "kind": "slider",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "v224, v222, 0, 100, aD_11, 0, 1, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82D3B0.c:477",
+    "tab": 2,
+    "fn": "sub_7FF88C7C08D0",
+    "kind": "slider",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "v229, v227, 0, 100, aD_11, 0, 1, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82D3B0.c:484",
+    "tab": 2,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Quick stop",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aQuickStop, v26, 0"
+   },
+   {
+    "source": "sub_7FF88C82D3B0.c:504",
+    "tab": 2,
+    "fn": "sub_7FF88C7C0A00",
+    "kind": "combo",
+    "label": null,
+    "key": null,
+    "options": [
+     "In air",
+     "Crouching",
+     "Moving"
+    ],
+    "args": "v240, v238, v235, 0.0, dword_7FF88CA771C0, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82D3B0.c:513",
+    "tab": 2,
+    "fn": "sub_7FF88C7C08D0",
+    "kind": "slider",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "v245, v243, 0, 1000, aDms, 0, 1, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82D3B0.c:516",
+    "tab": 2,
+    "fn": "sub_7FF88C7B9C60",
+    "kind": "end_section",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": ""
+   },
+   {
+    "source": "sub_7FF88C82D3B0.c:534",
+    "tab": 2,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Enabled",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aEnabled_16, v30, 0"
+   },
+   {
+    "source": "sub_7FF88C82D3B0.c:548",
+    "tab": 2,
+    "fn": "sub_7FF88C7C8CD0",
+    "kind": "keybind",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "v257, v255, v252, 0.0"
+   },
+   {
+    "source": "sub_7FF88C82D3B0.c:708",
+    "tab": 2,
+    "fn": "sub_7FF88C7C08D0",
+    "kind": "slider",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "v301, v299, 0, 100, aD_11, 0, 1, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82D3B0.c:717",
+    "tab": 2,
+    "fn": "sub_7FF88C7C08D0",
+    "kind": "slider",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "v306, v304, 1, 100, aD_9, 0, 1, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82D3B0.c:726",
+    "tab": 2,
+    "fn": "sub_7FF88C7C08D0",
+    "kind": "slider",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "v311, v309, 0, 400, aDms, 0, 1, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82D3B0.c:735",
+    "tab": 2,
+    "fn": "sub_7FF88C7C08D0",
+    "kind": "slider",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "v316, v314, 0, 200, aDms, 0, 1, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82D3B0.c:742",
+    "tab": 2,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Burst fire",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aBurstFire, v44, 0"
+   },
+   {
+    "source": "sub_7FF88C82D3B0.c:762",
+    "tab": 2,
+    "fn": "sub_7FF88C7C0A00",
+    "kind": "combo",
+    "label": null,
+    "key": null,
+    "options": [
+     "In air",
+     "Crouching",
+     "Moving"
+    ],
+    "args": "v327, v325, v322, 0.0, dword_7FF88CA771C0, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82D3B0.c:765",
+    "tab": 2,
+    "fn": "sub_7FF88C7B9C60",
+    "kind": "end_section",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": ""
+   },
+   {
+    "source": "sub_7FF88C82D3B0.c:770",
+    "tab": 2,
+    "fn": "sub_7FF88C7B76D0",
+    "kind": "section_tabs",
+    "label": "Other#Legit",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aOtherLegit, (float *)&v162, 0, a3, *(float *)&dword_7FF88CAE22F8, 0.0, 0.0"
+   },
+   {
+    "source": "sub_7FF88C82D3B0.c:788",
+    "tab": 2,
+    "fn": "sub_7FF88C7C0A00",
+    "kind": "combo",
+    "label": null,
+    "key": null,
+    "options": [
+     "Low",
+     "Medium",
+     "High",
+     "Maximum"
+    ],
+    "args": "v337, v335, v333, 0.0, dword_7FF88CA771C0, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82D3B0.c:793",
+    "tab": 2,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": "Standalone recoil compensation",
+    "key": null,
+    "options": [],
+    "args": "(__int64)aStandaloneReco, v46, 0"
+   }
+  ],
+  "visuals": [
+   {
+    "source": "sub_7FF88C82FB30.c:1384",
+    "tab": 0,
+    "fn": "sub_7FF88C7B76D0",
+    "kind": "section_tabs",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "(unsigned int)aEnemyEsp, (unsigned int)&v893, 0, v5, dword_7FF88CAE22F4, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:1388",
+    "tab": 0,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aEnabled_16, v6, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:1396",
+    "tab": 0,
+    "fn": "sub_7FF88C7C8CD0",
+    "kind": "keybind",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisEnemyEnable_7, v925, v923"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:1402",
+    "tab": 0,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aBoundingBox, v7, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:1407",
+    "tab": 0,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisEnemyBboxCo_4, v8, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:1412",
+    "tab": 0,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aHealthBar, v9, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:1431",
+    "tab": 0,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisEnemyHpbarC_13, v11, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:1439",
+    "tab": 0,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisEnemyHpbarC_13, v12, 0, 4294967276LL"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:1444",
+    "tab": 0,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisEnemyHpbarC_14, v13, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:1460",
+    "tab": 0,
+    "fn": "sub_7FF88C7C0A00",
+    "kind": "combo",
+    "label": null,
+    "key": null,
+    "options": [
+     "Default",
+     "Static",
+     "Gradient"
+    ],
+    "args": "(unsigned int)aVisEnemyHpbarS_2, v939, v937, v14, dword_7FF88CA771C0, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:1467",
+    "tab": 0,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aName_6, v15, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:1472",
+    "tab": 0,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisEnemyNameCo_4, v16, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:1477",
+    "tab": 0,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aAvatar, v17, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:1482",
+    "tab": 0,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aFlags, v18, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:1487",
+    "tab": 0,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisEnemyFlagsC_11, v19, 0, 4294967256LL"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:1492",
+    "tab": 0,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisEnemyFlagsC_12, v20, 0, 4294967276LL"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:1497",
+    "tab": 0,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisEnemyFlagsC_13, v21, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:1538",
+    "tab": 0,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aSkeleton, v25, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:1543",
+    "tab": 0,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisEnemySkelet_6, v26, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:1548",
+    "tab": 0,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aWeapon_8, v27, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:1561",
+    "tab": 0,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisEnemyWeapon_7, v29, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:1573",
+    "tab": 0,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aGrenadeInvento, v31, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:1578",
+    "tab": 0,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aAmmo, v32, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:1583",
+    "tab": 0,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisEnemyAmmoCo_4, v33, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:1612",
+    "tab": 0,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aNextShot, v35, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:1617",
+    "tab": 0,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisEnemyNextsh_6, v36, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:1622",
+    "tab": 0,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aDistance, v37, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:1627",
+    "tab": 0,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisEnemyDistan_6, v38, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:1632",
+    "tab": 0,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aOffScreenArrow, v39, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:1637",
+    "tab": 0,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisEnemyOofCol_4, v40, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:1650",
+    "tab": 0,
+    "fn": "sub_7FF88C7C08D0",
+    "kind": "slider",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "(unsigned int)aOofSize, v42, 12, 50, \"%dpx\", 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:1655",
+    "tab": 0,
+    "fn": "sub_7FF88C7C08D0",
+    "kind": "slider",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "(unsigned int)aOofRadius, v43, 0, 100, \"%d%%\", 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:1662",
+    "tab": 0,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisualizeAimbo, v44, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:1667",
+    "tab": 0,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisEnemyVisaim_11, v45, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:1672",
+    "tab": 0,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aBulletTracers, v46, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:1677",
+    "tab": 0,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisEnemyTracer_4, v47, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:1681",
+    "tab": 0,
+    "fn": "sub_7FF88C7B9C60",
+    "kind": "end_section",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": ""
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:1686",
+    "tab": 0,
+    "fn": "sub_7FF88C7B76D0",
+    "kind": "section_tabs",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "(unsigned int)aEnemyModels, (unsigned int)&v896[1], 0, v48, dword_7FF88CAE22F4, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:1687",
+    "tab": 0,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aPlayer_1, &byte_7FF88CE1B2FC, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:1689",
+    "tab": 0,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisEnemyModelP_3, &dword_7FF88CC46A58, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:1722",
+    "tab": 0,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aPlayerThroughW, &byte_7FF88CE1B2FF, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:1723",
+    "tab": 0,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisEnemyModelX_3, &dword_7FF88CC46A68, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:1759",
+    "tab": 0,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aGlow, v51, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:1764",
+    "tab": 0,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisEnemyGlowCo_3, v52, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:1769",
+    "tab": 0,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aShadow, v53, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:1774",
+    "tab": 0,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisEnemyShadow_9, v54, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:1807",
+    "tab": 0,
+    "fn": "sub_7FF88C7C0A00",
+    "kind": "combo",
+    "label": null,
+    "key": null,
+    "options": [
+     "Glass",
+     "Gold",
+     "Character",
+     "Generic"
+    ],
+    "args": "(unsigned int)aVisEnemyShadow_11, v997, v995, v56, dword_7FF88CA771C0, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:1812",
+    "tab": 0,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aShadowThroughW, v57, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:1819",
+    "tab": 0,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aOnShot, v58, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:1824",
+    "tab": 0,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisEnemyOnshot_5, v59, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:1857",
+    "tab": 0,
+    "fn": "sub_7FF88C7C0A00",
+    "kind": "combo",
+    "label": null,
+    "key": null,
+    "options": [
+     "Glass",
+     "Gold",
+     "Character",
+     "Generic"
+    ],
+    "args": "(unsigned int)aVisEnemyOnshot_7, v1007, v1005, v61, dword_7FF88CA771C0, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:1895",
+    "tab": 0,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisEnemyRagdol_0, v65, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:1910",
+    "tab": 1,
+    "fn": "sub_7FF88C7B76D0",
+    "kind": "section_tabs",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "(unsigned int)aTeammateEsp, (unsigned int)&v901[1], 0, v68, v1017, v1016, dword_7FF88CA57BA4"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:1914",
+    "tab": 1,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aEnabled_16, v69, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:1922",
+    "tab": 1,
+    "fn": "sub_7FF88C7C8CD0",
+    "kind": "keybind",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisTeamEnabled_7, v1024, v1022"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:1928",
+    "tab": 1,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aBoundingBox, v70, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:1933",
+    "tab": 1,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisTeamBboxCol_4, v71, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:1938",
+    "tab": 1,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aHealthBar, v72, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:1957",
+    "tab": 1,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisTeamHpbarCo_13, v74, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:1965",
+    "tab": 1,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisTeamHpbarCo_13, v75, 0, 4294967276LL"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:1970",
+    "tab": 1,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisTeamHpbarCo_14, v76, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:1986",
+    "tab": 1,
+    "fn": "sub_7FF88C7C0A00",
+    "kind": "combo",
+    "label": null,
+    "key": null,
+    "options": [
+     "Default",
+     "Static",
+     "Gradient"
+    ],
+    "args": "(unsigned int)aVisTeamHpbarSt_2, v1038, v1036, v77, dword_7FF88CA771C0, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:1993",
+    "tab": 1,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aName_6, v78, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:1998",
+    "tab": 1,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisTeamNameCol_4, v79, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2003",
+    "tab": 1,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aAvatar, v80, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2008",
+    "tab": 1,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aFlags, v81, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2013",
+    "tab": 1,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisTeamFlagsCo_11, v82, 0, 4294967256LL"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2018",
+    "tab": 1,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisTeamFlagsCo_12, v83, 0, 4294967276LL"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2023",
+    "tab": 1,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisTeamFlagsCo_13, v84, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2064",
+    "tab": 1,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aSkeleton, v88, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2069",
+    "tab": 1,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisTeamSkeleto_6, v89, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2074",
+    "tab": 1,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aWeapon_8, v90, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2079",
+    "tab": 1,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisTeamWeaponC_4, v91, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2099",
+    "tab": 1,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aGrenadeInvento, v94, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2104",
+    "tab": 1,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aAmmo, v95, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2109",
+    "tab": 1,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisTeamAmmoCol_4, v96, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2138",
+    "tab": 1,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aNextShot, v98, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2143",
+    "tab": 1,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisTeamNextsho_6, v99, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2148",
+    "tab": 1,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aDistance, v100, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2153",
+    "tab": 1,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisTeamDistanc_6, v101, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2158",
+    "tab": 1,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aBulletTracers, v102, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2163",
+    "tab": 1,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisTeamTracers_4, v103, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2167",
+    "tab": 1,
+    "fn": "sub_7FF88C7B9C60",
+    "kind": "end_section",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": ""
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2178",
+    "tab": 1,
+    "fn": "sub_7FF88C7B76D0",
+    "kind": "section_tabs",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "(unsigned int)aTeammateModels, (unsigned int)&v904[1], 0, v106, v1074, v1073, LODWORD(X)"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2182",
+    "tab": 1,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aPlayer_1, v107, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2187",
+    "tab": 1,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisTeamModelPl_6, v108, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2220",
+    "tab": 1,
+    "fn": "sub_7FF88C7C0A00",
+    "kind": "combo",
+    "label": null,
+    "key": null,
+    "options": [
+     "Glass",
+     "Gold",
+     "Character",
+     "Generic"
+    ],
+    "args": "(unsigned int)aVisTeamChamsMa_2, v1085, v1083, v110, dword_7FF88CA771C0, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2227",
+    "tab": 1,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aPlayerThroughW, v111, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2232",
+    "tab": 1,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisTeamModelXq_6, v112, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2265",
+    "tab": 1,
+    "fn": "sub_7FF88C7C0A00",
+    "kind": "combo",
+    "label": null,
+    "key": null,
+    "options": [
+     "Glass",
+     "Gold",
+     "Character",
+     "Generic"
+    ],
+    "args": "(unsigned int)aVisTeamChamsMa_4, v1094, v1092, v114, dword_7FF88CA771C0, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2272",
+    "tab": 1,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aGlow, v115, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2277",
+    "tab": 1,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisTeamGlowCol_3, v116, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2280",
+    "tab": 1,
+    "fn": "sub_7FF88C7B9C60",
+    "kind": "end_section",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": ""
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2291",
+    "tab": 1,
+    "fn": "sub_7FF88C7B76D0",
+    "kind": "section_tabs",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "(unsigned int)aLocalPlayerMod, (unsigned int)&v906[1], 0, v119, v1098, v1097, LODWORD(X)"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2340",
+    "tab": 1,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aPlayer_1, v123, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2345",
+    "tab": 1,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisLocalModelP_10, v124, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2386",
+    "tab": 1,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aGlow, v127, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2391",
+    "tab": 1,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisLocalGlowCo_3, v128, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2396",
+    "tab": 1,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aInnerGlow, v129, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2401",
+    "tab": 1,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisLocalInnerG_5, v130, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2406",
+    "tab": 1,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aWeapon_8, v131, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2411",
+    "tab": 1,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisLocalWeapon_10, v132, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2452",
+    "tab": 1,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aGloves, v135, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2457",
+    "tab": 1,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisLocalGloves_8, v136, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2462",
+    "tab": 1,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aArms_2, v137, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2467",
+    "tab": 1,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisLocalArmsCo_5, v138, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2519",
+    "tab": 1,
+    "fn": "sub_7FF88C7CA440",
+    "kind": "group",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aLocalPlayerTra, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2533",
+    "tab": 1,
+    "fn": "sub_7FF88C7C0A00",
+    "kind": "combo",
+    "label": null,
+    "key": null,
+    "options": [
+     "Scoped",
+     "Always",
+     "Never"
+    ],
+    "args": "(unsigned int)asc_7FF88CADF7E4, v1137, v1135, v140, dword_7FF88CA771C0, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2538",
+    "tab": 1,
+    "fn": "sub_7FF88C7C08D0",
+    "kind": "slider",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "(unsigned int)aVisLocalTransp_3, v141, 0, 100, \"%d%%\", 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2553",
+    "tab": 2,
+    "fn": "sub_7FF88C7B76D0",
+    "kind": "section_tabs",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "(unsigned int)aEntityEsp, (unsigned int)&v910[1], 0, v144, v1140, v1139, dword_7FF88CA57BA4"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2557",
+    "tab": 2,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aDroppedWeapons, v145, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2562",
+    "tab": 2,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisDroppedWeap_9, v146, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2593",
+    "tab": 2,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aBomb_3, v148, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2598",
+    "tab": 2,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisBombColor_6, v149, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2632",
+    "tab": 2,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aBombIndicator, v151, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2637",
+    "tab": 2,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aDefuseIndicato, v152, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2642",
+    "tab": 2,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisDefuseIndic_3, v153, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2647",
+    "tab": 2,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aHostage, v154, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2652",
+    "tab": 2,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisHostageColo_0, v155, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2657",
+    "tab": 2,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aHostageRescueI, v156, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2662",
+    "tab": 2,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisHostageResc_2, v157, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2665",
+    "tab": 2,
+    "fn": "sub_7FF88C7B9C60",
+    "kind": "end_section",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": ""
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2676",
+    "tab": 2,
+    "fn": "sub_7FF88C7B76D0",
+    "kind": "section_tabs",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "(unsigned int)aGrenadeEsp, (unsigned int)&v912[1], 0, v160, v1169, v1168, dword_7FF88CA57BA4"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2680",
+    "tab": 2,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aGrenades, v161, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2685",
+    "tab": 2,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisNadesInAirC_0, v162, 0, 4294967256LL"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2690",
+    "tab": 2,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisNadesInAirH_0, v163, 0, 4294967276LL"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2695",
+    "tab": 2,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisNadeTraject_1, v164, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2774",
+    "tab": 2,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aGrenadeTraject, v168, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2779",
+    "tab": 2,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisNadeTraject_2, v169, 0, 4294967276LL"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2784",
+    "tab": 2,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisNadeTraject_3, v170, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2789",
+    "tab": 2,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aGrenadeProximi, v171, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2794",
+    "tab": 2,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aSmokeGrenadeRa, v172, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2799",
+    "tab": 2,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisSmokeRadius_2, v173, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2804",
+    "tab": 2,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aMolotovRadius, v174, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2809",
+    "tab": 2,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisMolotovRadi_3, v175, 0, 4294967276LL"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2814",
+    "tab": 2,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisMolotovRadi_4, v176, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2819",
+    "tab": 2,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aColorizeMoloto, v177, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2824",
+    "tab": 2,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisColorizeMol_3, v178, 0, 4294967276LL"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2829",
+    "tab": 2,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisColorizeMol_4, v179, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2832",
+    "tab": 2,
+    "fn": "sub_7FF88C7B9C60",
+    "kind": "end_section",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": ""
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2843",
+    "tab": 2,
+    "fn": "sub_7FF88C7B76D0",
+    "kind": "section_tabs",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "(unsigned int)aWorldEffects, (unsigned int)&v913[1], 0, v182, v1205, v1204, LODWORD(X)"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2847",
+    "tab": 2,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aApplyVisualsIn, v183, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2849",
+    "tab": 2,
+    "fn": "sub_7FF88C7CA440",
+    "kind": "group",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aRemovals, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2878",
+    "tab": 2,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aBulletImpacts, v184, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2883",
+    "tab": 2,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisBulletImpac_7, v185, 0, 4294967276LL"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2888",
+    "tab": 2,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisBulletImpac_8, v186, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2893",
+    "tab": 2,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aBulletTracers, v187, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2898",
+    "tab": 2,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisWorldTracer_2, v188, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2942",
+    "tab": 2,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aWorldHitMarker, v192, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2947",
+    "tab": 2,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aNightMode, v193, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2952",
+    "tab": 2,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisNightModeCo_0, v194, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2957",
+    "tab": 2,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aOverrideSky, v195, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2962",
+    "tab": 2,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisualsSkyboxC_12, v196, 0, 4294967256LL"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2967",
+    "tab": 2,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisualsSkyboxS_4, v197, 0, 4294967276LL"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:2972",
+    "tab": 2,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisualsSkyboxC_13, v198, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:3034",
+    "tab": 2,
+    "fn": "sub_7FF88C7C0A00",
+    "kind": "combo",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "(unsigned int)aSkybox, v1246, v1244, v203, dword_7FF88CA771C0, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:3043",
+    "tab": 2,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aOverrideLighti, v204, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:3048",
+    "tab": 2,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisualsWorldMo_7, v205, 0, 4294967276LL"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:3053",
+    "tab": 2,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisualsLightCo_4, v206, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:3074",
+    "tab": 2,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aOverrideFog, v211, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:3079",
+    "tab": 2,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisualsFogColo_4, v212, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:3118",
+    "tab": 2,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aColorizeExplos, v226, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:3123",
+    "tab": 2,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisColorizeExp_2, v227, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:3128",
+    "tab": 2,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aColorizeWeapon, v228, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:3133",
+    "tab": 2,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisColorizePar_4, v229, 0, 4294967276LL"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:3138",
+    "tab": 2,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisColorizePar_5, v230, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:3153",
+    "tab": 3,
+    "fn": "sub_7FF88C7B76D0",
+    "kind": "section_tabs",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "(unsigned int)aView, (unsigned int)&v914[1], 0, v233, v1265, v1264, dword_7FF88CA57BA4"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:3157",
+    "tab": 3,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aForceThirdPers, v234, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:3165",
+    "tab": 3,
+    "fn": "sub_7FF88C7C8CD0",
+    "kind": "keybind",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aTpBind, v1272, v1270"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:3193",
+    "tab": 3,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aOverrideFov, v242, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:3208",
+    "tab": 3,
+    "fn": "sub_7FF88C7C08D0",
+    "kind": "slider",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "(unsigned int)aOvFov, v244, 60, 120, aD_14, v308, v315, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:3215",
+    "tab": 3,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aOverrideAspect, v245, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:3236",
+    "tab": 3,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aOverrideScoped, v250, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:3249",
+    "tab": 3,
+    "fn": "sub_7FF88C7C08D0",
+    "kind": "slider",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "(unsigned int)aScopedFov1, v252, 30, 120, \"%d%%\", 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:3254",
+    "tab": 3,
+    "fn": "sub_7FF88C7C08D0",
+    "kind": "slider",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "(unsigned int)aScopedFov2, v253, 30, 120, \"%d%%\", 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:3261",
+    "tab": 3,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aInstantScope, v254, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:3263",
+    "tab": 3,
+    "fn": "sub_7FF88C7CA440",
+    "kind": "group",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisualRecoilAd, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:3278",
+    "tab": 3,
+    "fn": "sub_7FF88C7C0A00",
+    "kind": "combo",
+    "label": null,
+    "key": null,
+    "options": [
+     "Aim punch",
+     "View punch",
+     "Both"
+    ],
+    "args": "(unsigned int)aVisRecoilAdjus_0, v1292, v1290, v255, dword_7FF88CA771C0, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:3285",
+    "tab": 3,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aOverrideViewmo, v256, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:3302",
+    "tab": 3,
+    "fn": "sub_7FF88C7C08D0",
+    "kind": "slider",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "(unsigned int)aVmFov, v258, 50, 120, aD_14, v310, v316, v319, v322"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:3309",
+    "tab": 3,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aOverrideViewmo_0, v259, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:3326",
+    "tab": 3,
+    "fn": "sub_7FF88C7C08D0",
+    "kind": "slider",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "(unsigned int)aVmX, v261, -20, 20, aD0, v310, v316, v319, v322"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:3335",
+    "tab": 3,
+    "fn": "sub_7FF88C7C08D0",
+    "kind": "slider",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "(unsigned int)aVmY, v262, -20, 20, aD0, v311, v317, v320, v323"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:3344",
+    "tab": 3,
+    "fn": "sub_7FF88C7C08D0",
+    "kind": "slider",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "(unsigned int)aVmZ, v263, -20, 20, aD0, v312, v318, v321, v324"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:3351",
+    "tab": 3,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aOverrideViewmo_1, v264, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:3384",
+    "tab": 3,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aUnlockSpectato, v275, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:3390",
+    "tab": 3,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aFreeLook, v276, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:3398",
+    "tab": 3,
+    "fn": "sub_7FF88C7C8CD0",
+    "kind": "keybind",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisFreeLookBin, v1312, v1310"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:3401",
+    "tab": 3,
+    "fn": "sub_7FF88C7CA440",
+    "kind": "group",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aFreeCam, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:3408",
+    "tab": 3,
+    "fn": "sub_7FF88C7C8CD0",
+    "kind": "keybind",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aVisFreeCamBind, v1316, v1314"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:3412",
+    "tab": 3,
+    "fn": "sub_7FF88C7B9C60",
+    "kind": "end_section",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": ""
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:3423",
+    "tab": 3,
+    "fn": "sub_7FF88C7B76D0",
+    "kind": "section_tabs",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "(unsigned int)aHud_1, (unsigned int)&v915[1], 0, v279, v1318, v1317, LODWORD(X)"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:3427",
+    "tab": 3,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aWatermark, v280, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:3478",
+    "tab": 3,
+    "fn": "sub_7FF88C7CA440",
+    "kind": "group",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aIndicators, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:3482",
+    "tab": 3,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aHudIndicatorsC_5, v283, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:3487",
+    "tab": 3,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aHudIndicatorsC_6, v284, 0, 4294967276LL"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:3530",
+    "tab": 3,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aSpectators, v285, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:3535",
+    "tab": 3,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aScopeOverlay, v286, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:3540",
+    "tab": 3,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aShowViewmodelW, v287, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:3545",
+    "tab": 3,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aShowCrosshairW, v288, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:3550",
+    "tab": 3,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aInaccuracyOver, v289, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:3555",
+    "tab": 3,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aHudInaccuracyC_0, v290, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:3560",
+    "tab": 3,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aRecoilOverlay, v291, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:3565",
+    "tab": 3,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aPenetrationCro, v292, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:3570",
+    "tab": 3,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aHudPenCrosshai_5, v293, 0, 4294967256LL"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:3575",
+    "tab": 3,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aHudPenCrosshai_6, v294, 0, 4294967276LL"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:3580",
+    "tab": 3,
+    "fn": "sub_7FF88C7C6100",
+    "kind": "color",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aHudPenCrosshai_7, v295, 0, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:3585",
+    "tab": 3,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aForceCrosshair, v296, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:3590",
+    "tab": 3,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aPersistentKill, v297, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:3595",
+    "tab": 3,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aHideTeammateAs, v298, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:3600",
+    "tab": 3,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aHitMarker, v299, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:3605",
+    "tab": 3,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aRadar, v300, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:3613",
+    "tab": 3,
+    "fn": "sub_7FF88C7C8CD0",
+    "kind": "keybind",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aHudRadarBind, v1366, v1364"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:3620",
+    "tab": 3,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aScoreboardEqui, v301, 0"
+   },
+   {
+    "source": "sub_7FF88C82FB30.c:3625",
+    "tab": 3,
+    "fn": "sub_7FF88C7BE890",
+    "kind": "checkbox",
+    "label": null,
+    "key": null,
+    "options": [],
+    "args": "aScoreboardMone, v302, 0"
+   }
+  ]
+ }
+}

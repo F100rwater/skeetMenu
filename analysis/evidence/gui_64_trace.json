@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "79d00931b9c4",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\7b0723e02f22.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\n \"writers64\": [\n  {\n   \"func\": \"0x7ff88c80d1d0\",\n   \"at\": \"0x7ff88c80d231\",\n   \"line\": \"mov     [rcx+64h], rax\"\n  },\n  {\n   \"func\": \"0x7ff88c80d290\",\n   \"at\": \"0x7ff88c80e215\",\n   \"line\": \"mov     [rcx+64h], eax\"\n  },\n  {\n   \"func\": \"0x7ff88c80d290\",\n   \"at\": \"0x7ff88c80e236\",\n   \"line\": \"mov     ecx, [rcx+64h]\"\n  },\n  {\n   \"func\": \"0x7ff88c819da0\",\n   \"at\": \"0x7ff88c81a186\",\n   \"line\": \"mov     [rax+64h], ecx\"\n  },\n  {\n   \"func\": \"0x7ff88c819da0\",\n   \"at\": \"0x7ff88c81a1af\",\n   \"line\": \"mov     eax, [rax+64h]\"\n  },\n  {\n   \"func\": \"0x7ff88c819da0\",\n   \"at\": \"0x7ff88c81a2d4\",\n   \"line\": \"mov     ecx, [rcx+64h]\"\n  },\n  {\n   \"func\": \"0x7ff88c819da0\",\n   \"at\": \"0x7ff88c81a34f\",\n   \"line\": \"mov     eax, [rax+64h]\"\n  },\n  {\n   \"func\": \"0x7ff88c819da0\",\n   \"at\": \"0x7ff88c81a3b5\",\n   \"line\": \"mov     [rax+64h], ecx\"\n  },\n  {\n   \"func\": \"0x7ff88c819da0\",\n   \"at\": \"0x7ff88c81aa0d\",\n   \"line\": \"mov     edx, [rcx+64h]\"\n  },\n  {\n   \"func\": \"0x7ff88c819da0\",\n   \"at\": \"0x7ff88c81aa3f\",\n   \"line\": \"mov     edx, [rax+64h]\"\n  },\n  {\n   \"func\": \"0x7ff88c819da0\",\n   \"at\": \"0x7ff88c82494a\",\n   \"line\": \"mov     rax, [rax+64h]\"\n  }\n ],\n \"readers68\": [\n  {\n   \"func\": \"0x7ff88c7b1960\",\n   \"at\": \"0x7ff88c7b1c11\",\n   \"line\": \"movss   xmm0, dword ptr [rax+68h]\"\n  },\n  {\n   \"func\": \"0x7ff88c7d7e80\",\n   \"at\": \"0x7ff88c7d7f2d\",\n   \"line\": \"addss   xmm0, dword ptr [rax+68h]\"\n  },\n  {\n   \"func\": \"0x7ff88c819da0\",\n   \"at\": \"0x7ff88c824966\",\n   \"line\": \"movss   dword ptr [rax+68h], xmm0\"\n  }\n ]\n}\n",
+    "stderr": ""
+  }
+}

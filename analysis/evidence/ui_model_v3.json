@@ -1,0 +1,4133 @@
+{
+ "tabs": [
+  {
+   "case": 0,
+   "sections": [
+    {
+     "label": "Weapon type",
+     "grid": [
+      0.0,
+      0.0,
+      3.0,
+      0.0
+     ],
+     "flags": "0x400000",
+     "controls": []
+    },
+    {
+     "label": "Other",
+     "grid": [
+      6.0,
+      0.0,
+      3.0,
+      10.0
+     ],
+     "flags": "0",
+     "controls": [
+      {
+       "kind": "group",
+       "label": "Accuracy boost",
+       "key": null,
+       "descriptor": {
+        "index": 19,
+        "group": "Other",
+        "values": " ##rage_accboost rage_accuracy_boost Off Low Medium High",
+        "parent": "Accuracy boost"
+       }
+      },
+      {
+       "kind": "combo",
+       "label": "##rage_accboost",
+       "key": "rage_accuracy_boost"
+      },
+      {
+       "kind": "checkbox",
+       "label": "Refine shot",
+       "key": "rage_refine_shot",
+       "descriptor": {
+        "index": 20,
+        "group": "Other",
+        "values": "rage_refine_shot",
+        "parent": "Refine shot"
+       }
+      },
+      {
+       "kind": "checkbox",
+       "label": "Automatic fire",
+       "key": "rage_auto_fire",
+       "descriptor": {
+        "index": 21,
+        "group": "Other",
+        "values": "rage_auto_fire",
+        "parent": "Refine shot"
+       }
+      },
+      {
+       "kind": "checkbox",
+       "label": "Aim through walls",
+       "key": "rage_aim_walls",
+       "descriptor": {
+        "index": 22,
+        "group": "Other",
+        "values": "rage_aim_walls",
+        "parent": "Automatic fire"
+       }
+      },
+      {
+       "kind": "checkbox",
+       "label": "Silent aim",
+       "key": "rage_silent_aim",
+       "descriptor": {
+        "index": 23,
+        "group": "Other",
+        "values": "rage_silent_aim",
+        "parent": "Aim through walls"
+       }
+      },
+      {
+       "kind": "keybind",
+       "label": "##rb_silent_kb",
+       "key": "rage_silent_key"
+      },
+      {
+       "kind": "checkbox",
+       "label": "Remove recoil",
+       "key": "rage_remove_recoil",
+       "descriptor": {
+        "index": 24,
+        "group": "Other",
+        "values": "rage_remove_recoil",
+        "parent": "Silent aim"
+       }
+      },
+      {
+       "kind": "checkbox",
+       "label": "Remove spread",
+       "key": "rage_remove_spread",
+       "descriptor": {
+        "index": 25,
+        "group": "Other",
+        "values": "rage_remove_spread",
+        "parent": "Remove recoil"
+       }
+      },
+      {
+       "kind": "checkbox",
+       "label": "Double tap",
+       "key": "rage_double_tap",
+       "descriptor": {
+        "index": 26,
+        "group": "Other",
+        "values": "rage_double_tap dt doubletap",
+        "parent": "Remove spread"
+       }
+      },
+      {
+       "kind": "keybind",
+       "label": "##rb_doubletap_kb",
+       "key": "rage_doubletap_key"
+      },
+      {
+       "kind": "combo",
+       "label": "##rage_dt_mode",
+       "key": "rage_double_tap_mode"
+      },
+      {
+       "kind": "checkbox",
+       "label": "Extrapolation",
+       "key": "rage_extrapolation",
+       "descriptor": {
+        "index": 28,
+        "group": "Other",
+        "values": "rage_extrapolation",
+        "parent": "Double tap"
+       }
+      },
+      {
+       "kind": "group",
+       "label": "Maximum extrapolation",
+       "key": "rage_extrapolation",
+       "descriptor": {
+        "index": 29,
+        "group": "Other",
+        "values": " ##rage_extrapolation_ticks rage_extrapolation_ticks rage_extrapolation_ticks ",
+        "parent": "Extrapolation"
+       }
+      },
+      {
+       "kind": "slider",
+       "label": "##rage_extrapolation_ticks",
+       "key": "rage_extrapolation_ticks"
+      },
+      {
+       "kind": "checkbox",
+       "label": "Quick peek assist",
+       "key": "rage_quick_peek",
+       "descriptor": {
+        "index": 30,
+        "group": "Other",
+        "values": "rage_quick_peek",
+        "parent": "Extrapolation"
+       }
+      },
+      {
+       "kind": "keybind",
+       "label": "##rb_quickpeek_kb",
+       "key": "rage_quickpeek_key"
+      },
+      {
+       "kind": "checkbox",
+       "label": "Duck peek assist",
+       "key": "rage_duck_peek",
+       "descriptor": {
+        "index": 31,
+        "group": "Other",
+        "values": "rage_duck_peek",
+        "parent": "Quick peek assist"
+       }
+      },
+      {
+       "kind": "keybind",
+       "label": "##rb_duckpeek_kb",
+       "key": "rage_duckpeek_key"
+      },
+      {
+       "kind": "checkbox",
+       "label": "Log missed shots",
+       "key": "rage_log_missed",
+       "descriptor": {
+        "index": 32,
+        "group": "Other",
+        "values": "rage_log_missed",
+        "parent": "Duck peek assist"
+       }
+      },
+      {
+       "kind": "color",
+       "label": null,
+       "key": "rage_log_missed"
+      },
+      {
+       "kind": "group",
+       "label": "Maximum FOV",
+       "key": "rage_log_missed",
+       "descriptor": {
+        "index": 33,
+        "group": "Other",
+        "values": " ##rage_maxfov rage_fov %d°",
+        "parent": "Log missed shots"
+       }
+      },
+      {
+       "kind": "slider",
+       "label": "##rage_maxfov",
+       "key": "rage_fov"
+      },
+      {
+       "kind": "checkbox",
+       "label": "Matchmaking restrictions",
+       "key": "rage_matchmaking_restrictions",
+       "descriptor": {
+        "index": 34,
+        "group": "Other",
+        "values": "rage_matchmaking_restrictions",
+        "parent": "Log missed shots"
+       }
+      }
+     ]
+    },
+    {
+     "label": "Aimbot",
+     "grid": null,
+     "flags": "0",
+     "parent": "Weapon type",
+     "controls": [
+      {
+       "kind": "checkbox",
+       "label": "Enabled",
+       "key": "rage_enabled",
+       "descriptor": {
+        "index": 1,
+        "group": "Aimbot",
+        "values": "rage_enabled",
+        "parent": "Enabled"
+       }
+      },
+      {
+       "kind": "keybind",
+       "label": "##rb_enabled_kb",
+       "key": "rage_enabled_key"
+      },
+      {
+       "kind": "slider",
+       "label": "##rage_multipoint_scale",
+       "key": "rage_multi_point_scale"
+      },
+      {
+       "kind": "group",
+       "label": "Minimum hit chance",
+       "key": "rage_remove_spread",
+       "descriptor": {
+        "index": 5,
+        "group": "Aimbot",
+        "values": "hitchance hit chance hc ##rage_hitchance rage_hitchance %d%%",
+        "parent": "Enabled"
+       }
+      },
+      {
+       "kind": "slider",
+       "label": "##rage_hitchance",
+       "key": "rage_hitchance"
+      },
+      {
+       "kind": "group",
+       "label": "Minimum damage",
+       "key": "rage_hitchance",
+       "descriptor": {
+        "index": 6,
+        "group": "Aimbot",
+        "values": "mindmg min damage md ##rage_mindmg rage_mindmg %d",
+        "parent": "Enabled"
+       }
+      },
+      {
+       "kind": "slider",
+       "label": "##rage_mindmg",
+       "key": "rage_mindmg"
+      },
+      {
+       "kind": "checkbox",
+       "label": "Minimum hit chance override",
+       "key": "rage_hitchance_override",
+       "descriptor": {
+        "index": 7,
+        "group": "Aimbot",
+        "values": "rage_hitchance_override",
+        "parent": "Enabled"
+       }
+      },
+      {
+       "kind": "keybind",
+       "label": "##rb_hcoverride_kb",
+       "key": "rage_hcoverride_key"
+      },
+      {
+       "kind": "slider",
+       "label": "##rage_hc_override",
+       "key": "rage_hitchance_override_val"
+      },
+      {
+       "kind": "checkbox",
+       "label": "Minimum damage override",
+       "key": "rage_mindamage_override",
+       "descriptor": {
+        "index": 9,
+        "group": "Aimbot",
+        "values": "rage_mindamage_override",
+        "parent": "Minimum hit chance override"
+       }
+      },
+      {
+       "kind": "keybind",
+       "label": "##rb_dmgoverride_kb",
+       "key": "rage_dmgoverride_key"
+      },
+      {
+       "kind": "slider",
+       "label": "##rage_dmg_override",
+       "key": "rage_mindamage_override_val"
+      },
+      {
+       "kind": "group",
+       "label": "Force lethal shot",
+       "key": "rage_mindamage_override_val",
+       "descriptor": {
+        "index": 11,
+        "group": "Aimbot",
+        "values": "",
+        "parent": "Minimum damage override"
+       }
+      },
+      {
+       "kind": "keybind",
+       "label": "##rb_forcelethal_kb",
+       "key": "rage_forcelethal_key"
+      },
+      {
+       "kind": "checkbox",
+       "label": "Force shoot",
+       "key": "rage_force_shoot",
+       "descriptor": {
+        "index": 12,
+        "group": "Aimbot",
+        "values": "rage_force_shoot",
+        "parent": "Minimum damage override"
+       }
+      },
+      {
+       "kind": "keybind",
+       "label": "##rb_forceshoot_kb",
+       "key": "rage_forceshoot_key"
+      },
+      {
+       "kind": "checkbox",
+       "label": "Prefer body aim",
+       "key": "rage_prefer_body",
+       "descriptor": {
+        "index": 13,
+        "group": "Aimbot",
+        "values": "rage_prefer_body",
+        "parent": "Force shoot"
+       }
+      },
+      {
+       "kind": "group",
+       "label": "Force body aim",
+       "key": "rage_prefer_body",
+       "descriptor": {
+        "index": 14,
+        "group": "Aimbot",
+        "values": "baim bodyaim",
+        "parent": "Prefer body aim"
+       }
+      },
+      {
+       "kind": "keybind",
+       "label": "##rb_forcebody_kb",
+       "key": "rage_forcebody_key"
+      },
+      {
+       "kind": "checkbox",
+       "label": "Delay shot",
+       "key": "rage_delay_shot",
+       "descriptor": {
+        "index": 15,
+        "group": "Aimbot",
+        "values": "rage_delay_shot",
+        "parent": "Prefer body aim"
+       }
+      },
+      {
+       "kind": "keybind",
+       "label": "##rb_delayshot_kb",
+       "key": "rage_delayshot_key"
+      },
+      {
+       "kind": "slider",
+       "label": "##rage_delay",
+       "key": "rage_delay_shot_val"
+      },
+      {
+       "kind": "checkbox",
+       "label": "Quick stop",
+       "key": "rage_quickstop",
+       "descriptor": {
+        "index": 17,
+        "group": "Aimbot",
+        "values": "rage_quickstop",
+        "parent": "Delay shot"
+       }
+      },
+      {
+       "kind": "keybind",
+       "label": "##rb_quickstop_kb",
+       "key": "rage_quickstop_key"
+      },
+      {
+       "kind": "checkbox",
+       "label": "Auto scope",
+       "key": "rage_autoscope",
+       "descriptor": {
+        "index": 18,
+        "group": "Aimbot",
+        "values": "rage_autoscope",
+        "parent": "Quick stop"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case": 1,
+   "sections": [
+    {
+     "label": "Anti-aimbot angles",
+     "grid": [
+      0.0,
+      0.0,
+      3.0,
+      10.0
+     ],
+     "flags": "0",
+     "controls": [
+      {
+       "kind": "checkbox",
+       "label": "Enabled",
+       "key": null,
+       "descriptor": {
+        "index": 1,
+        "group": "Aimbot",
+        "values": "rage_enabled",
+        "parent": "Enabled"
+       }
+      },
+      {
+       "kind": "keybind",
+       "label": "aa_enabled",
+       "key": null
+      },
+      {
+       "kind": "group",
+       "label": "Pitch",
+       "key": null,
+       "descriptor": {
+        "index": 37,
+        "group": "Anti-aimbot angles",
+        "values": " ##aa_pitch aa_pitch Off Default Up Down Minimal Zero",
+        "parent": "Enabled"
+       }
+      },
+      {
+       "kind": "combo",
+       "label": "##aa_pitch",
+       "key": null
+      },
+      {
+       "kind": "group",
+       "label": "Yaw",
+       "key": null,
+       "descriptor": {
+        "index": 38,
+        "group": "Anti-aimbot angles",
+        "values": " ##aa_yaw aa_yaw_base Off Local view At targets Backwards Spin",
+        "parent": "Enabled"
+       }
+      },
+      {
+       "kind": "combo",
+       "label": "##aa_yaw",
+       "key": null
+      },
+      {
+       "kind": "slider",
+       "label": "##aa_yaw_offset",
+       "key": null
+      },
+      {
+       "kind": "group",
+       "label": "Yaw auto adjust",
+       "key": null,
+       "descriptor": {
+        "index": 40,
+        "group": "Anti-aimbot angles",
+        "values": " ##aa_yaw_auto aa_yaw_auto Off On",
+        "parent": "Enabled"
+       }
+      },
+      {
+       "kind": "combo",
+       "label": "##aa_yaw_auto",
+       "key": null
+      },
+      {
+       "kind": "checkbox",
+       "label": "Freestanding",
+       "key": null,
+       "descriptor": {
+        "index": 41,
+        "group": "Anti-aimbot angles",
+        "values": "aa_freestanding",
+        "parent": "Enabled"
+       }
+      },
+      {
+       "kind": "keybind",
+       "label": "aa_freestanding",
+       "key": null
+      },
+      {
+       "kind": "checkbox",
+       "label": "Mouse override",
+       "key": null,
+       "descriptor": {
+        "index": 42,
+        "group": "Anti-aimbot angles",
+        "values": "aa_mouse_override",
+        "parent": "Freestanding"
+       }
+      },
+      {
+       "kind": "group",
+       "label": "Manual yaw (left / right)",
+       "key": null,
+       "descriptor": {
+        "index": 43,
+        "group": "Anti-aimbot angles",
+        "values": "",
+        "parent": "Mouse override"
+       }
+      },
+      {
+       "kind": "keybind",
+       "label": "Manual yaw (left)",
+       "key": null
+      },
+      {
+       "kind": "keybind",
+       "label": "Manual yaw (right)",
+       "key": null
+      },
+      {
+       "kind": "group",
+       "label": "Manual yaw (forward)",
+       "key": null,
+       "descriptor": {
+        "index": 44,
+        "group": "Anti-aimbot angles",
+        "values": "",
+        "parent": "Mouse override"
+       }
+      },
+      {
+       "kind": "keybind",
+       "label": "Manual yaw (forward)",
+       "key": null,
+       "descriptor": {
+        "index": 44,
+        "group": "Anti-aimbot angles",
+        "values": "",
+        "parent": "Mouse override"
+       }
+      },
+      {
+       "kind": "group",
+       "label": "Disablers",
+       "key": null,
+       "descriptor": {
+        "index": 45,
+        "group": "Anti-aimbot angles",
+        "values": " ##aa_disablers aa_disablers On shot On peek Slow motion In air Crouching Freeze time",
+        "parent": "Mouse override"
+       }
+      }
+     ]
+    },
+    {
+     "label": "Modifiers",
+     "grid": [
+      6.0,
+      0.0,
+      3.0,
+      6.0
+     ],
+     "flags": "0",
+     "controls": [
+      {
+       "kind": "checkbox",
+       "label": "Jitter",
+       "key": null,
+       "descriptor": {
+        "index": 46,
+        "group": "Modifiers",
+        "values": "aa_jitter",
+        "parent": "Jitter"
+       }
+      },
+      {
+       "kind": "keybind",
+       "label": "aa_jitter",
+       "key": null
+      },
+      {
+       "kind": "combo",
+       "label": "##aa_jitter_mode",
+       "key": null
+      },
+      {
+       "kind": "slider",
+       "label": "##aa_jitter_range",
+       "key": null
+      },
+      {
+       "kind": "group",
+       "label": "Jitter disablers",
+       "key": null,
+       "descriptor": {
+        "index": 49,
+        "group": "Modifiers",
+        "values": " ##aa_jitter_disablers aa_jitter_disablers Freestanding Mouse override On shot On peek In air",
+        "parent": "Jitter"
+       }
+      },
+      {
+       "kind": "checkbox",
+       "label": "Override pitch on jitter",
+       "key": null,
+       "descriptor": {
+        "index": 50,
+        "group": "Modifiers",
+        "values": "aa_jitter_override_pitch",
+        "parent": "Jitter"
+       }
+      },
+      {
+       "kind": "checkbox",
+       "label": "Spin",
+       "key": null,
+       "descriptor": {
+        "index": 51,
+        "group": "Modifiers",
+        "values": "aa_spin",
+        "parent": "Override pitch on jitter"
+       }
+      },
+      {
+       "kind": "keybind",
+       "label": "aa_spin",
+       "key": null
+      },
+      {
+       "kind": "group",
+       "label": "Spin speed",
+       "key": null,
+       "descriptor": {
+        "index": 52,
+        "group": "Modifiers",
+        "values": " ##aa_spin_speed aa_spin_speed %d°",
+        "parent": "Spin"
+       }
+      },
+      {
+       "kind": "slider",
+       "label": "##aa_spin_speed",
+       "key": null
+      },
+      {
+       "kind": "checkbox",
+       "label": "Override pitch on spin",
+       "key": null,
+       "descriptor": {
+        "index": 53,
+        "group": "Modifiers",
+        "values": "aa_spin_override_pitch",
+        "parent": "Spin"
+       }
+      }
+     ]
+    },
+    {
+     "label": "Other#AA",
+     "grid": [
+      6.0,
+      8.0,
+      3.0,
+      null
+     ],
+     "flags": "0",
+     "controls": [
+      {
+       "kind": "group",
+       "label": "Leg movement",
+       "key": null,
+       "descriptor": {
+        "index": 54,
+        "group": "Other#AA",
+        "values": " ##aa_leg_movement aa_leg_movement Default Always slide Never slide",
+        "parent": "Leg movement"
+       }
+      },
+      {
+       "kind": "combo",
+       "label": "##aa_leg_movement",
+       "key": null
+      },
+      {
+       "kind": "checkbox",
+       "label": "Remove breathing animation",
+       "key": null,
+       "descriptor": {
+        "index": 55,
+        "group": "Other#AA",
+        "values": "aa_remove_breathing",
+        "parent": "Remove breathing animation"
+       }
+      },
+      {
+       "kind": "checkbox",
+       "label": "Fast weapon animations",
+       "key": null,
+       "descriptor": {
+        "index": 56,
+        "group": "Other#AA",
+        "values": "aa_cancel_switch",
+        "parent": "Remove breathing animation"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case": 2,
+   "sections": [
+    {
+     "label": "Weapon type#Legit",
+     "grid": [
+      0.0,
+      0.0,
+      9.0,
+      0.0
+     ],
+     "flags": "8388614",
+     "controls": []
+    },
+    {
+     "label": "Aimbot#Legit",
+     "grid": [
+      0.0,
+      null,
+      3.0,
+      8.0
+     ],
+     "flags": "0",
+     "parent": "Weapon type#Legit",
+     "controls": [
+      {
+       "kind": "checkbox",
+       "label": "Enabled",
+       "key": "enabled",
+       "descriptor": {
+        "index": 1,
+        "group": "Aimbot",
+        "values": "rage_enabled",
+        "parent": "Enabled"
+       }
+      },
+      {
+       "kind": "keybind",
+       "label": null,
+       "key": "ui_key"
+      },
+      {
+       "kind": "combo",
+       "label": null,
+       "key": "hitbox"
+      },
+      {
+       "kind": "slider_float",
+       "label": null,
+       "key": "maxfov"
+      },
+      {
+       "kind": "slider_float",
+       "label": null,
+       "key": "speed"
+      },
+      {
+       "kind": "slider_float",
+       "label": null,
+       "key": "speedatk"
+      },
+      {
+       "kind": "slider",
+       "label": null,
+       "key": "speedscale"
+      },
+      {
+       "kind": "slider",
+       "label": null,
+       "key": "reactiontime"
+      },
+      {
+       "kind": "slider",
+       "label": null,
+       "key": "max_lockontime"
+      },
+      {
+       "kind": "group",
+       "label": "Recoil compensation",
+       "key": "max_lockontime",
+       "descriptor": {
+        "index": 64,
+        "group": "Aimbot#Legit",
+        "values": "",
+        "parent": "Enabled"
+       }
+      },
+      {
+       "kind": "slider",
+       "label": null,
+       "key": "recoilcomp"
+      },
+      {
+       "kind": "slider",
+       "label": null,
+       "key": "recoilcomp_y"
+      },
+      {
+       "kind": "checkbox",
+       "label": "Quick stop",
+       "key": "quickstop",
+       "descriptor": {
+        "index": 17,
+        "group": "Aimbot",
+        "values": "rage_quickstop",
+        "parent": "Delay shot"
+       }
+      },
+      {
+       "kind": "combo",
+       "label": null,
+       "key": "conditions"
+      },
+      {
+       "kind": "slider",
+       "label": null,
+       "key": "switch_delay"
+      }
+     ]
+    },
+    {
+     "label": null,
+     "grid": null,
+     "flags": null,
+     "parent": "Weapon type#Legit",
+     "controls": [
+      {
+       "kind": "checkbox",
+       "label": "Enabled",
+       "key": null,
+       "descriptor": {
+        "index": 1,
+        "group": "Aimbot",
+        "values": "rage_enabled",
+        "parent": "Enabled"
+       }
+      },
+      {
+       "kind": "keybind",
+       "label": null,
+       "key": null
+      },
+      {
+       "kind": "slider",
+       "label": null,
+       "key": null
+      },
+      {
+       "kind": "slider",
+       "label": null,
+       "key": null
+      },
+      {
+       "kind": "slider",
+       "label": null,
+       "key": null
+      },
+      {
+       "kind": "slider",
+       "label": null,
+       "key": null
+      },
+      {
+       "kind": "checkbox",
+       "label": "Burst fire",
+       "key": null,
+       "descriptor": {
+        "index": 73,
+        "group": "Triggerbot",
+        "values": "burst",
+        "parent": "Enabled"
+       }
+      },
+      {
+       "kind": "combo",
+       "label": null,
+       "key": null
+      }
+     ]
+    },
+    {
+     "label": "Other#Legit",
+     "grid": [
+      6.0,
+      9.0,
+      3.0,
+      1.0
+     ],
+     "flags": "0",
+     "parent": "Weapon type#Legit",
+     "controls": [
+      {
+       "kind": "combo",
+       "label": null,
+       "key": null
+      },
+      {
+       "kind": "checkbox",
+       "label": "Standalone recoil compensation",
+       "key": null,
+       "descriptor": {
+        "index": 76,
+        "group": "Other#Legit",
+        "values": "stand_recoilcomp",
+        "parent": "Standalone recoil compensation"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case": 3,
+   "sections": [
+    {
+     "label": "Category#Visuals",
+     "grid": [
+      0.0,
+      0.0,
+      9.0,
+      0.0
+     ],
+     "flags": "2097158",
+     "controls": []
+    },
+    {
+     "label": "Enemy ESP",
+     "grid": null,
+     "flags": "0",
+     "parent": "Category#Visuals",
+     "controls": [
+      {
+       "kind": "checkbox",
+       "label": "Enabled",
+       "key": "vis_enemy_enabled",
+       "descriptor": {
+        "index": 1,
+        "group": "Aimbot",
+        "values": "rage_enabled",
+        "parent": "Enabled"
+       }
+      },
+      {
+       "kind": "keybind",
+       "label": "##vis_enemy_enabled_kb",
+       "key": "vis_enemy_enabled_key"
+      },
+      {
+       "kind": "checkbox",
+       "label": "Bounding box",
+       "key": "vis_enemy_bbox",
+       "descriptor": {
+        "index": 78,
+        "group": "Enemy ESP",
+        "values": "vis_enemy_bbox",
+        "parent": "Enabled"
+       }
+      },
+      {
+       "kind": "color",
+       "label": "vis_enemy_bbox_color",
+       "key": "vis_enemy_bbox_color"
+      },
+      {
+       "kind": "checkbox",
+       "label": "Health bar",
+       "key": "vis_enemy_hpbar",
+       "descriptor": {
+        "index": 79,
+        "group": "Enemy ESP",
+        "values": "vis_enemy_hpbar",
+        "parent": "Bounding box"
+       }
+      },
+      {
+       "kind": "color",
+       "label": "vis_enemy_hpbar_color1",
+       "key": "vis_enemy_hpbar_color1"
+      },
+      {
+       "kind": "color",
+       "label": "vis_enemy_hpbar_color1",
+       "key": "vis_enemy_hpbar_color1"
+      },
+      {
+       "kind": "color",
+       "label": "vis_enemy_hpbar_color3",
+       "key": "vis_enemy_hpbar_color3"
+      },
+      {
+       "kind": "combo",
+       "label": "##vis_enemy_hpbar_style",
+       "key": "vis_enemy_hpbar_style"
+      },
+      {
+       "kind": "checkbox",
+       "label": "Name",
+       "key": "vis_enemy_name",
+       "descriptor": {
+        "index": 81,
+        "group": "Enemy ESP",
+        "values": "vis_enemy_name",
+        "parent": "Health bar"
+       }
+      },
+      {
+       "kind": "color",
+       "label": "vis_enemy_name_color",
+       "key": "vis_enemy_name_color"
+      },
+      {
+       "kind": "checkbox",
+       "label": "Avatar",
+       "key": "vis_enemy_avatar",
+       "descriptor": {
+        "index": 82,
+        "group": "Enemy ESP",
+        "values": "vis_enemy_avatar",
+        "parent": "Name"
+       }
+      },
+      {
+       "kind": "checkbox",
+       "label": "Flags",
+       "key": "vis_enemy_flags",
+       "descriptor": {
+        "index": 83,
+        "group": "Enemy ESP",
+        "values": "vis_enemy_flags",
+        "parent": "Avatar"
+       }
+      },
+      {
+       "kind": "color",
+       "label": "vis_enemy_flags_color1",
+       "key": "vis_enemy_flags_color1"
+      },
+      {
+       "kind": "color",
+       "label": "vis_enemy_flags_color2",
+       "key": "vis_enemy_flags_color2"
+      },
+      {
+       "kind": "color",
+       "label": "vis_enemy_flags_color3",
+       "key": "vis_enemy_flags_color3"
+      },
+      {
+       "kind": "checkbox",
+       "label": "Skeleton",
+       "key": "vis_enemy_skeleton",
+       "descriptor": {
+        "index": 85,
+        "group": "Enemy ESP",
+        "values": "vis_enemy_skeleton",
+        "parent": "Flags"
+       }
+      },
+      {
+       "kind": "color",
+       "label": "vis_enemy_skeleton_color",
+       "key": "vis_enemy_skeleton_color"
+      },
+      {
+       "kind": "checkbox",
+       "label": "Weapon",
+       "key": "vis_enemy_weapon",
+       "descriptor": {
+        "index": 86,
+        "group": "Enemy ESP",
+        "values": "vis_enemy_weapon",
+        "parent": "Skeleton"
+       }
+      },
+      {
+       "kind": "color",
+       "label": "vis_enemy_weapon_color",
+       "key": "vis_enemy_weapon_color"
+      },
+      {
+       "kind": "checkbox",
+       "label": "Grenade inventory",
+       "key": "vis_enemy_grenade_inv",
+       "descriptor": {
+        "index": 87,
+        "group": "Enemy ESP",
+        "values": "vis_enemy_grenade_inv",
+        "parent": "Weapon"
+       }
+      },
+      {
+       "kind": "checkbox",
+       "label": "Ammo",
+       "key": "vis_enemy_ammo",
+       "descriptor": {
+        "index": 88,
+        "group": "Enemy ESP",
+        "values": "vis_enemy_ammo",
+        "parent": "Grenade inventory"
+       }
+      },
+      {
+       "kind": "color",
+       "label": "vis_enemy_ammo_color",
+       "key": "vis_enemy_ammo_color"
+      },
+      {
+       "kind": "checkbox",
+       "label": "Next shot",
+       "key": "vis_enemy_nextshot",
+       "descriptor": {
+        "index": 90,
+        "group": "Enemy ESP",
+        "values": "vis_enemy_nextshot",
+        "parent": "Ammo"
+       }
+      },
+      {
+       "kind": "color",
+       "label": "vis_enemy_nextshot_color",
+       "key": "vis_enemy_nextshot_color"
+      },
+      {
+       "kind": "checkbox",
+       "label": "Distance",
+       "key": "vis_enemy_distance",
+       "descriptor": {
+        "index": 91,
+        "group": "Enemy ESP",
+        "values": "vis_enemy_distance",
+        "parent": "Next shot"
+       }
+      },
+      {
+       "kind": "color",
+       "label": "vis_enemy_distance_color",
+       "key": "vis_enemy_distance_color"
+      },
+      {
+       "kind": "checkbox",
+       "label": "Off-screen arrow",
+       "key": "vis_enemy_oof",
+       "descriptor": {
+        "index": 92,
+        "group": "Enemy ESP",
+        "values": "vis_enemy_oof",
+        "parent": "Distance"
+       }
+      },
+      {
+       "kind": "color",
+       "label": "vis_enemy_oof_color",
+       "key": "vis_enemy_oof_color"
+      },
+      {
+       "kind": "slider",
+       "label": "##oof_size",
+       "key": "oofsize"
+      },
+      {
+       "kind": "slider",
+       "label": "##oof_radius",
+       "key": "oofradius"
+      },
+      {
+       "kind": "checkbox",
+       "label": "Visualize aimbot",
+       "key": "vis_enemy_visaimbot",
+       "descriptor": {
+        "index": 95,
+        "group": "Enemy ESP",
+        "values": "vis_enemy_visaimbot",
+        "parent": "Off-screen arrow"
+       }
+      },
+      {
+       "kind": "color",
+       "label": "vis_enemy_visaimbot_color",
+       "key": "vis_enemy_visaimbot_color"
+      },
+      {
+       "kind": "checkbox",
+       "label": "Bullet tracers",
+       "key": "vis_enemy_tracers",
+       "descriptor": {
+        "index": 96,
+        "group": "Enemy ESP",
+        "values": "vis_enemy_tracers",
+        "parent": "Visualize aimbot"
+       }
+      },
+      {
+       "kind": "color",
+       "label": "vis_enemy_tracers_color",
+       "key": "vis_enemy_tracers_color"
+      }
+     ]
+    },
+    {
+     "label": "Enemy models",
+     "grid": null,
+     "flags": "0",
+     "parent": "Category#Visuals",
+     "controls": [
+      {
+       "kind": "checkbox",
+       "label": "Player",
+       "key": "vis_enemy_tracers_color",
+       "descriptor": {
+        "index": 97,
+        "group": "Enemy models",
+        "values": "chams material transparency",
+        "parent": "Player"
+       }
+      },
+      {
+       "kind": "color",
+       "label": "vis_enemy_model_player_color",
+       "key": "vis_enemy_tracers_color"
+      },
+      {
+       "kind": "checkbox",
+       "label": "Player through walls",
+       "key": null,
+       "descriptor": {
+        "index": 99,
+        "group": "Enemy models",
+        "values": "chams invisible xqz ignorez",
+        "parent": "Player"
+       }
+      },
+      {
+       "kind": "color",
+       "label": "vis_enemy_model_xqz_color",
+       "key": null
+      },
+      {
+       "kind": "checkbox",
+       "label": "Glow",
+       "key": "vis_enemy_glow",
+       "descriptor": {
+        "index": 101,
+        "group": "Enemy models",
+        "values": "vis_enemy_glow",
+        "parent": "Player through walls"
+       }
+      },
+      {
+       "kind": "color",
+       "label": "vis_enemy_glow_color",
+       "key": "vis_enemy_glow_color"
+      },
+      {
+       "kind": "checkbox",
+       "label": "Shadow",
+       "key": "vis_enemy_shadow",
+       "descriptor": {
+        "index": 102,
+        "group": "Enemy models",
+        "values": "vis_enemy_shadow",
+        "parent": "Glow"
+       }
+      },
+      {
+       "kind": "color",
+       "label": "vis_enemy_shadow_color",
+       "key": "vis_enemy_shadow_color"
+      },
+      {
+       "kind": "combo",
+       "label": "##vis_enemy_shadow_material",
+       "key": "vis_enemy_shadow_style"
+      },
+      {
+       "kind": "checkbox",
+       "label": "Shadow through walls",
+       "key": "vis_enemy_shadow_ignorez",
+       "descriptor": {
+        "index": 104,
+        "group": "Enemy models",
+        "values": "vis_enemy_shadow_ignorez",
+        "parent": "Shadow"
+       }
+      },
+      {
+       "kind": "checkbox",
+       "label": "On shot",
+       "key": "vis_enemy_onshot",
+       "descriptor": {
+        "index": 105,
+        "group": "Enemy models",
+        "values": "vis_enemy_onshot",
+        "parent": "Shadow through walls"
+       }
+      },
+      {
+       "kind": "color",
+       "label": "vis_enemy_onshot_color",
+       "key": "vis_enemy_onshot_color"
+      },
+      {
+       "kind": "combo",
+       "label": "##vis_enemy_onshot_material",
+       "key": "vis_enemy_onshot_style"
+      },
+      {
+       "kind": "slider_float",
+       "label": "Fade time",
+       "key": "vis_enemy_onshot_style",
+       "descriptor": {
+        "index": 107,
+        "group": "Enemy models",
+        "values": "vis_enemy_onshot_fade %.1fs",
+        "parent": "On shot"
+       }
+      },
+      {
+       "kind": "color",
+       "label": "vis_enemy_ragdolls_color",
+       "key": "vis_enemy_ragdolls_color"
+      }
+     ]
+    },
+    {
+     "label": "Teammate ESP",
+     "grid": null,
+     "flags": "0",
+     "parent": "Category#Visuals",
+     "controls": [
+      {
+       "kind": "checkbox",
+       "label": "Enabled",
+       "key": "vis_team_enabled",
+       "descriptor": {
+        "index": 1,
+        "group": "Aimbot",
+        "values": "rage_enabled",
+        "parent": "Enabled"
+       }
+      },
+      {
+       "kind": "keybind",
+       "label": "##vis_team_enabled_kb",
+       "key": "vis_team_enabled_key"
+      },
+      {
+       "kind": "checkbox",
+       "label": "Bounding box",
+       "key": "vis_team_bbox",
+       "descriptor": {
+        "index": 78,
+        "group": "Enemy ESP",
+        "values": "vis_enemy_bbox",
+        "parent": "Enabled"
+       }
+      },
+      {
+       "kind": "color",
+       "label": "vis_team_bbox_color",
+       "key": "vis_team_bbox_color"
+      },
+      {
+       "kind": "checkbox",
+       "label": "Health bar",
+       "key": "vis_team_hpbar",
+       "descriptor": {
+        "index": 79,
+        "group": "Enemy ESP",
+        "values": "vis_enemy_hpbar",
+        "parent": "Bounding box"
+       }
+      },
+      {
+       "kind": "color",
+       "label": "vis_team_hpbar_color1",
+       "key": "vis_team_hpbar_color1"
+      },
+      {
+       "kind": "color",
+       "label": "vis_team_hpbar_color1",
+       "key": "vis_team_hpbar_color1"
+      },
+      {
+       "kind": "color",
+       "label": "vis_team_hpbar_color3",
+       "key": "vis_team_hpbar_color3"
+      },
+      {
+       "kind": "combo",
+       "label": "##vis_team_hpbar_style",
+       "key": "vis_team_hpbar_style"
+      },
+      {
+       "kind": "checkbox",
+       "label": "Name",
+       "key": "vis_team_name",
+       "descriptor": {
+        "index": 81,
+        "group": "Enemy ESP",
+        "values": "vis_enemy_name",
+        "parent": "Health bar"
+       }
+      },
+      {
+       "kind": "color",
+       "label": "vis_team_name_color",
+       "key": "vis_team_name_color"
+      },
+      {
+       "kind": "checkbox",
+       "label": "Avatar",
+       "key": "vis_team_avatar",
+       "descriptor": {
+        "index": 82,
+        "group": "Enemy ESP",
+        "values": "vis_enemy_avatar",
+        "parent": "Name"
+       }
+      },
+      {
+       "kind": "checkbox",
+       "label": "Flags",
+       "key": "vis_team_flags",
+       "descriptor": {
+        "index": 83,
+        "group": "Enemy ESP",
+        "values": "vis_enemy_flags",
+        "parent": "Avatar"
+       }
+      },
+      {
+       "kind": "color",
+       "label": "vis_team_flags_color1",
+       "key": "vis_team_flags_color1"
+      },
+      {
+       "kind": "color",
+       "label": "vis_team_flags_color2",
+       "key": "vis_team_flags_color2"
+      },
+      {
+       "kind": "color",
+       "label": "vis_team_flags_color3",
+       "key": "vis_team_flags_color3"
+      },
+      {
+       "kind": "checkbox",
+       "label": "Skeleton",
+       "key": "vis_team_skeleton",
+       "descriptor": {
+        "index": 85,
+        "group": "Enemy ESP",
+        "values": "vis_enemy_skeleton",
+        "parent": "Flags"
+       }
+      },
+      {
+       "kind": "color",
+       "label": "vis_team_skeleton_color",
+       "key": "vis_team_skeleton_color"
+      },
+      {
+       "kind": "checkbox",
+       "label": "Weapon",
+       "key": "vis_team_weapon",
+       "descriptor": {
+        "index": 86,
+        "group": "Enemy ESP",
+        "values": "vis_enemy_weapon",
+        "parent": "Skeleton"
+       }
+      },
+      {
+       "kind": "color",
+       "label": "vis_team_weapon_color",
+       "key": "vis_team_weapon_color"
+      },
+      {
+       "kind": "checkbox",
+       "label": "Grenade inventory",
+       "key": "vis_team_grenade_inv",
+       "descriptor": {
+        "index": 87,
+        "group": "Enemy ESP",
+        "values": "vis_enemy_grenade_inv",
+        "parent": "Weapon"
+       }
+      },
+      {
+       "kind": "checkbox",
+       "label": "Ammo",
+       "key": "vis_team_ammo",
+       "descriptor": {
+        "index": 88,
+        "group": "Enemy ESP",
+        "values": "vis_enemy_ammo",
+        "parent": "Grenade inventory"
+       }
+      },
+      {
+       "kind": "color",
+       "label": "vis_team_ammo_color",
+       "key": "vis_team_ammo_color"
+      },
+      {
+       "kind": "checkbox",
+       "label": "Next shot",
+       "key": "vis_team_nextshot",
+       "descriptor": {
+        "index": 90,
+        "group": "Enemy ESP",
+        "values": "vis_enemy_nextshot",
+        "parent": "Ammo"
+       }
+      },
+      {
+       "kind": "color",
+       "label": "vis_team_nextshot_color",
+       "key": "vis_team_nextshot_color"
+      },
+      {
+       "kind": "checkbox",
+       "label": "Distance",
+       "key": "vis_team_distance",
+       "descriptor": {
+        "index": 91,
+        "group": "Enemy ESP",
+        "values": "vis_enemy_distance",
+        "parent": "Next shot"
+       }
+      },
+      {
+       "kind": "color",
+       "label": "vis_team_distance_color",
+       "key": "vis_team_distance_color"
+      },
+      {
+       "kind": "checkbox",
+       "label": "Bullet tracers",
+       "key": "vis_team_tracers",
+       "descriptor": {
+        "index": 96,
+        "group": "Enemy ESP",
+        "values": "vis_enemy_tracers",
+        "parent": "Visualize aimbot"
+       }
+      },
+      {
+       "kind": "color",
+       "label": "vis_team_tracers_color",
+       "key": "vis_team_tracers_color"
+      }
+     ]
+    },
+    {
+     "label": "Teammate models",
+     "grid": null,
+     "flags": "0",
+     "parent": "Category#Visuals",
+     "controls": [
+      {
+       "kind": "checkbox",
+       "label": "Player",
+       "key": "vis_team_model_player",
+       "descriptor": {
+        "index": 97,
+        "group": "Enemy models",
+        "values": "chams material transparency",
+        "parent": "Player"
+       }
+      },
+      {
+       "kind": "color",
+       "label": "vis_team_model_player_color",
+       "key": "vis_team_model_player_color"
+      },
+      {
+       "kind": "combo",
+       "label": "##vis_team_chams_material",
+       "key": "vis_team_chams_material"
+      },
+      {
+       "kind": "checkbox",
+       "label": "Player through walls",
+       "key": "vis_team_model_xqz",
+       "descriptor": {
+        "index": 99,
+        "group": "Enemy models",
+        "values": "chams invisible xqz ignorez",
+        "parent": "Player"
+       }
+      },
+      {
+       "kind": "color",
+       "label": "vis_team_model_xqz_color",
+       "key": "vis_team_model_xqz_color"
+      },
+      {
+       "kind": "combo",
+       "label": "##vis_team_chams_material_invis",
+       "key": "vis_team_chams_material_invis"
+      },
+      {
+       "kind": "checkbox",
+       "label": "Glow",
+       "key": "vis_team_glow",
+       "descriptor": {
+        "index": 101,
+        "group": "Enemy models",
+        "values": "vis_enemy_glow",
+        "parent": "Player through walls"
+       }
+      },
+      {
+       "kind": "color",
+       "label": "vis_team_glow_color",
+       "key": "vis_team_glow_color"
+      }
+     ]
+    },
+    {
+     "label": "Local player model",
+     "grid": null,
+     "flags": "0",
+     "parent": "Category#Visuals",
+     "controls": [
+      {
+       "kind": "checkbox",
+       "label": "Player",
+       "key": "vis_local_model_player",
+       "descriptor": {
+        "index": 97,
+        "group": "Enemy models",
+        "values": "chams material transparency",
+        "parent": "Player"
+       }
+      },
+      {
+       "kind": "color",
+       "label": "vis_local_model_player_color",
+       "key": "vis_local_model_player_color"
+      },
+      {
+       "kind": "checkbox",
+       "label": "Glow",
+       "key": "vis_local_glow",
+       "descriptor": {
+        "index": 101,
+        "group": "Enemy models",
+        "values": "vis_enemy_glow",
+        "parent": "Player through walls"
+       }
+      },
+      {
+       "kind": "color",
+       "label": "vis_local_glow_color",
+       "key": "vis_local_glow_color"
+      },
+      {
+       "kind": "checkbox",
+       "label": "Inner glow",
+       "key": "vis_local_inner_glow",
+       "descriptor": {
+        "index": 133,
+        "group": "Local player model",
+        "values": "vis_local_inner_glow",
+        "parent": "Glow"
+       }
+      },
+      {
+       "kind": "color",
+       "label": "vis_local_inner_glow_color",
+       "key": "vis_local_inner_glow_color"
+      },
+      {
+       "kind": "checkbox",
+       "label": "Weapon",
+       "key": "vis_local_weapon",
+       "descriptor": {
+        "index": 86,
+        "group": "Enemy ESP",
+        "values": "vis_enemy_weapon",
+        "parent": "Skeleton"
+       }
+      },
+      {
+       "kind": "color",
+       "label": "vis_local_weapon_color",
+       "key": "vis_local_weapon_color"
+      },
+      {
+       "kind": "checkbox",
+       "label": "Gloves",
+       "key": "vis_local_gloves",
+       "descriptor": {
+        "index": 136,
+        "group": "Local player model",
+        "values": "vis_local_gloves",
+        "parent": "Weapon"
+       }
+      },
+      {
+       "kind": "color",
+       "label": "vis_local_gloves_color",
+       "key": "vis_local_gloves_color"
+      },
+      {
+       "kind": "checkbox",
+       "label": "Arms",
+       "key": "vis_local_arms",
+       "descriptor": {
+        "index": 137,
+        "group": "Local player model",
+        "values": "vis_local_arms",
+        "parent": "Gloves"
+       }
+      },
+      {
+       "kind": "color",
+       "label": "vis_local_arms_color",
+       "key": "vis_local_arms_color"
+      },
+      {
+       "kind": "group",
+       "label": "Local player transparency",
+       "key": null,
+       "descriptor": {
+        "index": 139,
+        "group": "Local player model",
+        "values": " ## vis_local_transparency_mode Scoped Always Never",
+        "parent": "Arms"
+       }
+      },
+      {
+       "kind": "combo",
+       "label": "##",
+       "key": "vis_local_transparency_mode"
+      },
+      {
+       "kind": "slider",
+       "label": "##vis_local_transparency",
+       "key": "vis_local_transparency"
+      }
+     ]
+    },
+    {
+     "label": "Entity ESP",
+     "grid": null,
+     "flags": "0",
+     "parent": "Category#Visuals",
+     "controls": [
+      {
+       "kind": "checkbox",
+       "label": "Dropped weapons",
+       "key": "vis_dropped_weapons",
+       "descriptor": {
+        "index": 141,
+        "group": "Entity ESP",
+        "values": "vis_dropped_weapons",
+        "parent": "Dropped weapons"
+       }
+      },
+      {
+       "kind": "color",
+       "label": "vis_dropped_weapons_color",
+       "key": "vis_dropped_weapons_color"
+      },
+      {
+       "kind": "checkbox",
+       "label": "Bomb",
+       "key": "vis_bomb_esp",
+       "descriptor": {
+        "index": 143,
+        "group": "Entity ESP",
+        "values": "vis_bomb_esp",
+        "parent": "Dropped weapons"
+       }
+      },
+      {
+       "kind": "color",
+       "label": "vis_bomb_color",
+       "key": "vis_bomb_color"
+      },
+      {
+       "kind": "checkbox",
+       "label": "Bomb indicator",
+       "key": "vis_bomb_indicator",
+       "descriptor": {
+        "index": 145,
+        "group": "Entity ESP",
+        "values": "vis_bomb_indicator",
+        "parent": "Bomb"
+       }
+      },
+      {
+       "kind": "checkbox",
+       "label": "Defuse indicator",
+       "key": "vis_defuse_indicator",
+       "descriptor": {
+        "index": 146,
+        "group": "Entity ESP",
+        "values": "vis_defuse_indicator",
+        "parent": "Bomb indicator"
+       }
+      },
+      {
+       "kind": "color",
+       "label": "vis_defuse_indicator_color",
+       "key": "vis_defuse_indicator_color"
+      },
+      {
+       "kind": "checkbox",
+       "label": "Hostage",
+       "key": "vis_hostage",
+       "descriptor": {
+        "index": 147,
+        "group": "Entity ESP",
+        "values": "vis_hostage",
+        "parent": "Defuse indicator"
+       }
+      },
+      {
+       "kind": "color",
+       "label": "vis_hostage_color",
+       "key": "vis_hostage_color"
+      },
+      {
+       "kind": "checkbox",
+       "label": "Hostage rescue indicator",
+       "key": "vis_hostage_rescue",
+       "descriptor": {
+        "index": 148,
+        "group": "Entity ESP",
+        "values": "vis_hostage_rescue",
+        "parent": "Hostage"
+       }
+      },
+      {
+       "kind": "color",
+       "label": "vis_hostage_rescue_color",
+       "key": "vis_hostage_rescue_color"
+      }
+     ]
+    },
+    {
+     "label": "Grenade ESP",
+     "grid": null,
+     "flags": "0",
+     "parent": "Category#Visuals",
+     "controls": [
+      {
+       "kind": "checkbox",
+       "label": "Grenades",
+       "key": "vis_nades_in_air",
+       "descriptor": {
+        "index": 149,
+        "group": "Grenade ESP",
+        "values": "vis_nades_in_air",
+        "parent": "Grenades"
+       }
+      },
+      {
+       "kind": "color",
+       "label": "vis_nades_in_air_color",
+       "key": "vis_nades_in_air_color"
+      },
+      {
+       "kind": "color",
+       "label": "vis_nades_in_air_halo_color",
+       "key": "vis_nades_in_air_halo_color"
+      },
+      {
+       "kind": "color",
+       "label": "vis_nade_trajectory_color",
+       "key": "vis_nade_trajectory_color"
+      },
+      {
+       "kind": "checkbox",
+       "label": "Grenade trajectory",
+       "key": "vis_grenade_trajectory",
+       "descriptor": {
+        "index": 151,
+        "group": "Grenade ESP",
+        "values": "vis_grenade_trajectory",
+        "parent": "Grenades"
+       }
+      },
+      {
+       "kind": "color",
+       "label": "vis_nade_trajectory_color_line",
+       "key": "vis_nade_trajectory_color"
+      },
+      {
+       "kind": "color",
+       "label": "vis_nade_trajectory_bounce_color",
+       "key": "vis_nade_trajectory_bounce_color"
+      },
+      {
+       "kind": "checkbox",
+       "label": "Grenade proximity warnings",
+       "key": "vis_nades_in_air_proximity",
+       "descriptor": {
+        "index": 152,
+        "group": "Grenade ESP",
+        "values": "vis_nades_in_air_proximity",
+        "parent": "Grenade trajectory"
+       }
+      },
+      {
+       "kind": "checkbox",
+       "label": "Smoke grenade radius",
+       "key": "vis_smoke_radius",
+       "descriptor": {
+        "index": 153,
+        "group": "Grenade ESP",
+        "values": "vis_smoke_radius",
+        "parent": "Grenade proximity warnings"
+       }
+      },
+      {
+       "kind": "color",
+       "label": "vis_smoke_radius_color",
+       "key": "vis_smoke_radius_color"
+      },
+      {
+       "kind": "checkbox",
+       "label": "Molotov radius",
+       "key": "vis_molotov_radius",
+       "descriptor": {
+        "index": 154,
+        "group": "Grenade ESP",
+        "values": "vis_molotov_radius molly fire inferno area range",
+        "parent": "Smoke grenade radius"
+       }
+      },
+      {
+       "kind": "color",
+       "label": "vis_molotov_radius_color",
+       "key": "vis_molotov_radius_color"
+      },
+      {
+       "kind": "color",
+       "label": "vis_molotov_radius_outline",
+       "key": "vis_molotov_radius_outline"
+      },
+      {
+       "kind": "checkbox",
+       "label": "Colorize molotovs",
+       "key": "vis_colorize_molotovs",
+       "descriptor": {
+        "index": 155,
+        "group": "Grenade ESP",
+        "values": "vis_colorize_molotovs",
+        "parent": "Molotov radius"
+       }
+      },
+      {
+       "kind": "color",
+       "label": "vis_colorize_molotovs_color1",
+       "key": "vis_colorize_molotovs_color1"
+      },
+      {
+       "kind": "color",
+       "label": "vis_colorize_molotovs_color2",
+       "key": "vis_colorize_molotovs_color2"
+      }
+     ]
+    },
+    {
+     "label": "World effects",
+     "grid": null,
+     "flags": "0",
+     "parent": "Category#Visuals",
+     "controls": [
+      {
+       "kind": "checkbox",
+       "label": "Apply visuals in main menu",
+       "key": "vis_apply_mainmenu",
+       "descriptor": {
+        "index": 156,
+        "group": "World effects",
+        "values": "vis_apply_mainmenu",
+        "parent": "Apply visuals in main menu"
+       }
+      },
+      {
+       "kind": "group",
+       "label": "Removals",
+       "key": "vis_apply_mainmenu",
+       "descriptor": {
+        "index": 157,
+        "group": "World effects",
+        "values": " ##vis_removals vis_removals Scope Local overhead Team overhead Smoke Flashbang overlay Legs Visual recoil Crosshair Sky",
+        "parent": "Apply visuals in main menu"
+       }
+      },
+      {
+       "kind": "checkbox",
+       "label": "Bullet impacts",
+       "key": "vis_bullet_impacts",
+       "descriptor": {
+        "index": 158,
+        "group": "World effects",
+        "values": "vis_bullet_impacts",
+        "parent": "Apply visuals in main menu"
+       }
+      },
+      {
+       "kind": "color",
+       "label": "vis_bullet_impacts_color1",
+       "key": "vis_bullet_impacts_color1"
+      },
+      {
+       "kind": "color",
+       "label": "vis_bullet_impacts_color2",
+       "key": "vis_bullet_impacts_color2"
+      },
+      {
+       "kind": "checkbox",
+       "label": "Bullet tracers",
+       "key": "vis_world_tracers",
+       "descriptor": {
+        "index": 96,
+        "group": "Enemy ESP",
+        "values": "vis_enemy_tracers",
+        "parent": "Visualize aimbot"
+       }
+      },
+      {
+       "kind": "color",
+       "label": "vis_world_tracers_color1",
+       "key": "vis_world_tracers_color1"
+      },
+      {
+       "kind": "slider_float",
+       "label": "Tracer duration",
+       "key": null,
+       "descriptor": {
+        "index": 160,
+        "group": "World effects",
+        "values": "vis_tracers_duration %.1fs",
+        "parent": "Bullet tracers"
+       }
+      },
+      {
+       "kind": "checkbox",
+       "label": "World hit markers",
+       "key": "vis_world_hitmarkers",
+       "descriptor": {
+        "index": 161,
+        "group": "World effects",
+        "values": "vis_world_hitmarkers",
+        "parent": "Bullet tracers"
+       }
+      },
+      {
+       "kind": "checkbox",
+       "label": "Night mode",
+       "key": "vis_night_mode",
+       "descriptor": {
+        "index": 162,
+        "group": "World effects",
+        "values": "vis_night_mode",
+        "parent": "World hit markers"
+       }
+      },
+      {
+       "kind": "color",
+       "label": "vis_night_mode_color",
+       "key": "vis_night_mode_color"
+      },
+      {
+       "kind": "checkbox",
+       "label": "Override sky",
+       "key": "visuals_skybox_changer",
+       "descriptor": {
+        "index": 163,
+        "group": "World effects",
+        "values": "visuals_skybox_changer skybox sun cloud changer",
+        "parent": "Night mode"
+       }
+      },
+      {
+       "kind": "color",
+       "label": "visuals_skybox_color",
+       "key": "visuals_skybox_color"
+      },
+      {
+       "kind": "color",
+       "label": "visuals_skybox_sun_color",
+       "key": "visuals_skybox_sun_color"
+      },
+      {
+       "kind": "color",
+       "label": "visuals_skybox_clouds_color",
+       "key": "visuals_skybox_clouds_color"
+      },
+      {
+       "kind": "combo",
+       "label": "##skybox",
+       "key": "skybox_selected"
+      },
+      {
+       "kind": "checkbox",
+       "label": "Override lighting",
+       "key": "visuals_light_modulation",
+       "descriptor": {
+        "index": 165,
+        "group": "World effects",
+        "values": "visuals_light_modulation",
+        "parent": "Override sky"
+       }
+      },
+      {
+       "kind": "color",
+       "label": "visuals_world_modulation_color",
+       "key": "visuals_world_modulation_color"
+      },
+      {
+       "kind": "color",
+       "label": "visuals_light_color",
+       "key": "visuals_light_color"
+      },
+      {
+       "kind": "slider_float",
+       "label": "Light intensity",
+       "key": "visuals_light_modulation",
+       "descriptor": {
+        "index": 166,
+        "group": "World effects",
+        "values": "visuals_light_intensity %.2f",
+        "parent": "Override lighting"
+       }
+      },
+      {
+       "kind": "checkbox",
+       "label": "Override fog",
+       "key": "visuals_fog_enabled",
+       "descriptor": {
+        "index": 167,
+        "group": "World effects",
+        "values": "visuals_fog_enabled",
+        "parent": "Override lighting"
+       }
+      },
+      {
+       "kind": "color",
+       "label": "visuals_fog_color",
+       "key": "visuals_fog_color"
+      },
+      {
+       "kind": "slider_float",
+       "label": "Fog start",
+       "key": "visuals_fog_enabled",
+       "descriptor": {
+        "index": 168,
+        "group": "World effects",
+        "values": "visuals_fog_start %.0f",
+        "parent": "Override fog"
+       }
+      },
+      {
+       "kind": "slider_float",
+       "label": "Fog end",
+       "key": "visuals_fog_enabled",
+       "descriptor": {
+        "index": 169,
+        "group": "World effects",
+        "values": "visuals_fog_end %.0f",
+        "parent": "Override fog"
+       }
+      },
+      {
+       "kind": "slider_float",
+       "label": "Fog falloff",
+       "key": null,
+       "descriptor": {
+        "index": 170,
+        "group": "World effects",
+        "values": "visuals_fog_falloff %.1f",
+        "parent": "Override fog"
+       }
+      },
+      {
+       "kind": "slider_float",
+       "label": "Fog strength",
+       "key": null,
+       "descriptor": {
+        "index": 171,
+        "group": "World effects",
+        "values": "visuals_fog_strength %.1f",
+        "parent": "Override fog"
+       }
+      },
+      {
+       "kind": "checkbox",
+       "label": "Colorize explosions",
+       "key": "vis_colorize_explosions",
+       "descriptor": {
+        "index": 172,
+        "group": "World effects",
+        "values": "vis_colorize_explosions",
+        "parent": "Override fog"
+       }
+      },
+      {
+       "kind": "color",
+       "label": "vis_colorize_explosions_color",
+       "key": "vis_colorize_explosions_color"
+      },
+      {
+       "kind": "checkbox",
+       "label": "Colorize weapon particles",
+       "key": "vis_colorize_particles",
+       "descriptor": {
+        "index": 173,
+        "group": "World effects",
+        "values": "vis_colorize_particles",
+        "parent": "Colorize explosions"
+       }
+      },
+      {
+       "kind": "color",
+       "label": "vis_colorize_particles_color1",
+       "key": "vis_colorize_particles_color1"
+      },
+      {
+       "kind": "color",
+       "label": "vis_colorize_particles_color2",
+       "key": "vis_colorize_particles_color2"
+      }
+     ]
+    },
+    {
+     "label": "View",
+     "grid": null,
+     "flags": "0",
+     "parent": "Category#Visuals",
+     "controls": [
+      {
+       "kind": "checkbox",
+       "label": "Force third person",
+       "key": "visuals_thirdperson",
+       "descriptor": {
+        "index": 174,
+        "group": "View",
+        "values": "visuals_thirdperson",
+        "parent": "Force third person"
+       }
+      },
+      {
+       "kind": "keybind",
+       "label": "##tp_bind",
+       "key": "visuals_thirdperson_key"
+      },
+      {
+       "kind": "slider_float",
+       "label": "##tp_dist",
+       "key": "visuals_thirdperson"
+      },
+      {
+       "kind": "slider_float",
+       "label": "##tp_hull",
+       "key": "visuals_thirdperson"
+      },
+      {
+       "kind": "checkbox",
+       "label": "Override FOV",
+       "key": "vis_override_fov",
+       "descriptor": {
+        "index": 177,
+        "group": "View",
+        "values": "vis_override_fov",
+        "parent": "Force third person"
+       }
+      },
+      {
+       "kind": "slider",
+       "label": "##ov_fov",
+       "key": "vis_override_fov_val"
+      },
+      {
+       "kind": "checkbox",
+       "label": "Override aspect ratio",
+       "key": "vis_override_aspect",
+       "descriptor": {
+        "index": 179,
+        "group": "View",
+        "values": "vis_override_aspect",
+        "parent": "Override FOV"
+       }
+      },
+      {
+       "kind": "slider_float",
+       "label": "##ov_aspect",
+       "key": "vis_override_aspect"
+      },
+      {
+       "kind": "checkbox",
+       "label": "Override scoped FOV",
+       "key": "vis_override_scoped_fov",
+       "descriptor": {
+        "index": 181,
+        "group": "View",
+        "values": "vis_override_scoped_fov",
+        "parent": "Override aspect ratio"
+       }
+      },
+      {
+       "kind": "slider",
+       "label": "##scoped_fov1",
+       "key": "vis_scoped_fov_1"
+      },
+      {
+       "kind": "slider",
+       "label": "##scoped_fov2",
+       "key": "vis_scoped_fov_2"
+      },
+      {
+       "kind": "checkbox",
+       "label": "Instant scope",
+       "key": "vis_instant_scope",
+       "descriptor": {
+        "index": 184,
+        "group": "View",
+        "values": "vis_instant_scope",
+        "parent": "Override scoped FOV"
+       }
+      },
+      {
+       "kind": "group",
+       "label": "Visual recoil adjustment",
+       "key": "vis_instant_scope",
+       "descriptor": {
+        "index": 185,
+        "group": "View",
+        "values": " ##vis_recoil_adjust vis_recoil_adjust - Aim punch View punch Both",
+        "parent": "Instant scope"
+       }
+      },
+      {
+       "kind": "combo",
+       "label": "##vis_recoil_adjust",
+       "key": "vis_recoil_adjust"
+      },
+      {
+       "kind": "checkbox",
+       "label": "Override viewmodel FOV",
+       "key": "vis_vm_fov",
+       "descriptor": {
+        "index": 186,
+        "group": "View",
+        "values": "vis_vm_fov",
+        "parent": "Instant scope"
+       }
+      },
+      {
+       "kind": "slider",
+       "label": "##vm_fov",
+       "key": "vis_vm_fov_val"
+      },
+      {
+       "kind": "checkbox",
+       "label": "Override viewmodel angles",
+       "key": "vis_vm_angles",
+       "descriptor": {
+        "index": 188,
+        "group": "View",
+        "values": "vis_vm_angles",
+        "parent": "Override viewmodel FOV"
+       }
+      },
+      {
+       "kind": "slider",
+       "label": "##vm_x",
+       "key": "vis_vm_x"
+      },
+      {
+       "kind": "slider",
+       "label": "##vm_y",
+       "key": "vis_vm_y"
+      },
+      {
+       "kind": "slider",
+       "label": "##vm_z",
+       "key": "vis_vm_z"
+      },
+      {
+       "kind": "checkbox",
+       "label": "Override viewmodel position",
+       "key": "vis_vm_position",
+       "descriptor": {
+        "index": 192,
+        "group": "View",
+        "values": "vis_vm_position",
+        "parent": "Override viewmodel angles"
+       }
+      },
+      {
+       "kind": "slider_float",
+       "label": "##vm_pos_x",
+       "key": "vis_vm_position"
+      },
+      {
+       "kind": "slider_float",
+       "label": "##vm_pos_y",
+       "key": "vis_vm_position"
+      },
+      {
+       "kind": "slider_float",
+       "label": "##vm_pos_z",
+       "key": null
+      },
+      {
+       "kind": "checkbox",
+       "label": "Unlock spectator camera",
+       "key": "vis_unlock_spec",
+       "descriptor": {
+        "index": 196,
+        "group": "View",
+        "values": "vis_unlock_spec",
+        "parent": "Override viewmodel position"
+       }
+      },
+      {
+       "kind": "checkbox",
+       "label": "Free look",
+       "key": "vis_free_look",
+       "descriptor": {
+        "index": 197,
+        "group": "View",
+        "values": "vis_free_look",
+        "parent": "Unlock spectator camera"
+       }
+      },
+      {
+       "kind": "keybind",
+       "label": "vis_free_look_bind",
+       "key": "vis_free_look_key"
+      },
+      {
+       "kind": "group",
+       "label": "Free cam",
+       "key": "vis_free_look_key",
+       "descriptor": {
+        "index": 198,
+        "group": "View",
+        "values": "free camera freecam",
+        "parent": "Free look"
+       }
+      },
+      {
+       "kind": "keybind",
+       "label": "vis_free_cam_bind",
+       "key": "vis_free_cam_key"
+      }
+     ]
+    },
+    {
+     "label": "HUD",
+     "grid": null,
+     "flags": "0",
+     "parent": "Category#Visuals",
+     "controls": [
+      {
+       "kind": "checkbox",
+       "label": "Watermark",
+       "key": "misc_watermark",
+       "descriptor": {
+        "index": 199,
+        "group": "HUD",
+        "values": "misc_watermark gamesense fps delay server velocity time",
+        "parent": "Watermark"
+       }
+      },
+      {
+       "kind": "group",
+       "label": "Indicators",
+       "key": null,
+       "descriptor": {
+        "index": 201,
+        "group": "HUD",
+        "values": "dt baim minimum damage hit chance safe point fake duck delay kills ##hud_indicators hud_indicators Minimum damage overri",
+        "parent": "Watermark"
+       }
+      },
+      {
+       "kind": "color",
+       "label": "hud_indicators_color1",
+       "key": "hud_indicators_color1"
+      },
+      {
+       "kind": "color",
+       "label": "hud_indicators_color2",
+       "key": "hud_indicators_color2"
+      },
+      {
+       "kind": "checkbox",
+       "label": "Spectators",
+       "key": "hud_spectators",
+       "descriptor": {
+        "index": 202,
+        "group": "HUD",
+        "values": "hud_spectators",
+        "parent": "Watermark"
+       }
+      },
+      {
+       "kind": "checkbox",
+       "label": "Scope overlay",
+       "key": "hud_scope_overlay",
+       "descriptor": {
+        "index": 203,
+        "group": "HUD",
+        "values": "hud_scope_overlay",
+        "parent": "Spectators"
+       }
+      },
+      {
+       "kind": "checkbox",
+       "label": "Show viewmodel while scoped",
+       "key": "hud_vm_scoped",
+       "descriptor": {
+        "index": 204,
+        "group": "HUD",
+        "values": "hud_vm_scoped",
+        "parent": "Scope overlay"
+       }
+      },
+      {
+       "kind": "checkbox",
+       "label": "Show crosshair while scoped",
+       "key": "hud_crosshair_scoped",
+       "descriptor": {
+        "index": 205,
+        "group": "HUD",
+        "values": "hud_crosshair_scoped",
+        "parent": "Show viewmodel while scoped"
+       }
+      },
+      {
+       "kind": "checkbox",
+       "label": "Inaccuracy overlay",
+       "key": "hud_inaccuracy",
+       "descriptor": {
+        "index": 206,
+        "group": "HUD",
+        "values": "hud_inaccuracy",
+        "parent": "Show crosshair while scoped"
+       }
+      },
+      {
+       "kind": "color",
+       "label": "hud_inaccuracy_color",
+       "key": "hud_inaccuracy_color"
+      },
+      {
+       "kind": "checkbox",
+       "label": "Recoil overlay",
+       "key": "hud_recoil_overlay",
+       "descriptor": {
+        "index": 207,
+        "group": "HUD",
+        "values": "hud_recoil_overlay",
+        "parent": "Inaccuracy overlay"
+       }
+      },
+      {
+       "kind": "checkbox",
+       "label": "Penetration crosshair",
+       "key": "hud_pen_crosshair",
+       "descriptor": {
+        "index": 208,
+        "group": "HUD",
+        "values": "hud_pen_crosshair",
+        "parent": "Recoil overlay"
+       }
+      },
+      {
+       "kind": "color",
+       "label": "hud_pen_crosshair_color1",
+       "key": "hud_pen_crosshair_color1"
+      },
+      {
+       "kind": "color",
+       "label": "hud_pen_crosshair_color2",
+       "key": "hud_pen_crosshair_color2"
+      },
+      {
+       "kind": "color",
+       "label": "hud_pen_crosshair_color3",
+       "key": "hud_pen_crosshair_color3"
+      },
+      {
+       "kind": "checkbox",
+       "label": "Force crosshair",
+       "key": "hud_force_crosshair",
+       "descriptor": {
+        "index": 209,
+        "group": "HUD",
+        "values": "hud_force_crosshair",
+        "parent": "Penetration crosshair"
+       }
+      },
+      {
+       "kind": "checkbox",
+       "label": "Persistent kill feed",
+       "key": "hud_persistent_killfeed",
+       "descriptor": {
+        "index": 210,
+        "group": "HUD",
+        "values": "hud_persistent_killfeed",
+        "parent": "Force crosshair"
+       }
+      },
+      {
+       "kind": "checkbox",
+       "label": "Hide teammate assists",
+       "key": "hud_hide_assists",
+       "descriptor": {
+        "index": 211,
+        "group": "HUD",
+        "values": "hud_hide_assists",
+        "parent": "Persistent kill feed"
+       }
+      },
+      {
+       "kind": "checkbox",
+       "label": "Hit marker",
+       "key": "hud_hitmarker",
+       "descriptor": {
+        "index": 212,
+        "group": "HUD",
+        "values": "hud_hitmarker",
+        "parent": "Hide teammate assists"
+       }
+      },
+      {
+       "kind": "checkbox",
+       "label": "Radar",
+       "key": "hud_radar",
+       "descriptor": {
+        "index": 213,
+        "group": "HUD",
+        "values": "hud_radar",
+        "parent": "Hit marker"
+       }
+      },
+      {
+       "kind": "keybind",
+       "label": "##hud_radar_bind",
+       "key": "hud_radar_key"
+      },
+      {
+       "kind": "checkbox",
+       "label": "Scoreboard equipment",
+       "key": "hud_scoreboard_equipment",
+       "descriptor": {
+        "index": 214,
+        "group": "HUD",
+        "values": "hud_scoreboard_equipment",
+        "parent": "Radar"
+       }
+      },
+      {
+       "kind": "checkbox",
+       "label": "Scoreboard money",
+       "key": "hud_scoreboard_money",
+       "descriptor": {
+        "index": 215,
+        "group": "HUD",
+        "values": "hud_scoreboard_money",
+        "parent": "Scoreboard equipment"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case": 4,
+   "sections": [
+    {
+     "label": "Miscellaneous",
+     "grid": [
+      0.0,
+      0.0,
+      3.0,
+      10.0
+     ],
+     "flags": "0",
+     "controls": [
+      {
+       "kind": "checkbox",
+       "label": "Prevent AFK kick",
+       "key": null,
+       "descriptor": {
+        "index": 216,
+        "group": "Miscellaneous",
+        "values": "misc_afk_kick",
+        "parent": "Prevent AFK kick"
+       }
+      },
+      {
+       "kind": "checkbox",
+       "label": "New round alert",
+       "key": null,
+       "descriptor": {
+        "index": 217,
+        "group": "Miscellaneous",
+        "values": "misc_new_round_alert taskbar flash windows focus window",
+        "parent": "Prevent AFK kick"
+       }
+      },
+      {
+       "kind": "combo",
+       "label": "##new_round_alert_mode",
+       "key": null
+      },
+      {
+       "kind": "checkbox",
+       "label": "Unlock loadout",
+       "key": null,
+       "descriptor": {
+        "index": 219,
+        "group": "Miscellaneous",
+        "values": "misc_unlock_loadout",
+        "parent": "New round alert"
+       }
+      },
+      {
+       "kind": "checkbox",
+       "label": "Disable profanity filter",
+       "key": null,
+       "descriptor": {
+        "index": 220,
+        "group": "Miscellaneous",
+        "values": "misc_disable_profanity",
+        "parent": "Unlock loadout"
+       }
+      },
+      {
+       "kind": "checkbox",
+       "label": "Panorama UI extensions",
+       "key": null,
+       "descriptor": {
+        "index": 221,
+        "group": "Miscellaneous",
+        "values": "misc_panorama_ext",
+        "parent": "Disable profanity filter"
+       }
+      },
+      {
+       "kind": "checkbox",
+       "label": "Straight throw",
+       "key": null,
+       "descriptor": {
+        "index": 222,
+        "group": "Miscellaneous",
+        "values": "misc_straight_throw",
+        "parent": "Panorama UI extensions"
+       }
+      },
+      {
+       "kind": "checkbox",
+       "label": "Knifebot",
+       "key": null,
+       "descriptor": {
+        "index": 223,
+        "group": "Miscellaneous",
+        "values": "misc_Knifebot",
+        "parent": "Straight throw"
+       }
+      },
+      {
+       "kind": "keybind",
+       "label": "knifebot_key",
+       "key": null
+      },
+      {
+       "kind": "combo",
+       "label": "##knifebot_mode",
+       "key": null
+      },
+      {
+       "kind": "slider",
+       "label": "###knifebot_fov",
+       "key": null
+      },
+      {
+       "kind": "checkbox",
+       "label": "Zeusbot",
+       "key": null,
+       "descriptor": {
+        "index": 226,
+        "group": "Miscellaneous",
+        "values": "misc_zeusbot",
+        "parent": "Knifebot"
+       }
+      },
+      {
+       "kind": "keybind",
+       "label": "zeusbot_key",
+       "key": null
+      },
+      {
+       "kind": "slider",
+       "label": "###zeusbot_fov",
+       "key": null
+      },
+      {
+       "kind": "checkbox",
+       "label": "Drop after",
+       "key": null,
+       "descriptor": {
+        "index": 228,
+        "group": "Miscellaneous",
+        "values": "misc_zeusbot_drop",
+        "parent": "Zeusbot"
+       }
+      },
+      {
+       "kind": "checkbox",
+       "label": "Blockbot",
+       "key": null,
+       "descriptor": {
+        "index": 229,
+        "group": "Miscellaneous",
+        "values": "misc_blockbot",
+        "parent": "Drop after"
+       }
+      },
+      {
+       "kind": "keybind",
+       "label": "blockbot_key",
+       "key": null
+      },
+      {
+       "kind": "checkbox",
+       "label": "Automatic weapons",
+       "key": null,
+       "descriptor": {
+        "index": 230,
+        "group": "Miscellaneous",
+        "values": "misc_autowep",
+        "parent": "Blockbot"
+       }
+      },
+      {
+       "kind": "slider",
+       "label": "###autowep_delay",
+       "key": null
+      },
+      {
+       "kind": "checkbox",
+       "label": "Quick switch",
+       "key": null,
+       "descriptor": {
+        "index": 232,
+        "group": "Miscellaneous",
+        "values": "misc_quick_switch",
+        "parent": "Automatic weapons"
+       }
+      },
+      {
+       "kind": "checkbox",
+       "label": "Quick plant",
+       "key": null,
+       "descriptor": {
+        "index": 233,
+        "group": "Miscellaneous",
+        "values": "misc_quick_plant",
+        "parent": "Quick switch"
+       }
+      },
+      {
+       "kind": "checkbox",
+       "label": "Last second objective",
+       "key": null,
+       "descriptor": {
+        "index": 234,
+        "group": "Miscellaneous",
+        "values": "misc_last_sec_obj",
+        "parent": "Quick plant"
+       }
+      },
+      {
+       "kind": "keybind",
+       "label": "last_sec_obj_key",
+       "key": null
+      },
+      {
+       "kind": "checkbox",
+       "label": "Super toss",
+       "key": null,
+       "descriptor": {
+        "index": 235,
+        "group": "Miscellaneous",
+        "values": "misc_super_toss",
+        "parent": "Last second objective"
+       }
+      },
+      {
+       "kind": "checkbox",
+       "label": "Automatic grenade release",
+       "key": null,
+       "descriptor": {
+        "index": 236,
+        "group": "Miscellaneous",
+        "values": "misc_grenade_release",
+        "parent": "Super toss"
+       }
+      },
+      {
+       "kind": "keybind",
+       "label": "autogrenade_key",
+       "key": null
+      },
+      {
+       "kind": "slider",
+       "label": "###grenade_release_dmg",
+       "key": null
+      },
+      {
+       "kind": "checkbox",
+       "label": "Switch knife viewmodel side",
+       "key": null,
+       "descriptor": {
+        "index": 238,
+        "group": "Miscellaneous",
+        "values": "misc_knife_side",
+        "parent": "Automatic grenade release"
+       }
+      },
+      {
+       "kind": "checkbox",
+       "label": "Hit sound",
+       "key": null,
+       "descriptor": {
+        "index": 239,
+        "group": "Miscellaneous",
+        "values": "misc_hit_sound",
+        "parent": "Switch knife viewmodel side"
+       }
+      },
+      {
+       "kind": "combo",
+       "label": "##hit_sound_type",
+       "key": null
+      },
+      {
+       "kind": "slider",
+       "label": "###hit_sound_vol",
+       "key": null
+      },
+      {
+       "kind": "checkbox",
+       "label": "Headshot sound",
+       "key": null,
+       "descriptor": {
+        "index": 242,
+        "group": "Miscellaneous",
+        "values": "misc_hs_sound",
+        "parent": "Hit sound"
+       }
+      },
+      {
+       "kind": "combo",
+       "label": "##hs_sound_type",
+       "key": null
+      },
+      {
+       "kind": "slider",
+       "label": "###hs_sound_vol",
+       "key": null
+      },
+      {
+       "kind": "checkbox",
+       "label": "Kill sound",
+       "key": null,
+       "descriptor": {
+        "index": 245,
+        "group": "Miscellaneous",
+        "values": "misc_kill_sound",
+        "parent": "Headshot sound"
+       }
+      },
+      {
+       "kind": "combo",
+       "label": "##kill_sound_type",
+       "key": null
+      },
+      {
+       "kind": "slider",
+       "label": "###kill_sound_vol",
+       "key": null
+      },
+      {
+       "kind": "checkbox",
+       "label": "Auto buy",
+       "key": null,
+       "descriptor": {
+        "index": 248,
+        "group": "Miscellaneous",
+        "values": "misc_auto_buy autobuy buybot",
+        "parent": "Kill sound"
+       }
+      },
+      {
+       "kind": "combo",
+       "label": "##autobuy_primary",
+       "key": null
+      },
+      {
+       "kind": "combo",
+       "label": "##autobuy_secondary",
+       "key": null
+      },
+      {
+       "kind": "checkbox",
+       "label": "Clan tag spammer",
+       "key": null,
+       "descriptor": {
+        "index": 252,
+        "group": "Miscellaneous",
+        "values": "misc_clantag",
+        "parent": "Auto buy"
+       }
+      },
+      {
+       "kind": "checkbox",
+       "label": "Log damage dealt",
+       "key": null,
+       "descriptor": {
+        "index": 253,
+        "group": "Miscellaneous",
+        "values": "misc_log_dam",
+        "parent": "Clan tag spammer"
+       }
+      },
+      {
+       "kind": "color",
+       "label": null,
+       "key": null
+      },
+      {
+       "kind": "checkbox",
+       "label": "Log damage taken",
+       "key": null,
+       "descriptor": {
+        "index": 254,
+        "group": "Miscellaneous",
+        "values": "misc_log_dam_taken",
+        "parent": "Log damage dealt"
+       }
+      },
+      {
+       "kind": "color",
+       "label": null,
+       "key": null
+      },
+      {
+       "kind": "checkbox",
+       "label": "Log misses",
+       "key": null,
+       "descriptor": {
+        "index": 255,
+        "group": "Miscellaneous",
+        "values": "misc_log_miss",
+        "parent": "Log damage taken"
+       }
+      },
+      {
+       "kind": "color",
+       "label": null,
+       "key": null
+      },
+      {
+       "kind": "checkbox",
+       "label": "Log weapon purchases",
+       "key": null,
+       "descriptor": {
+        "index": 256,
+        "group": "Miscellaneous",
+        "values": "misc_log_wep",
+        "parent": "Log misses"
+       }
+      },
+      {
+       "kind": "checkbox",
+       "label": "Log votes",
+       "key": null,
+       "descriptor": {
+        "index": 257,
+        "group": "Miscellaneous",
+        "values": "misc_log_votes",
+        "parent": "Log weapon purchases"
+       }
+      },
+      {
+       "kind": "checkbox",
+       "label": "Draw logs",
+       "key": null,
+       "descriptor": {
+        "index": 258,
+        "group": "Miscellaneous",
+        "values": "misc_draw_logs",
+        "parent": "Log votes"
+       }
+      }
+     ]
+    },
+    {
+     "label": "Movement",
+     "grid": [
+      6.0,
+      0.0,
+      3.0,
+      7.0
+     ],
+     "flags": "0",
+     "controls": [
+      {
+       "kind": "checkbox",
+       "label": "Bunny hop",
+       "key": null,
+       "descriptor": {
+        "index": 259,
+        "group": "Movement",
+        "values": "bhop bhop bunnyhop auto jump",
+        "parent": "Bunny hop"
+       }
+      },
+      {
+       "kind": "checkbox",
+       "label": "Air strafe",
+       "key": null,
+       "descriptor": {
+        "index": 260,
+        "group": "Movement",
+        "values": "air_starfe autostrafe airstrafe",
+        "parent": "Bunny hop"
+       }
+      },
+      {
+       "kind": "keybind",
+       "label": "airstrafe_key",
+       "key": null
+      },
+      {
+       "kind": "combo",
+       "label": "##strafermode",
+       "key": null
+      },
+      {
+       "kind": "checkbox",
+       "label": "Avoid collisions",
+       "key": null,
+       "descriptor": {
+        "index": 262,
+        "group": "Movement",
+        "values": "misc_avoid_collisions",
+        "parent": "Air strafe"
+       }
+      },
+      {
+       "kind": "keybind",
+       "label": "avoidcol_key",
+       "key": null
+      },
+      {
+       "kind": "checkbox",
+       "label": "Sub-tick air strafe",
+       "key": null,
+       "descriptor": {
+        "index": 263,
+        "group": "Movement",
+        "values": "misc_test_strafer subtick strafer",
+        "parent": "Avoid collisions"
+       }
+      },
+      {
+       "kind": "checkbox",
+       "label": "Jump bug",
+       "key": null,
+       "descriptor": {
+        "index": 264,
+        "group": "Movement",
+        "values": "misc_jump_bug",
+        "parent": "Sub-tick air strafe"
+       }
+      },
+      {
+       "kind": "keybind",
+       "label": "jumpbug_key",
+       "key": null
+      },
+      {
+       "kind": "checkbox",
+       "label": "No fall damage",
+       "key": null,
+       "descriptor": {
+        "index": 265,
+        "group": "Movement",
+        "values": "no fall",
+        "parent": "Jump bug"
+       }
+      },
+      {
+       "kind": "checkbox",
+       "label": "No land inaccuracy",
+       "key": null,
+       "descriptor": {
+        "index": 266,
+        "group": "Movement",
+        "values": "misc_no_land_inaccuracy",
+        "parent": "No fall damage"
+       }
+      },
+      {
+       "kind": "checkbox",
+       "label": "Crouch in air",
+       "key": null,
+       "descriptor": {
+        "index": 267,
+        "group": "Movement",
+        "values": "misc_crouch_in_air",
+        "parent": "No land inaccuracy"
+       }
+      },
+      {
+       "kind": "keybind",
+       "label": "crouchair_key",
+       "key": null
+      },
+      {
+       "kind": "checkbox",
+       "label": "Air duck",
+       "key": null,
+       "descriptor": {
+        "index": 268,
+        "group": "Movement",
+        "values": "misc_air_duck",
+        "parent": "Crouch in air"
+       }
+      },
+      {
+       "kind": "checkbox",
+       "label": "Ramp boost",
+       "key": null,
+       "descriptor": {
+        "index": 269,
+        "group": "Movement",
+        "values": "misc_ramp_boost",
+        "parent": "Air duck"
+       }
+      },
+      {
+       "kind": "keybind",
+       "label": "rampboost_key",
+       "key": null
+      },
+      {
+       "kind": "checkbox",
+       "label": "Jump at edge",
+       "key": null,
+       "descriptor": {
+        "index": 270,
+        "group": "Movement",
+        "values": "edgejump",
+        "parent": "Ramp boost"
+       }
+      },
+      {
+       "kind": "keybind",
+       "label": "edgejump_key",
+       "key": null
+      },
+      {
+       "kind": "checkbox",
+       "label": "Stop at edge",
+       "key": null,
+       "descriptor": {
+        "index": 271,
+        "group": "Movement",
+        "values": "misc_stop_edge",
+        "parent": "Jump at edge"
+       }
+      },
+      {
+       "kind": "keybind",
+       "label": "stopedge_key",
+       "key": null
+      },
+      {
+       "kind": "keybind",
+       "label": "stopedge_key",
+       "key": null
+      },
+      {
+       "kind": "checkbox",
+       "label": "Easy strafe",
+       "key": null,
+       "descriptor": {
+        "index": 272,
+        "group": "Movement",
+        "values": "ez_strafe snap tap socd",
+        "parent": "Stop at edge"
+       }
+      },
+      {
+       "kind": "checkbox",
+       "label": "Fast walk",
+       "key": null,
+       "descriptor": {
+        "index": 273,
+        "group": "Movement",
+        "values": "fwalk",
+        "parent": "Easy strafe"
+       }
+      },
+      {
+       "kind": "checkbox",
+       "label": "Slow walk",
+       "key": null,
+       "descriptor": {
+        "index": 274,
+        "group": "Movement",
+        "values": "misc_slowwalk",
+        "parent": "Fast walk"
+       }
+      },
+      {
+       "kind": "keybind",
+       "label": "slowwalk_key",
+       "key": null
+      },
+      {
+       "kind": "slider_float",
+       "label": "###slowwalk_speed",
+       "key": null
+      },
+      {
+       "kind": "checkbox",
+       "label": "Fast ladder",
+       "key": null,
+       "descriptor": {
+        "index": 276,
+        "group": "Movement",
+        "values": "misc_fast_ladder",
+        "parent": "Slow walk"
+       }
+      },
+      {
+       "kind": "checkbox",
+       "label": "Standalone quick stop",
+       "key": null,
+       "descriptor": {
+        "index": 277,
+        "group": "Movement",
+        "values": "stand_quick_stop",
+        "parent": "Fast ladder"
+       }
+      },
+      {
+       "kind": "checkbox",
+       "label": "Slow motion",
+       "key": null,
+       "descriptor": {
+        "index": 278,
+        "group": "Movement",
+        "values": "misc_slow_motion",
+        "parent": "Standalone quick stop"
+       }
+      },
+      {
+       "kind": "keybind",
+       "label": "slowmotion_key",
+       "key": null
+      },
+      {
+       "kind": "slider",
+       "label": "###slow_motion_val",
+       "key": null
+      }
+     ]
+    },
+    {
+     "label": "Matchmaking",
+     "grid": [
+      6.0,
+      9.0,
+      3.0,
+      1.0
+     ],
+     "flags": "0",
+     "controls": [
+      {
+       "kind": "checkbox",
+       "label": "Auto-accept matchmaking",
+       "key": null,
+       "descriptor": {
+        "index": 280,
+        "group": "Matchmaking",
+        "values": "misc_auto_accept",
+        "parent": "Auto-accept matchmaking"
+       }
+      },
+      {
+       "kind": "combo",
+       "label": "##mm_accept_mode",
+       "key": null
+      },
+      {
+       "kind": "checkbox",
+       "label": "Override matchmaking region",
+       "key": null,
+       "descriptor": {
+        "index": 282,
+        "group": "Matchmaking",
+        "values": "misc_mm_region",
+        "parent": "Auto-accept matchmaking"
+       }
+      },
+      {
+       "kind": "combo",
+       "label": "##mm_region",
+       "key": null
+      },
+      {
+       "kind": "checkbox",
+       "label": "Reveal matchmaking ranks",
+       "key": null,
+       "descriptor": {
+        "index": 284,
+        "group": "Matchmaking",
+        "values": "misc_rev_comp",
+        "parent": "Override matchmaking region"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case": 5,
+   "sections": [
+    {
+     "label": "Model customization",
+     "grid": [
+      0.0,
+      0.0,
+      3.0,
+      7.0
+     ],
+     "flags": "0",
+     "controls": [
+      {
+       "kind": "checkbox",
+       "label": "Player model",
+       "key": null,
+       "descriptor": {
+        "index": 285,
+        "group": "Model customization",
+        "values": "agent agents custom models model changer",
+        "parent": "Player model"
+       }
+      },
+      {
+       "kind": "group",
+       "label": "Loading item schema...",
+       "key": null
+      },
+      {
+       "kind": "checkbox",
+       "label": "Gloves",
+       "key": null,
+       "descriptor": {
+        "index": 136,
+        "group": "Local player model",
+        "values": "vis_local_gloves",
+        "parent": "Weapon"
+       }
+      },
+      {
+       "kind": "group",
+       "label": "Loading item schema...",
+       "key": null
+      },
+      {
+       "kind": "combo",
+       "label": "##glove_sel",
+       "key": null
+      },
+      {
+       "kind": "combo",
+       "label": "##glove_paint",
+       "key": null
+      },
+      {
+       "kind": "group",
+       "label": "Quality",
+       "key": null,
+       "descriptor": {
+        "index": 289,
+        "group": "Model customization",
+        "values": " ##glove_quality %d%%",
+        "parent": "Gloves"
+       }
+      },
+      {
+       "kind": "slider",
+       "label": "##glove_quality",
+       "key": null
+      },
+      {
+       "kind": "group",
+       "label": "Seed",
+       "key": null,
+       "descriptor": {
+        "index": 290,
+        "group": "Model customization",
+        "values": " ##glove_seed %d",
+        "parent": "Gloves"
+       }
+      },
+      {
+       "kind": "slider",
+       "label": "##glove_seed",
+       "key": null
+      },
+      {
+       "kind": "checkbox",
+       "label": "Knife",
+       "key": null,
+       "descriptor": {
+        "index": 291,
+        "group": "Model customization",
+        "values": "",
+        "parent": "Gloves"
+       }
+      },
+      {
+       "kind": "group",
+       "label": "Loading item schema...",
+       "key": null
+      },
+      {
+       "kind": "combo",
+       "label": "##knife_sel",
+       "key": null
+      }
+     ]
+    },
+    {
+     "label": "Settings##skins",
+     "grid": [
+      0.0,
+      9.0,
+      3.0,
+      1.0
+     ],
+     "flags": "0",
+     "controls": [
+      {
+       "kind": "checkbox",
+       "label": "Apply skins to picked up weapons",
+       "key": null,
+       "descriptor": {
+        "index": 293,
+        "group": "Settings##skins",
+        "values": "sc_apply_pickup",
+        "parent": "Apply skins to picked up weapons"
+       }
+      },
+      {
+       "kind": "group",
+       "label": "Shared skin changer",
+       "key": null,
+       "descriptor": {
+        "index": 294,
+        "group": "Settings##skins",
+        "values": " ##sc_shared sc_shared Off On",
+        "parent": "Apply skins to picked up weapons"
+       }
+      },
+      {
+       "kind": "combo",
+       "label": "##sc_shared",
+       "key": null
+      }
+     ]
+    },
+    {
+     "label": "Weapon skin",
+     "grid": [
+      6.0,
+      0.0,
+      3.0,
+      10.0
+     ],
+     "flags": "0x20000000",
+     "controls": [
+      {
+       "kind": "checkbox",
+       "label": "Enabled",
+       "key": null,
+       "descriptor": {
+        "index": 1,
+        "group": "Aimbot",
+        "values": "rage_enabled",
+        "parent": "Enabled"
+       }
+      },
+      {
+       "kind": "checkbox",
+       "label": null,
+       "key": null
+      },
+      {
+       "kind": "slider",
+       "label": "##sc_st_kills",
+       "key": null
+      },
+      {
+       "kind": "group",
+       "label": "Quality",
+       "key": null,
+       "descriptor": {
+        "index": 289,
+        "group": "Model customization",
+        "values": " ##glove_quality %d%%",
+        "parent": "Gloves"
+       }
+      },
+      {
+       "kind": "slider",
+       "label": "##sc_quality",
+       "key": null
+      },
+      {
+       "kind": "group",
+       "label": "Seed",
+       "key": null,
+       "descriptor": {
+        "index": 290,
+        "group": "Model customization",
+        "values": " ##glove_seed %d",
+        "parent": "Gloves"
+       }
+      },
+      {
+       "kind": "slider",
+       "label": "##sc_seed",
+       "key": null
+      },
+      {
+       "kind": "checkbox",
+       "label": "Override skin colors",
+       "key": null,
+       "descriptor": {
+        "index": 300,
+        "group": "Weapon skin",
+        "values": "",
+        "parent": "StatTrak"
+       }
+      },
+      {
+       "kind": "color",
+       "label": null,
+       "key": null
+      },
+      {
+       "kind": "color",
+       "label": null,
+       "key": null
+      },
+      {
+       "kind": "color",
+       "label": null,
+       "key": null
+      },
+      {
+       "kind": "color",
+       "label": null,
+       "key": null
+      },
+      {
+       "kind": "checkbox",
+       "label": "Apply to both teams",
+       "key": null,
+       "descriptor": {
+        "index": 301,
+        "group": "Weapon skin",
+        "values": "sc_both_teams",
+        "parent": "Override skin colors"
+       }
+      },
+      {
+       "kind": "group",
+       "label": "Keychain",
+       "key": null,
+       "descriptor": {
+        "index": 304,
+        "group": "Weapon skin",
+        "values": " ##sc_keychain",
+        "parent": "Apply to both teams"
+       }
+      },
+      {
+       "kind": "group",
+       "label": "Stickers",
+       "key": null,
+       "descriptor": {
+        "index": 305,
+        "group": "Weapon skin",
+        "values": "",
+        "parent": "Apply to both teams"
+       }
+      },
+      {
+       "kind": "group",
+       "label": "Loading item schema...",
+       "key": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case": 6,
+   "sections": [
+    {
+     "label": "Players##pl_tab_left",
+     "grid": [
+      0.0,
+      0.0,
+      3.0,
+      10.0
+     ],
+     "flags": "1",
+     "controls": []
+    },
+    {
+     "label": "Information##pl_tab",
+     "grid": [
+      6.0,
+      0.0,
+      3.0,
+      1.0
+     ],
+     "flags": "1",
+     "controls": [
+      {
+       "kind": "group",
+       "label": "Override player name",
+       "key": null,
+       "descriptor": {
+        "index": 308,
+        "group": "Adjustments##pl_tab",
+        "values": " ##plr_override_name plr_override_name Custom player name",
+        "parent": "Override player name"
+       }
+      },
+      {
+       "kind": "checkbox",
+       "label": "Add to whitelist",
+       "key": null,
+       "descriptor": {
+        "index": 309,
+        "group": "Adjustments##pl_tab",
+        "values": "",
+        "parent": "Add to whitelist"
+       }
+      },
+      {
+       "kind": "color",
+       "label": null,
+       "key": null
+      },
+      {
+       "kind": "checkbox",
+       "label": "High priority",
+       "key": null,
+       "descriptor": {
+        "index": 310,
+        "group": "Adjustments##pl_tab",
+        "values": "",
+        "parent": "Add to whitelist"
+       }
+      },
+      {
+       "kind": "color",
+       "label": null,
+       "key": null
+      },
+      {
+       "kind": "checkbox",
+       "label": "Disable visuals",
+       "key": null,
+       "descriptor": {
+        "index": 311,
+        "group": "Adjustments##pl_tab",
+        "values": "",
+        "parent": "High priority"
+       }
+      },
+      {
+       "kind": "checkbox",
+       "label": "Disable model rendering",
+       "key": null,
+       "descriptor": {
+        "index": 312,
+        "group": "Adjustments##pl_tab",
+        "values": "",
+        "parent": "Disable visuals"
+       }
+      },
+      {
+       "kind": "checkbox",
+       "label": "Prefer body aim",
+       "key": null,
+       "descriptor": {
+        "index": 13,
+        "group": "Aimbot",
+        "values": "rage_prefer_body",
+        "parent": "Force shoot"
+       }
+      },
+      {
+       "kind": "checkbox",
+       "label": "Override hitbox selection",
+       "key": null,
+       "descriptor": {
+        "index": 314,
+        "group": "Adjustments##pl_tab",
+        "values": "",
+        "parent": "Prefer body aim"
+       }
+      },
+      {
+       "kind": "checkbox",
+       "label": "Disable force remove spread",
+       "key": null,
+       "descriptor": {
+        "index": 316,
+        "group": "Adjustments##pl_tab",
+        "values": "plr_disablespread",
+        "parent": "Override hitbox selection"
+       }
+      }
+     ]
+    },
+    {
+     "label": "Actions##pl_tab",
+     "grid": [
+      6.0,
+      9.0,
+      3.0,
+      1.0
+     ],
+     "flags": "1",
+     "controls": []
+    }
+   ]
+  },
+  {
+   "case": 7,
+   "sections": [
+    {
+     "label": "Presets",
+     "grid": [
+      0.0,
+      0.0,
+      3.0,
+      10.0
+     ],
+     "flags": "1",
+     "controls": []
+    },
+    {
+     "label": "Settings##cfg",
+     "grid": [
+      6.0,
+      0.0,
+      3.0,
+      10.0
+     ],
+     "flags": "0",
+     "controls": [
+      {
+       "kind": "group",
+       "label": "Menu key",
+       "key": null,
+       "descriptor": {
+        "index": 326,
+        "group": "Settings##cfg",
+        "values": "",
+        "parent": "Menu key"
+       }
+      },
+      {
+       "kind": "keybind",
+       "label": "misc_menu_key",
+       "key": null
+      },
+      {
+       "kind": "group",
+       "label": "Menu color",
+       "key": null,
+       "descriptor": {
+        "index": 327,
+        "group": "Settings##cfg",
+        "values": "",
+        "parent": "Menu color"
+       }
+      },
+      {
+       "kind": "color",
+       "label": null,
+       "key": null
+      },
+      {
+       "kind": "slider",
+       "label": "Menu animation speed",
+       "key": null,
+       "descriptor": {
+        "index": 328,
+        "group": "Settings##cfg",
+        "values": "Off %d%%",
+        "parent": "Menu animation speed"
+       }
+      },
+      {
+       "kind": "checkbox",
+       "label": "Menu confirmations",
+       "key": null,
+       "descriptor": {
+        "index": 329,
+        "group": "Settings##cfg",
+        "values": "menu_confirmations",
+        "parent": "Menu confirmations"
+       }
+      },
+      {
+       "kind": "group",
+       "label": "DPI scale",
+       "key": null,
+       "descriptor": {
+        "index": 330,
+        "group": "Settings##cfg",
+        "values": "dpi size scaling font ##menu_dpi Automatic 100% 125% 150% 175% 200% 250%",
+        "parent": "Menu confirmations"
+       }
+      },
+      {
+       "kind": "combo",
+       "label": "##menu_dpi",
+       "key": null
+      },
+      {
+       "kind": "group",
+       "label": "Anti-untrusted",
+       "key": null,
+       "descriptor": {
+        "index": 331,
+        "group": "Settings##cfg",
+        "values": " ##anti_untrusted anti_untrusted_mode Automatic On Off",
+        "parent": "Menu confirmations"
+       }
+      },
+      {
+       "kind": "combo",
+       "label": "##anti_untrusted",
+       "key": null
+      },
+      {
+       "kind": "checkbox",
+       "label": "Streamer mode",
+       "key": null,
+       "descriptor": {
+        "index": 332,
+        "group": "Settings##cfg",
+        "values": "streamer_mode",
+        "parent": "Menu confirmations"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case": 8,
+   "sections": [
+    {
+     "label": "Lua scripts##lua_tab",
+     "grid": [
+      0.0,
+      0.0,
+      3.0,
+      7.0
+     ],
+     "flags": "0",
+     "controls": [
+      {
+       "kind": "group",
+       "label": null,
+       "key": null
+      },
+      {
+       "kind": "group",
+       "label": "no .lua files found",
+       "key": null
+      },
+      {
+       "kind": "group",
+       "label": null,
+       "key": null
+      }
+     ]
+    },
+    {
+     "label": "Other##lua_tab",
+     "grid": [
+      0.0,
+      9.0,
+      3.0,
+      1.0
+     ],
+     "flags": "0",
+     "controls": []
+    },
+    {
+     "label": "Elements##lua_tab",
+     "grid": [
+      6.0,
+      0.0,
+      3.0,
+      10.0
+     ],
+     "flags": "0",
+     "controls": [
+      {
+       "kind": "group",
+       "label": "this script registered no elements",
+       "key": null
+      },
+      {
+       "kind": "group",
+       "label": "load a script on the left to see its elements",
+       "key": null
+      },
+      {
+       "kind": "group",
+       "label": "no Lua runtime - scripting disabled",
+       "key": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

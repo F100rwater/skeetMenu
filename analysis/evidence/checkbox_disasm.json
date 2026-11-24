@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "ca40041182f4",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\08d681422233.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\"start\": \"0x7ff88c7be890\", \"end\": \"0x7ff88c7bf2a0\", \"lines\": 432, \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\checkbox_full.disasm.txt\"}\n",
+    "stderr": ""
+  }
+}

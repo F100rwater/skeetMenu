@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "9bd1fedd2746",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\9bbbf948b952.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\color_export_site.disasm.txt\", \"sites\": [\"0x7ff88c5b64a0\"], \"lines\": 46}\n",
+    "stderr": ""
+  }
+}

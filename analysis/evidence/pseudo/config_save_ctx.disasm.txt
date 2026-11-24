@@ -1,0 +1,66 @@
+[draw-save] 0x7ff88c80d70d  cmp     [rsp+648h+var_578], 0
+[draw-save] 0x7ff88c80d715  jz      short loc_7FF88C80D738
+[draw-save] 0x7ff88c80d717  mov     rax, [rsp+648h+var_578]
+[draw-save] 0x7ff88c80d71f  mov     eax, [rax+28h]
+[draw-save] 0x7ff88c80d722  and     eax, 40h
+[draw-save] 0x7ff88c80d725  test    eax, eax
+[draw-save] 0x7ff88c80d727  jz      short loc_7FF88C80D738
+[draw-save] 0x7ff88c80d729  mov     rax, [rsp+648h+var_578]
+[draw-save] 0x7ff88c80d731  mov     byte ptr [rax+0C8h], 0
+[draw-save] 0x7ff88c80d738  jmp     short loc_7FF88C80D6D3
+[draw-save] 0x7ff88c80d73a  movzx   eax, cs:byte_7FF88CE15B70
+[draw-save] 0x7ff88c80d741  test    eax, eax
+[draw-save] 0x7ff88c80d743  jnz     short loc_7FF88C80D759
+[draw-save] 0x7ff88c80d745  mov     rcx, [rsp+648h+var_5C0]
+[draw-save] 0x7ff88c80d74d  call    sub_7FF88C5B07A0
+[draw-save] 0x7ff88c80d752  mov     cs:byte_7FF88CE15B70, 1
+[draw-save] 0x7ff88c80d759  lea     rcx, [rsp+648h+var_5F4]
+[draw-save] 0x7ff88c80d75e  call    sub_7FF88C819CE0
+[draw-save] 0x7ff88c80d763  nop
+[draw-save] 0x7ff88c80d764  jmp     loc_7FF88C80F34F
+[draw-save] 0x7ff88c80d769  mov     rax, [rsp+648h+arg_0]
+----
+[frame-save] 0x7ff88c7567fd  jz      loc_7FF88C75687F
+[frame-save] 0x7ff88c7567fe  call    sub_7FF88C6689B0
+[frame-save] 0x7ff88c756803  mov     rcx, rax
+[frame-save] 0x7ff88c756806  call    sub_7FF88C8161A0
+[frame-save] 0x7ff88c75680b  movzx   eax, al
+[frame-save] 0x7ff88c75680e  test    eax, eax
+[frame-save] 0x7ff88c756810  jnz     short loc_7FF88C75687F
+[frame-save] 0x7ff88c756812  mov     rax, [rsp+14E8h+var_180]
+[frame-save] 0x7ff88c75681a  mov     byte ptr [rax+1E0h], 0
+[frame-save] 0x7ff88c756821  lea     rcx, unk_7FF88CE164C8
+[frame-save] 0x7ff88c756828  call    sub_7FF88C635DC0
+[frame-save] 0x7ff88c75682d  mov     rcx, rax
+[frame-save] 0x7ff88c756830  call    sub_7FF88C75C7C0
+[frame-save] 0x7ff88c756835  mov     rcx, [rsp+14E8h+var_180]
+[frame-save] 0x7ff88c75683d  call    sub_7FF88C5B07A0
+[frame-save] 0x7ff88c756842  nop
+[frame-save] 0x7ff88c756843  lea     rcx, unk_7FF88CE0D220
+[frame-save] 0x7ff88c75684a  call    sub_7FF88C5939A0
+[frame-save] 0x7ff88c75684f  movzx   eax, al
+[frame-save] 0x7ff88c756852  test    eax, eax
+[frame-save] 0x7ff88c756854  jz      short loc_7FF88C75687F
+[frame-save] 0x7ff88c756856  lea     rcx, unk_7FF88CE0D220
+----
+[shutdown-save] 0x7ff88c752aaa  mov     rcx, [rsp+938h+var_20]
+[shutdown-save] 0x7ff88c752aaf  xor     rcx, rsp; StackCookie
+[shutdown-save] 0x7ff88c752ab2  call    __security_check_cookie
+[shutdown-save] 0x7ff88c752ab7  add     rsp, 928h
+[shutdown-save] 0x7ff88c752abe  pop     rdi
+[shutdown-save] 0x7ff88c752abf  pop     rsi
+[shutdown-save] 0x7ff88c752ac0  retn
+[shutdown-save] 0x7ff88c752ac1  align 10h
+[shutdown-save] 0x7ff88c752ad0  push    rdi
+[shutdown-save] 0x7ff88c752ad2  sub     rsp, 30h
+[shutdown-save] 0x7ff88c752ad6  lea     rcx, unk_7FF88CEAF5F3
+[shutdown-save] 0x7ff88c752add  call    __CheckForDebuggerJustMyCode
+[shutdown-save] 0x7ff88c752ae2  call    sub_7FF88C59B2F0
+[shutdown-save] 0x7ff88c752ae7  mov     rcx, rax
+[shutdown-save] 0x7ff88c752aea  call    sub_7FF88C5B07A0
+[shutdown-save] 0x7ff88c752aef  mov     r8d, 3
+[shutdown-save] 0x7ff88c752af5  xor     edx, edx
+[shutdown-save] 0x7ff88c752af7  lea     rcx, unk_7FF88CE0CAD8
+[shutdown-save] 0x7ff88c752afe  call    sub_7FF88C6025B0
+[shutdown-save] 0x7ff88c752b03  mov     r8d, 3
+[shutdown-save] 0x7ff88c752b09  xor     edx, edx

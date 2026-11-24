@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "a4c8403fd8f1",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\e5ce17333729.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\n \"895A90\": \"__int64 sub_7FF88C895A90()\\n{\\n  __int64 v1; // [rsp+30h] [rbp-18h]\\n  unsigned int v2; // [rsp+38h] [rbp-10h]\\n\\n  _CheckForDebuggerJustMyCode(byte_7FF88CEB18E3);\\n  v1 = sub_7FF88C59B2F0();\\n  if ( v1 != 0 )\\n    v2 = *(_DWORD *)(v1 + 484);\\n  else\\n    v2 = 0;\\n  return sub_7FF88C8959B0(v2);\\n}\\n\",\n \"callers\": [\n  {\n   \"from\": \"0x7ff88c756b35\",\n   \"func\": \"0x7ff88c756600\"\n  },\n  {\n   \"from\": \"0x7ff88c7d8699\",\n   \"func\": \"0x7ff88c7d8630\"\n  },\n  {\n   \"from\": \"0x7ff88c814d14\",\n   \"func\": \"0x7ff88c814530\"\n  },\n  {\n   \"from\": \"0x7ff88cf3c680\",\n   \"func\": null\n  }\n ],\n \"caller_count\": 4\n}\n",
+    "stderr": ""
+  }
+}

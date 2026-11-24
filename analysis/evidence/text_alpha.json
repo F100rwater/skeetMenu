@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "5aea5e522678",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\1305bf75d2ed.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\n \"checkbox_7BE890\": [\n  {\n   \"at\": \"0x7ff88c7bf25e\",\n   \"setup\": [\n    \"or      eax, 0CDh\",\n    \"or      eax, 0CD00h\",\n    \"or      eax, 0CD0000h\",\n    \"mov     eax, [rax+6Ch]\",\n    \"or      eax, 65h\",\n    \"or      eax, 0B600h\"\n   ]\n  }\n ],\n \"slider_7E18A0\": [\n  {\n   \"at\": \"0x7ff88c7e2b58\",\n   \"setup\": [\n    \"or      eax, 0CDh\",\n    \"or      eax, 0CD00h\",\n    \"or      eax, 0CD0000h\"\n   ]\n  },\n  {\n   \"at\": \"0x7ff88c7e3a74\",\n   \"setup\": []\n  },\n  {\n   \"at\": \"0x7ff88c7e3b38\",\n   \"setup\": [\n    \"or      eax, 0FFh\",\n    \"or      eax, 0FF00h\",\n    \"or      eax, 0FF0000h\"\n   ]\n  }\n ],\n \"combo_7CD440\": [\n  {\n   \"at\": \"0x7ff88c7ce443\",\n   \"setup\": [\n    \"or      eax, 0FFh\",\n    \"or      eax, 0FF00h\",\n    \"or      eax, 0FF0000h\",\n    \"imul    eax, [rax+6Ch], 0C8h\"\n   ]\n  },\n  {\n   \"at\": \"0x7ff88c7cedeb\",\n   \"setup\": [\n    \"or      eax, 0FFh\",\n    \"or      eax, 0FF00h\",\n    \"or      eax, 0FF0000h\"\n   ]\n  },\n  {\n   \"at\": \"0x7ff88c7cef24\",\n   \"setup\": [\n    \"or      eax, 82h\",\n    \"or      eax, 8200h\"\n   ]\n  },\n  {\n   \"at\": \"0x7ff88c7cf04e\",\n   \"setup\": []\n  }\n ],\n \"button_7BFEB0\": [\n  {\n   \"at\": \"0x7ff88c7c06eb\",\n   \"setup\": []\n  },\n  {\n   \"at\": \"0x7ff88c7c088a\",\n   \"setup\": [\n    \"or      eax, 0CDh\",\n    \"or      eax, 0CD00h\",\n    \"or      eax, 0CD0000h\"\n   ]\n  }\n ],\n \"group_7CA440\": [\n  {\n   \"at\": \"0x7ff88c7ca70b\",\n   \"setup\": [\n    \"or      eax, 0CDh\",\n    \"or      eax, 0CD00h\",\n    \"or      eax, 0CD0000h\",\n    \"mov     eax, [rax+6Ch]\",\n    \"or      eax, 65h\",\n    \"or      eax, 0B600h\",\n    \"or      eax, 0B60000h\",\n    \"mov     eax, [rax+6Ch]\"\n   ]\n  }\n ],\n \"keybind_7C8CD0\": [\n  {\n   \"at\": \"0x7ff88c7c9416\",\n   \"setup\": [\n    \"or      eax, 1\"\n   ]\n  },\n  {\n   \"at\": \"0x7ff88c7c94a2\",\n   \"setup\": []\n  }\n ]\n}\n",
+    "stderr": ""
+  }
+}

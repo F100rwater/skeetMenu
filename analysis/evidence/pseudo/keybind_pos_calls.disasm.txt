@@ -1,0 +1,15 @@
+0x7ff88c7c8fe7  movss   xmm0, dword ptr [rax+2Ch]
+0x7ff88c7c8feb  addss   xmm0, dword ptr [rcx+34h]
+0x7ff88c7c8ff0  subss   xmm0, [rsp+458h+var_2D0]
+0x7ff88c7c8ff9  subss   xmm0, cs:dword_7FF88CACAC94
+0x7ff88c7c9001  addss   xmm0, [rsp+458h+arg_18]
+0x7ff88c7c900a  movss   xmm1, [rsp+458h+var_2CC]
+0x7ff88c7c9013  movss   dword ptr [rsp+458h+var_438], xmm1
+0x7ff88c7c9019  movss   xmm3, [rsp+458h+var_2D0]
+0x7ff88c7c9022  mov     rax, [rsp+458h+var_400]
+0x7ff88c7c9027  movss   xmm2, dword ptr [rax+48h]
+0x7ff88c7c902c  movaps  xmm1, xmm0
+0x7ff88c7c902f  lea     rcx, [rsp+458h+var_2B0]
+0x7ff88c7c9037  call    sub_7FF88C7F5C40
+0x7ff88c7c903c  mov     [rsp+458h+var_284], 0
+----

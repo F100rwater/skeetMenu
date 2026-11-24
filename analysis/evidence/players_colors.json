@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "d82468067964",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\e99bab476a0b.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "[\n {\n  \"ea\": \"0x7ff88ca539e0\",\n  \"text\": \"tid=%lu base_priority=%ld delta_priority=%ld%s\\r\\n\"\n },\n {\n  \"ea\": \"0x7ff88ca59260\",\n  \"text\": \"plr_wl_color\"\n },\n {\n  \"ea\": \"0x7ff88ca59270\",\n  \"text\": \"plr_wl_color\"\n },\n {\n  \"ea\": \"0x7ff88ca59280\",\n  \"text\": \"plr_wl_color\"\n },\n {\n  \"ea\": \"0x7ff88ca59290\",\n  \"text\": \"plr_wl_color\"\n },\n {\n  \"ea\": \"0x7ff88ca592a0\",\n  \"text\": \"plr_prio_color\"\n },\n {\n  \"ea\": \"0x7ff88ca592b0\",\n  \"text\": \"plr_prio_color\"\n },\n {\n  \"ea\": \"0x7ff88ca592c0\",\n  \"text\": \"plr_prio_color\"\n },\n {\n  \"ea\": \"0x7ff88ca592d0\",\n  \"text\": \"plr_prio_color\"\n },\n {\n  \"ea\": \"0x7ff88ca6a4d0\",\n  \"text\": \"plr_wl_color\"\n },\n {\n  \"ea\": \"0x7ff88ca6a4e0\",\n  \"text\": \"plr_prio_color\"\n },\n {\n  \"ea\": \"0x7ff88caddbe0\",\n  \"text\": \"##plr_search\"\n },\n {\n  \"ea\": \"0x7ff88caddc30\",\n  \"text\": \" ##plr_override_name plr_override_name Custom player name\"\n },\n {\n  \"ea\": \"0x7ff88caddc70\",\n  \"text\": \"Add to whitelist\"\n },\n {\n  \"ea\": \"0x7ff88caddc88\",\n  \"text\": \"High priority\"\n },\n {\n  \"ea\": \"0x7ff88caddd58\",\n  \"text\": \"plr_disablespread\"\n },\n {\n  \"ea\": \"0x7ff88cae1ef0\",\n  \"text\": \"##plr_list\"\n },\n {\n  \"ea\": \"0x7ff88cae1f28\",\n  \"text\": \"plr_wl\"\n },\n {\n  \"ea\": \"0x7ff88cae1f30\",\n  \"text\": \"plr_prio\"\n },\n {\n  \"ea\": \"0x7ff88cae1f40\",\n  \"text\": \"plr_disablevis\"\n },\n {\n  \"ea\": \"0x7ff88cae1fb0\",\n  \"text\": \"plr_override_name\"\n },\n {\n  \"ea\": \"0x7ff88cae1fc8\",\n  \"text\": \"##plr_override_name\"\n },\n {\n  \"ea\": \"0x7ff88cae1fe0\",\n  \"text\": \"plr_wl_color\"\n },\n {\n  \"ea\": \"0x7ff88cae1ff0\",\n  \"text\": \"plr_prio_color\"\n }\n]\n",
+    "stderr": ""
+  }
+}

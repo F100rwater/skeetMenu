@@ -1,0 +1,120 @@
+0x7ff88c819da0  mov  )	[	!rsp!	+	arg_8	]	) *!edx!*
+0x7ff88c819da4  mov  )	[	!rsp!	+	arg_0	]	) *!rcx!*
+0x7ff88c819da9  push  )!rsi!) 
+0x7ff88c819daa  push  )!rdi!) 
+0x7ff88c819dab  mov  )!eax!) *9BD8h*
+0x7ff88c819db0  call  )(00007FF88C986D20__alloca_probe) 
+0x7ff88c819db5  sub  )!rsp!) *!rax!*
+0x7ff88c819db8  lea  )!rdi!) *	[	!rsp!	+	9BE8h	+	var_9B98	]	*
+0x7ff88c819dbd  mov  )!ecx!) *26E2h*
+0x7ff88c819dc2  mov  )!eax!) *0CCCCCCCCh*
+0x7ff88c819dc7  stosd  None None
+0x7ff88c819dc9  mov  )!rcx!) *	[	!rsp!	+	9BE8h	+	arg_0	]	*
+0x7ff88c819dd1  mov  )!rax!) *!cs!	:	(00007FF88CC4D9C0__security_cookie*
+0x7ff88c819dd8  xor  )!rax!) *!rsp!*
+0x7ff88c819ddb  mov  )	[	!rsp!	+	9BE8h	+	var_28	]	) *!rax!*
+0x7ff88c819de3  mov  )	[	!rsp!	+	9BE8h	+	var_1388	]	) *0*
+0x7ff88c819dee  lea  )!rcx!) *(00007FF88CEB102Ebyte_7FF88CEB102E*
+0x7ff88c819df5  call  )(00007FF88C9867B0__CheckForDebuggerJustMyCode) 
+0x7ff88c819dfa  nop   
+0x7ff88c819dfb  mov  )!eax!) *	[	!rsp!	+	9BE8h	+	arg_8	]	*
+0x7ff88c819e02  mov  )	[	!rsp!	+	9BE8h	+	var_1384	]	) *!eax!*
+0x7ff88c819e09  cmp  )	[	!rsp!	+	9BE8h	+	var_1384	]	) *8*
+0x7ff88c819e11  ja  )%(00007FF88C82B747def_7FF88C819E30%) 
+0x7ff88c819e17  movsxd  )!rax!) *	[	!rsp!	+	9BE8h	+	var_1384	]	*
+0x7ff88c819e1f  lea  )!rcx!) *!cs!	:	7FF88C580000h*
+0x7ff88c819e26  mov  )!eax!) *!ds!	:(	(00007FF88C82B770jpt_7FF88C819E30 	-	 7FF88C580000h	)[	!rcx!	+	!rax!	*4]	*
+0x7ff88c819e2d  add  )!rax!) *!rcx!*
+0x7ff88c819e30  jmp  )!rax!) 
+0x7ff88c819e32  lea  )!rax!) *	[	!rsp!	+	9BE8h	+	var_2940	]	*
+0x7ff88c819e3a  mov  )	[	!rsp!	+	9BE8h	+	var_2930	]	) *!rax!*
+0x7ff88c819e42  xorps  )!xmm2!) *!xmm2!*
+0x7ff88c819e45  xorps  )!xmm1!) *!xmm1!*
+0x7ff88c819e48  lea  )!rcx!) *	[	!rsp!	+	9BE8h	+	var_2920	]	*
+0x7ff88c819e50  call  )(00007FF88C6306F0sub_7FF88C6306F0) 
+0x7ff88c819e55  mov  )	[	!rsp!	+	9BE8h	+	var_1380	]	) *!rax!*
+0x7ff88c819e5d  xorps  )!xmm2!) *!xmm2!*
+0x7ff88c819e60  movss  )!xmm1!) *!cs!	:	(00007FF88CA69F88dword_7FF88CA69F88*
+0x7ff88c819e68  lea  )!rcx!) *	[	!rsp!	+	9BE8h	+	var_2928	]	*
+0x7ff88c819e70  call  )(00007FF88C6306F0sub_7FF88C6306F0) 
+0x7ff88c819e75  mov  )	[	!rsp!	+	9BE8h	+	var_1378	]	) *!rax!*
+0x7ff88c819e7d  mov  )!r8!) *	[	!rsp!	+	9BE8h	+	var_1378	]	*
+0x7ff88c819e85  mov  )!rdx!) *	[	!rsp!	+	9BE8h	+	var_1380	]	*
+0x7ff88c819e8d  mov  )!rcx!) *	[	!rsp!	+	9BE8h	+	var_2930	]	*
+0x7ff88c819e95  call  )(00007FF88C7F5BF0sub_7FF88C7F5BF0) 
+0x7ff88c819e9a  lea  )!rcx!) *	[	!rsp!	+	9BE8h	+	var_1688	]	*
+0x7ff88c819ea2  mov  )!rdi!) *!rcx!*
+0x7ff88c819ea5  mov  )!rsi!) *!rax!*
+0x7ff88c819ea8  mov  )!ecx!) *10h*
+0x7ff88c819ead  movsb  None None
+0x7ff88c819eaf  xorps  )!xmm0!) *!xmm0!*
+0x7ff88c819eb2  movss  ) dword ptr  	[	!rsp!	+	9BE8h	+	var_9BB8	]	) *!xmm0!*
+0x7ff88c819eb8  xorps  )!xmm0!) *!xmm0!*
+0x7ff88c819ebb  movss  )	[	!rsp!	+	9BE8h	+	nShowCmd	]	) *!xmm0!*
+0x7ff88c819ec1  xorps  )!xmm0!) *!xmm0!*
+0x7ff88c819ec4  movss  ) dword ptr  	[	!rsp!	+	9BE8h	+	lpDirectory	]	) *!xmm0!*
+0x7ff88c819eca  xorps  )!xmm3!) *!xmm3!*
+0x7ff88c819ecd  mov  )!r8d!) *400000h*
+0x7ff88c819ed3  lea  )!rdx!) *	[	!rsp!	+	9BE8h	+	var_1688	]	*
+0x7ff88c819edb  lea  )!rcx!) *(00007FF88CAD9AE0aWeaponType*
+0x7ff88c819ee2  call  )(00007FF88C7B76D0sub_7FF88C7B76D0) 
+0x7ff88c819ee7  nop   
+0x7ff88c819ee8  mov  )!rax!) *	[	!rsp!	+	9BE8h	+	arg_0	]	*
+0x7ff88c819ef0  mov  )!rax!) *	[	!rax!	+	8	]	*
+0x7ff88c819ef4  mov  )!rax!) *	[	!rax!	+	38h	]	*
+0x7ff88c819ef8  mov  )	[	!rsp!	+	9BE8h	+	var_1370	]	) *!rax!*
+0x7ff88c819f00  lea  )!rax!) *	[	!rsp!	+	9BE8h	+	var_2918	]	*
+0x7ff88c819f08  mov  )	[	!rsp!	+	9BE8h	+	var_28F8	]	) *!rax!*
+0x7ff88c819f10  lea  )!rcx!) *	[	!rsp!	+	9BE8h	+	var_28F0	]	*
+0x7ff88c819f18  call  )(00007FF88C5DFB00sub_7FF88C5DFB00) 
+0x7ff88c819f1d  mov  )	[	!rsp!	+	9BE8h	+	var_1368	]	) *!rax!*
+0x7ff88c819f25  lea  )!rax!) *(00007FF88CAE0244aGlobal_0*
+0x7ff88c819f2c  mov  )	[	!rsp!	+	9BE8h	+	var_9B48	]	) *!rax!*
+0x7ff88c819f34  lea  )!rax!) *(00007FF88CAE0250aAutoSniper*
+0x7ff88c819f3b  mov  )	[	!rsp!	+	9BE8h	+	var_9B40	]	) *!rax!*
+0x7ff88c819f43  lea  )!rax!) *(00007FF88CAE025CaSsg08_1*
+0x7ff88c819f4a  mov  )	[	!rsp!	+	9BE8h	+	var_9B38	]	) *!rax!*
+0x7ff88c819f52  lea  )!rax!) *(00007FF88CAE0264aAwp_2*
+0x7ff88c819f59  mov  )	[	!rsp!	+	9BE8h	+	var_9B30	]	) *!rax!*
+0x7ff88c819f61  lea  )!rax!) *(00007FF88CAE0268aR8Revolver_0*
+0x7ff88c819f68  mov  )	[	!rsp!	+	9BE8h	+	var_9B28	]	) *!rax!*
+0x7ff88c819f70  lea  )!rax!) *(00007FF88CAE0278aDesertEagle*
+0x7ff88c819f77  mov  )	[	!rsp!	+	9BE8h	+	var_9B20	]	) *!rax!*
+0x7ff88c819f7f  lea  )!rax!) *(00007FF88CAE0288aPistol_0*
+0x7ff88c819f86  mov  )	[	!rsp!	+	9BE8h	+	var_9B18	]	) *!rax!*
+0x7ff88c819f8e  lea  )!rax!) *(00007FF88CAE0290aZeus_0*
+0x7ff88c819f95  mov  )	[	!rsp!	+	9BE8h	+	var_9B10	]	) *!rax!*
+0x7ff88c819f9d  lea  )!rax!) *	[	!rsp!	+	9BE8h	+	var_9B08	]	*
+0x7ff88c819fa5  mov  )!r8!) *!rax!*
+0x7ff88c819fa8  lea  )!rdx!) *	[	!rsp!	+	9BE8h	+	var_9B48	]	*
+0x7ff88c819fb0  lea  )!rcx!) *	[	!rsp!	+	9BE8h	+	var_28E8	]	*
+0x7ff88c819fb8  call  )(00007FF88C5E0EC0sub_7FF88C5E0EC0) 
+0x7ff88c819fbd  lea  )!rcx!) *	[	!rsp!	+	9BE8h	+	var_28D8	]	*
+0x7ff88c819fc5  mov  )!rdi!) *!rcx!*
+0x7ff88c819fc8  mov  )!rsi!) *!rax!*
+0x7ff88c819fcb  mov  )!ecx!) *10h*
+0x7ff88c819fd0  movsb  None None
+0x7ff88c819fd2  lea  )!rax!) *	[	!rsp!	+	9BE8h	+	var_1678	]	*
+0x7ff88c819fda  lea  )!rcx!) *	[	!rsp!	+	9BE8h	+	var_28D8	]	*
+0x7ff88c819fe2  mov  )!rdi!) *!rax!*
+0x7ff88c819fe5  mov  )!rsi!) *!rcx!*
+0x7ff88c819fe8  mov  )!ecx!) *10h*
+0x7ff88c819fed  movsb  None None
+0x7ff88c819fef  mov  )!r8!) *	[	!rsp!	+	9BE8h	+	var_1368	]	*
+0x7ff88c819ff7  lea  )!rdx!) *	[	!rsp!	+	9BE8h	+	var_1678	]	*
+0x7ff88c819fff  mov  )!rcx!) *	[	!rsp!	+	9BE8h	+	var_28F8	]	*
+0x7ff88c81a007  call  )(00007FF88C7F5370sub_7FF88C7F5370) 
+0x7ff88c81a00c  mov  )	[	!rsp!	+	9BE8h	+	var_1360	]	) *!rax!*
+0x7ff88c81a014  mov  )!rax!) *	[	!rsp!	+	9BE8h	+	var_1360	]	*
+0x7ff88c81a01c  mov  )	[	!rsp!	+	9BE8h	+	var_1358	]	) *!rax!*
+0x7ff88c81a024  mov  )!rax!) *	[	!rsp!	+	9BE8h	+	var_1358	]	*
+0x7ff88c81a02c  mov  )	[	!rsp!	+	9BE8h	+	var_1350	]	) *!rax!*
+0x7ff88c81a034  mov  )!rax!) *	[	!rsp!	+	9BE8h	+	arg_0	]	*
+0x7ff88c81a03c  mov  )!rax!) *	[	!rax!	]	*
+0x7ff88c81a03f  mov  )!rax!) *	[	!rax!	]	*
+0x7ff88c81a042  add  )!rax!) *140h*
+0x7ff88c81a048  mov  )	[	!rsp!	+	9BE8h	+	var_1348	]	) *!rax!*
+0x7ff88c81a050  lea  )!rdx!) *(00007FF88CAE0298aRageActiveWeap_2*
+0x7ff88c81a057  lea  )!rcx!) *	[	!rsp!	+	9BE8h	+	var_9B70	]	*
+0x7ff88c81a05c  call  )(00007FF88C591570sub_7FF88C591570) 
+0x7ff88c81a061  nop   

@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "fd7cfca46e73",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\5d192cd1c20d.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "0x7FF88C7B7CE2  mov     rcx, [rsp+0B68h+var_230]\n0x7FF88C7B7CEA  call    sub_7FF88C7B12B0\n0x7FF88C7B7CEF  nop\n0x7FF88C7B7CF0  lea     rcx, [rsp+0B68h+var_9F0]\n0x7FF88C7B7CF8  call    sub_7FF88C7B3670\n0x7FF88C7B7CFD  movss   xmm0, [rsp+0B68h+var_9D0]\n0x7FF88C7B7D06  addss   xmm0, [rsp+0B68h+arg_30]\n0x7FF88C7B7D0F  movss   [rsp+0B68h+var_9D0], xmm0\n0x7FF88C7B7D18  lea     rcx, [rsp+0B68h+var_9D0]\n0x7FF88C7B7D20  call    sub_7FF88C7B36C0\n0x7FF88C7B7D25  nop\n0x7FF88C7B7D26  call    sub_7FF88C6689B0\n0x7FF88C7B7D2B  movzx   eax, byte ptr [rax+14h]\n0x7FF88C7B7D2F  test    eax, eax\n0x7FF88C7B7D31  jz      short loc_7FF88C7B7D90\n0x7FF88C7B7D33  call    sub_7FF88C6689B0\n0x7FF88C7B7D38  movzx   eax, byte ptr [rax+15h]\n0x7FF88C7B7D3C  test    eax, eax\n0x7FF88C7B7D3E  jz      short loc_7FF88C7B7D55\n0x7FF88C7B7D40  call    sub_7FF88C6689B0\n0x7FF88C7B7D45  movss   xmm0, dword ptr [rax+10h]\n0x7FF88C7B7D4A  movss   [rsp+0B68h+var_228], xmm0\n0x7FF88C7B7D53  jmp     short loc_7FF88C7B7D68\n0x7FF88C7B7D55  call    sub_7FF88C6689B0\n0x7FF88C7B7D5A  movss   xmm0, dword ptr [rax+0Ch]\n0x7FF88C7B7D5F  movss   [rsp+0B68h+var_228], xmm0\n0x7FF88C7B7D68  cvttss2si eax, [rsp+0B68h+var_228]\n0x7FF88C7B7D71  cvtsi2ss xmm0, eax\n0x7FF88C7B7D75  mov     rax, [rsp+0B68h+var_B18]\n0x7FF88C7B7D7A  movss   xmm1, dword ptr [rax+54h]\n0x7FF88C7B7D7F  addss   xmm1, xmm0\n",
+    "stderr": ""
+  }
+}

@@ -1,0 +1,27 @@
+0x7ff88c7f5690  movss   [rsp+arg_10], xmm2
+0x7ff88c7f5696  movss   [rsp+arg_8], xmm1
+0x7ff88c7f569c  mov     [rsp+arg_0], rcx
+0x7ff88c7f56a1  push    rdi
+0x7ff88c7f56a2  sub     rsp, 20h
+0x7ff88c7f56a6  lea     rcx, unk_7FF88CEB0EC9
+0x7ff88c7f56ad  call    __CheckForDebuggerJustMyCode
+0x7ff88c7f56b2  movss   xmm0, [rsp+28h+arg_8]
+0x7ff88c7f56b8  subss   xmm0, cs:X
+0x7ff88c7f56c0  mulss   xmm0, cs:dword_7FF88CACAC68
+0x7ff88c7f56c8  mov     rax, [rsp+28h+arg_0]
+0x7ff88c7f56cd  movss   dword ptr [rax], xmm0
+0x7ff88c7f56d1  mov     rax, [rsp+28h+arg_0]
+0x7ff88c7f56d6  movss   xmm0, [rsp+28h+arg_8]
+0x7ff88c7f56dc  subss   xmm0, dword ptr [rax]
+0x7ff88c7f56e0  subss   xmm0, cs:X
+0x7ff88c7f56e8  divss   xmm0, cs:dword_7FF88CACAC7C
+0x7ff88c7f56f0  mov     rax, [rsp+28h+arg_0]
+0x7ff88c7f56f5  movss   dword ptr [rax+4], xmm0
+0x7ff88c7f56fa  mov     rax, [rsp+28h+arg_0]
+0x7ff88c7f56ff  movss   xmm0, [rsp+28h+arg_10]
+0x7ff88c7f5705  movss   dword ptr [rax+8], xmm0
+0x7ff88c7f570a  mov     rax, [rsp+28h+arg_0]
+0x7ff88c7f570f  add     rsp, 20h
+0x7ff88c7f5713  pop     rdi
+0x7ff88c7f5714  retn
+0x7ff88c7f5715  align 20h

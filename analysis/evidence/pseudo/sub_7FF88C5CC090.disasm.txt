@@ -1,0 +1,12 @@
+0x7ff88c5cc090  mov     [rsp+arg_8], rdx
+0x7ff88c5cc095  mov     [rsp+arg_0], rcx
+0x7ff88c5cc09a  push    rdi
+0x7ff88c5cc09b  sub     rsp, 20h
+0x7ff88c5cc09f  lea     rcx, byte_7FF88CEAD2DB
+0x7ff88c5cc0a6  call    __CheckForDebuggerJustMyCode
+0x7ff88c5cc0ab  mov     rdx, [rsp+28h+arg_8]
+0x7ff88c5cc0b0  mov     rcx, [rsp+28h+arg_0]
+0x7ff88c5cc0b5  call    sub_7FF88C5EE480
+0x7ff88c5cc0ba  add     rsp, 20h
+0x7ff88c5cc0be  pop     rdi
+0x7ff88c5cc0bf  retn

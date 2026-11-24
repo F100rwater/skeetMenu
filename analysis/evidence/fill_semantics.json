@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "9a55b59a373c",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\b81cd6883647.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\fill_89D7C0.c\", \"head\": \"// Hidden C++ exception states: #wind=1\\n__int64 __fastcall sub_7FF88C89D7C0(__int64 a1, __int64 a2, __int64 a3, int a4)\\n{\\n  char *v4; // rdi\\n  __int64 i; // rcx\\n  char v7; // [rsp+20h] [rbp-138h] BYREF\\n  _QWORD v8[4]; // [rsp+28h] [rbp-130h] BYREF\\n  _BYTE v9[32]; // [rsp+48h] [rbp-110h] BYREF\\n  _BYTE v10[32]; // [rsp+68h] [rbp-F0h] BYREF\\n  _BYTE v11[16]; // [rsp+88h] [rbp-D0h] BYREF\\n  _BYTE v12[12]; // [rsp+98h] [rbp-C0h] BYREF\\n  _BYTE v13[12]; // [rsp+A4h] [rbp-B4h] BYREF\\n  _BYTE v14[12]; // [rsp+B0h] [rbp-A8h] BYREF\\n  _BYTE v15[12]; // [rsp+BCh] [rbp-9Ch] BYREF\\n  _BYTE v16[16]; // [rsp+C8h] [rbp-90h] BYREF\\n  _BYTE v17[32]; // [rsp+D8h] [rbp-80h] BYREF\\n  _BYTE v18[8]; // [rsp+F8h] [rbp-60h] BYREF\\n  _BYTE v19[16]; // [rsp+100h] [rbp-58h] BYREF\\n  __int128 v20; // [rsp+110h] [rbp-48h]\\n  __int128 v21; // [rsp+120h] [rbp-38h] BYREF\\n  __int64 v22; // [rsp+130h] [rbp-28h]\\n  int v25; // [rsp+178h] [rbp+20h] BYREF\\n\\n  v25 = a4;\\n  v4 = &v7;\\n  for ( i = 74; i != 0; --i )\\n  {\\n    *(_DWORD *)v4 = -858993460;\\n    v4 += 4;\\n  }\\n  _CheckForDebuggerJustMyCode(byte_7FF88CEB18E3);\\n  v8[0] = a2;\\n  sub_7FF88C6306F0(v9);\\n  sub_7FF88C6306F0(v10);\\n  sub_7FF88C6306F0(v11);\\n  v22 = sub_7FF88C8B0DE0(v18);\\n  sub_7FF88C8AAC30(v12, v8, &v25);\\n  sub_7FF88C8AAC30(v13, v9, &v25);\\n  sub_7FF88C8AAC30(v14, v10, &v25);\\n  sub_7FF88C8AAC30(v15, v11, &v25);\\n  v20 = *(_OWORD *)sub_7FF88C8B0E70(v19, v12, v16);\\n  v21 = v20;\\n  sub_7FF88C8B10B0(v17, &v21, v22);\\n  sub_7FF88C8A75B0(a1, v17, 5);\\n  return sub_7FF88C8B2300(v1\"}\n",
+    "stderr": ""
+  }
+}

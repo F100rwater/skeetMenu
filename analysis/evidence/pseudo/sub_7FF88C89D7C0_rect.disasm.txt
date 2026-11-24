@@ -1,0 +1,87 @@
+0x7ff88c89d7c0  mov     [rsp+arg_18], r9d
+0x7ff88c89d7c5  mov     [rsp+arg_10], r8
+0x7ff88c89d7ca  mov     [rsp+arg_8], rdx
+0x7ff88c89d7cf  mov     [rsp+arg_0], rcx
+0x7ff88c89d7d4  push    rsi
+0x7ff88c89d7d5  push    rdi
+0x7ff88c89d7d6  sub     rsp, 148h
+0x7ff88c89d7dd  lea     rdi, [rsp+158h+var_138]
+0x7ff88c89d7e2  mov     ecx, 4Ah ; 'J'
+0x7ff88c89d7e7  mov     eax, 0CCCCCCCCh
+0x7ff88c89d7ec  rep stosd
+0x7ff88c89d7ee  mov     rcx, [rsp+158h+arg_0]
+0x7ff88c89d7f6  mov     rax, cs:__security_cookie
+0x7ff88c89d7fd  xor     rax, rsp
+0x7ff88c89d800  mov     [rsp+158h+var_20], rax
+0x7ff88c89d808  lea     rcx, byte_7FF88CEB18E3
+0x7ff88c89d80f  call    __CheckForDebuggerJustMyCode
+0x7ff88c89d814  mov     rax, [rsp+158h+arg_8]
+0x7ff88c89d81c  mov     [rsp+158h+var_130], rax
+0x7ff88c89d821  movss   xmm0, dword ptr [rsp+158h+arg_8]
+0x7ff88c89d82a  addss   xmm0, dword ptr [rsp+158h+arg_10]
+0x7ff88c89d833  movss   xmm2, dword ptr [rsp+158h+arg_8+4]
+0x7ff88c89d83c  movaps  xmm1, xmm0
+0x7ff88c89d83f  lea     rcx, [rsp+158h+var_110]
+0x7ff88c89d844  call    sub_7FF88C6306F0
+0x7ff88c89d849  movss   xmm0, dword ptr [rsp+158h+arg_8+4]
+0x7ff88c89d852  addss   xmm0, dword ptr [rsp+158h+arg_10+4]
+0x7ff88c89d85b  movaps  xmm2, xmm0
+0x7ff88c89d85e  movss   xmm1, dword ptr [rsp+158h+arg_8]
+0x7ff88c89d867  lea     rcx, [rsp+158h+var_F0]
+0x7ff88c89d86c  call    sub_7FF88C6306F0
+0x7ff88c89d871  movss   xmm0, dword ptr [rsp+158h+arg_8]
+0x7ff88c89d87a  addss   xmm0, dword ptr [rsp+158h+arg_10]
+0x7ff88c89d883  movss   xmm1, dword ptr [rsp+158h+arg_8+4]
+0x7ff88c89d88c  addss   xmm1, dword ptr [rsp+158h+arg_10+4]
+0x7ff88c89d895  movaps  xmm2, xmm1
+0x7ff88c89d898  movaps  xmm1, xmm0
+0x7ff88c89d89b  lea     rcx, [rsp+158h+var_D0]
+0x7ff88c89d8a3  call    sub_7FF88C6306F0
+0x7ff88c89d8a8  nop
+0x7ff88c89d8a9  lea     rcx, [rsp+158h+var_60]
+0x7ff88c89d8b1  call    sub_7FF88C8B0DE0
+0x7ff88c89d8b6  mov     [rsp+158h+var_28], rax
+0x7ff88c89d8be  lea     r8, [rsp+158h+arg_18]
+0x7ff88c89d8c6  lea     rdx, [rsp+158h+var_130]
+0x7ff88c89d8cb  lea     rcx, [rsp+158h+var_C0]
+0x7ff88c89d8d3  call    sub_7FF88C8AAC30
+0x7ff88c89d8d8  lea     r8, [rsp+158h+arg_18]
+0x7ff88c89d8e0  lea     rdx, [rsp+158h+var_110]
+0x7ff88c89d8e5  lea     rcx, [rsp+158h+var_B4]
+0x7ff88c89d8ed  call    sub_7FF88C8AAC30
+0x7ff88c89d8f2  lea     r8, [rsp+158h+arg_18]
+0x7ff88c89d8fa  lea     rdx, [rsp+158h+var_F0]
+0x7ff88c89d8ff  lea     rcx, [rsp+158h+var_A8]
+0x7ff88c89d907  call    sub_7FF88C8AAC30
+0x7ff88c89d90c  lea     r8, [rsp+158h+arg_18]
+0x7ff88c89d914  lea     rdx, [rsp+158h+var_D0]
+0x7ff88c89d91c  lea     rcx, [rsp+158h+var_9C]
+0x7ff88c89d924  call    sub_7FF88C8AAC30
+0x7ff88c89d929  lea     rax, [rsp+158h+var_90]
+0x7ff88c89d931  mov     r8, rax
+0x7ff88c89d934  lea     rdx, [rsp+158h+var_C0]
+0x7ff88c89d93c  lea     rcx, [rsp+158h+var_58]
+0x7ff88c89d944  call    sub_7FF88C8B0E70
+0x7ff88c89d949  lea     rcx, [rsp+158h+var_48]
+0x7ff88c89d951  mov     rdi, rcx
+0x7ff88c89d954  mov     rsi, rax
+0x7ff88c89d957  mov     ecx, 10h
+0x7ff88c89d95c  rep movsb
+0x7ff88c89d95e  lea     rax, [rsp+158h+var_38]
+0x7ff88c89d966  lea     rcx, [rsp+158h+var_48]
+0x7ff88c89d96e  mov     rdi, rax
+0x7ff88c89d971  mov     rsi, rcx
+0x7ff88c89d974  mov     ecx, 10h
+0x7ff88c89d979  rep movsb
+0x7ff88c89d97b  mov     r8, [rsp+158h+var_28]
+0x7ff88c89d983  lea     rdx, [rsp+158h+var_38]
+0x7ff88c89d98b  lea     rcx, [rsp+158h+var_80]
+0x7ff88c89d993  call    sub_7FF88C8B10B0
+0x7ff88c89d998  nop
+0x7ff88c89d999  mov     r8d, 5
+0x7ff88c89d99f  lea     rdx, [rsp+158h+var_80]
+0x7ff88c89d9a7  mov     rcx, [rsp+158h+arg_0]
+0x7ff88c89d9af  call    sub_7FF88C8A75B0
+0x7ff88c89d9b4  nop
+0x7ff88c89d9b5  lea     rcx, [rsp+158h+var_80]
+0x7ff88c89d9bd  call    sub_7FF88C8B2300

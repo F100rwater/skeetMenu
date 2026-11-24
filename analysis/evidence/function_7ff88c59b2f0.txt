@@ -1,0 +1,41 @@
+
+/sessions/trusting-gallant-babbage/mnt/gs_imgui/gs (1)_dump.dll:     file format pei-x86-64
+
+
+Disassembly of section .text:
+
+00007ff88c59b2f0 <.text+0x1a2f0>:
+    7ff88c59b2f0:	40 57                	rex push rdi
+    7ff88c59b2f2:	48 83 ec 40          	sub    rsp,0x40
+    7ff88c59b2f6:	48 8d 0d 55 1e 91 00 	lea    rcx,[rip+0x911e55]        # 0x7ff88cead152
+    7ff88c59b2fd:	e8 ae b4 3e 00       	call   0x7ff88c9867b0
+    7ff88c59b302:	90                   	nop
+    7ff88c59b303:	48 83 3d cd ef 6b 00 	cmp    QWORD PTR [rip+0x6befcd],0x0        # 0x7ff88cc5a2d8
+    7ff88c59b30a:	00 
+    7ff88c59b30b:	75 64                	jne    0x7ff88c59b371
+    7ff88c59b30d:	b9 50 02 00 00       	mov    ecx,0x250
+    7ff88c59b312:	e8 89 ba 3e 00       	call   0x7ff88c986da0
+    7ff88c59b317:	48 89 44 24 28       	mov    QWORD PTR [rsp+0x28],rax
+    7ff88c59b31c:	48 83 7c 24 28 00    	cmp    QWORD PTR [rsp+0x28],0x0
+    7ff88c59b322:	74 2e                	je     0x7ff88c59b352
+    7ff88c59b324:	ba 50 02 00 00       	mov    edx,0x250
+    7ff88c59b329:	48 8b 4c 24 28       	mov    rcx,QWORD PTR [rsp+0x28]
+    7ff88c59b32e:	e8 0d eb ff ff       	call   0x7ff88c599e40
+    7ff88c59b333:	48 8b 7c 24 28       	mov    rdi,QWORD PTR [rsp+0x28]
+    7ff88c59b338:	33 c0                	xor    eax,eax
+    7ff88c59b33a:	b9 50 02 00 00       	mov    ecx,0x250
+    7ff88c59b33f:	f3 aa                	rep stos BYTE PTR es:[rdi],al
+    7ff88c59b341:	48 8b 4c 24 28       	mov    rcx,QWORD PTR [rsp+0x28]
+    7ff88c59b346:	e8 15 69 ff ff       	call   0x7ff88c591c60
+    7ff88c59b34b:	48 89 44 24 30       	mov    QWORD PTR [rsp+0x30],rax
+    7ff88c59b350:	eb 09                	jmp    0x7ff88c59b35b
+    7ff88c59b352:	48 c7 44 24 30 00 00 	mov    QWORD PTR [rsp+0x30],0x0
+    7ff88c59b359:	00 00 
+    7ff88c59b35b:	48 8b 44 24 30       	mov    rax,QWORD PTR [rsp+0x30]
+    7ff88c59b360:	48 89 44 24 20       	mov    QWORD PTR [rsp+0x20],rax
+    7ff88c59b365:	48 8b 44 24 20       	mov    rax,QWORD PTR [rsp+0x20]
+    7ff88c59b36a:	48 89 05 67 ef 6b 00 	mov    QWORD PTR [rip+0x6bef67],rax        # 0x7ff88cc5a2d8
+    7ff88c59b371:	48 8b 05 60 ef 6b 00 	mov    rax,QWORD PTR [rip+0x6bef60]        # 0x7ff88cc5a2d8
+    7ff88c59b378:	48 83 c4 40          	add    rsp,0x40
+    7ff88c59b37c:	5f                   	pop    rdi
+    7ff88c59b37d:	c3                   	ret    

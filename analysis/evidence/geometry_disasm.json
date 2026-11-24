@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "30b3793ed2f4",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\78d45248b715.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\n \"7E18A0\": {\n  \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\geo_7E18A0.disasm.txt\",\n  \"lines\": 1501,\n  \"size\": 9038\n },\n \"7E3BF0\": {\n  \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\geo_7E3BF0.disasm.txt\",\n  \"lines\": 1487,\n  \"size\": 9029\n },\n \"7C0A00\": {\n  \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\geo_7C0A00.disasm.txt\",\n  \"lines\": 186,\n  \"size\": 986\n },\n \"7CD440\": {\n  \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\geo_7CD440.disasm.txt\",\n  \"lines\": 1956,\n  \"size\": 11525\n }\n}\n",
+    "stderr": ""
+  }
+}

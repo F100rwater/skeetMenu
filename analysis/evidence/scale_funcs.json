@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "89ced768381a",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\f08fc43ff4b4.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\n \"8959B0\": {\n  \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\scale_8959B0.c\",\n  \"len\": 570,\n  \"head\": \"float __fastcall sub_7FF88C8959B0(int a1)\\n{\\n  int v2; // [rsp+34h] [rbp-14h]\\n\\n  _CheckForDebuggerJustMyCode(byte_7FF88CEB18E3);\\n  if ( a1 < 0 || a1 >= (int)sub_7FF88C895980() )\\n    a1 = 0;\\n  if ( flt_7FF88CAF4A00[a1] > *(float *)&dword_7FF88CA69F60 )\\n    return flt_7FF88CAF4A00[a1];\\n  sub_7FF88C895900();\\n  *(float *)&v2 = sub_7FF88C69F2B0() / *(float *)&dword_7FF88CA771A4;\\n  if ( *(float *)&dword_7FF88CA57BA4 > *(float *)&v2 )\\n    v2 = dword_7FF88CA57BA4;\\n  if ( *(float *)&v2 > *(float *)&dword_7FF88CA771A0 )\\n    v2 = dword_7FF88CA771A0;\\n  return *(float *)&v2;\\n}\\n\"\n },\n \"8A9F60\": {\n  \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\scale_8A9F60.c\",\n  \"len\": 638,\n  \"head\": \"__int64 __fastcall sub_7FF88C8A9F60(__int64 a1)\\n{\\n  __int64 *v1; // rdi\\n  __int64 i; // rcx\\n  __int64 v4; // [rsp+20h] [rbp-148h] BYREF\\n  CHAR Buffer[288]; // [rsp+30h] [rbp-138h] BYREF\\n  int v6; // [rsp+150h] [rbp-18h]\\n\\n  v1 = &v4;\\n  for ( i = 80; i != 0; --i )\\n  {\\n    *(_DWORD *)v1 = -858993460;\\n    v1 = (__int64 *)((char *)v1 + 4);\\n  }\\n  v6 = 0;\\n  _CheckForDebuggerJustMyCode(byte_7FF88CEB18E3);\\n  memset(Buffer, 0, 0x104u);\\n  if ( GetTempPathA(0x104u, Buffer) != 0 && Buffer[0] != 0 )\\n  {\\n    sub_7FF88C591570(a1, Buffer);\\n    v6 |= 1u;\\n    return a1;\\n  }\\n  else\\n  {\\n    sub_7FF88C591570(a1, asc_7FF88CAF49F8);\\n    return a1;\\n  }\\n}\\n\"\n }\n}\n",
+    "stderr": ""
+  }
+}

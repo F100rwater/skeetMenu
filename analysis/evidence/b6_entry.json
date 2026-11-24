@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "c06c13bfc5e5",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\5306d775567e.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\n \"entries\": [\n  {\n   \"ord\": 140705487423472,\n   \"ea\": \"0x7ff88c9887f0\",\n   \"name\": \"DllEntryPoint\"\n  }\n ],\n \"shutdown_752AD0\": {\n  \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\shutdown_752AD0.c\",\n  \"head\": \"__int64 sub_7FF88C752AD0()\\n{\\n  __int64 v0; // rax\\n  __int64 v1; // rax\\n  __int64 v2; // rax\\n  __int64 v3; // rax\\n  HWND hWnd; // [rsp+20h] [rbp-18h]\\n\\n  _CheckForDebuggerJustMyCode(byte_7FF88CEAF5F3);\\n  v0 = sub_7FF88C59B2F0();\\n  sub_7FF88C5B07A0(v0);\\n  sub_7FF88C6025B0(&unk_7FF88CE0CAD8, 0, 3);\\n  sub_7FF88C6025B0(&unk_7FF88CC5CCC1, 0, 3);\\n  sub_7FF88C6025B0(&unk_7FF88CC5CCC0, 0, 3);\\n  sub_7FF88C75D060();\\n  sub_7FF88C588E70();\\n  sub_7FF88C96B2A0();\\n  sub_7FF88C91FFE0();\\n  sub_7FF88C940BF0();\\n  sub_7FF88C913F70();\\n  sub_7FF88C91B830();\\n  sub_7FF88C761FC0(0);\\n  sub_7FF88C7619C0();\\n  sub_7FF88C983DA0();\\n  if ( qword_7FF88CE0CAD0 != 0 )\\n  {\\n    (*(void (__fastcall **)(__int64))(*(_QWORD *)qword_7\"\n }\n}\n",
+    "stderr": ""
+  }
+}

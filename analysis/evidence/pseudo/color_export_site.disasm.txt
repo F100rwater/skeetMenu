@@ -1,0 +1,46 @@
+0x7ff88c5b6440  call    sub_7FF88C5E9C60
+0x7ff88c5b6441  nop
+0x7ff88c5b6442  lea     rcx, [rsp+38A8h+var_1818]
+0x7ff88c5b644a  call    sub_7FF88C592D60
+0x7ff88c5b644f  nop
+0x7ff88c5b6450  lea     rcx, [rsp+38A8h+var_1840]
+0x7ff88c5b6458  call    sub_7FF88C592D60
+0x7ff88c5b645d  nop
+0x7ff88c5b645e  lea     rcx, [rsp+38A8h+var_1868]
+0x7ff88c5b6466  call    sub_7FF88C592D60
+0x7ff88c5b646b  nop
+0x7ff88c5b646c  lea     rdx, dword_7FF88CC46A58
+0x7ff88c5b6473  lea     rcx, [rsp+38A8h+var_17F0]
+0x7ff88c5b647b  call    sub_7FF88C5C1240
+0x7ff88c5b6480  mov     [rsp+38A8h+var_328], rax
+0x7ff88c5b6488  mov     rax, [rsp+38A8h+var_328]
+0x7ff88c5b6490  mov     [rsp+38A8h+var_320], rax
+0x7ff88c5b6498  mov     r8, [rsp+38A8h+var_320]
+0x7ff88c5b64a0  lea     rdx, aCChamsPlayerCo; "c|chams_player_col="
+0x7ff88c5b64a7  lea     rcx, [rsp+38A8h+var_17C8]
+0x7ff88c5b64af  call    sub_7FF88C5CC430
+0x7ff88c5b64b4  mov     [rsp+38A8h+var_318], rax
+0x7ff88c5b64bc  mov     rax, [rsp+38A8h+var_318]
+0x7ff88c5b64c4  mov     [rsp+38A8h+var_310], rax
+0x7ff88c5b64cc  lea     r8, asc_7FF88CA5DB80; "\n"
+0x7ff88c5b64d3  mov     rdx, [rsp+38A8h+var_310]
+0x7ff88c5b64db  lea     rcx, [rsp+38A8h+var_17A0]
+0x7ff88c5b64e3  call    sub_7FF88C5CC2F0
+0x7ff88c5b64e8  mov     [rsp+38A8h+var_308], rax
+0x7ff88c5b64f0  mov     rax, [rsp+38A8h+var_308]
+0x7ff88c5b64f8  mov     [rsp+38A8h+var_300], rax
+0x7ff88c5b6500  mov     rdx, [rsp+38A8h+var_300]
+0x7ff88c5b6508  lea     rcx, [rsp+38A8h+var_3860]
+0x7ff88c5b650d  call    sub_7FF88C5E9C60
+0x7ff88c5b6512  nop
+0x7ff88c5b6513  lea     rcx, [rsp+38A8h+var_17A0]
+0x7ff88c5b651b  call    sub_7FF88C592D60
+0x7ff88c5b6520  nop
+0x7ff88c5b6521  lea     rcx, [rsp+38A8h+var_17C8]
+0x7ff88c5b6529  call    sub_7FF88C592D60
+0x7ff88c5b652e  nop
+0x7ff88c5b652f  lea     rcx, [rsp+38A8h+var_17F0]
+0x7ff88c5b6537  call    sub_7FF88C592D60
+0x7ff88c5b653c  nop
+0x7ff88c5b653d  lea     rdx, dword_7FF88CC46A68
+----

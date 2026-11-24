@@ -1,0 +1,27 @@
+{
+  "database": {
+    "instance_id": "c1fe20c03364",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\e79753da8f0d.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\n \"0x7ff88c8959b0\": [\n  \"7FF88C8959B0: mov     [rsp+arg_0], ecx\",\n  \"7FF88C8959B4: push    rdi\",\n  \"7FF88C8959B5: sub     rsp, 40h\",\n  \"7FF88C8959B9: lea     rcx, unk_7FF88CEB18E3\",\n  \"7FF88C8959C0: call    __CheckForDebuggerJustMyCode\",\n  \"7FF88C8959C5: nop\",\n  \"7FF88C8959C6: cmp     [rsp+48h+arg_0], 0\",\n  \"7FF88C8959CB: jl      short loc_7FF88C8959D8\",\n  \"7FF88C8959CD: call    sub_7FF88C895980\",\n  \"7FF88C8959D2: cmp     [rsp+48h+arg_0], eax\",\n  \"7FF88C8959D6: jl      short loc_7FF88C8959E0\",\n  \"7FF88C8959D8: mov     [rsp+48h+arg_0], 0\",\n  \"7FF88C8959E0: movsxd  rax, [rsp+48h+arg_0]\",\n  \"7FF88C8959E5: lea     rcx, unk_7FF88CAF4A00\",\n  \"7FF88C8959EC: movss   xmm0, dword ptr [rcx+rax*4]\",\n  \"7FF88C8959F1: movss   [rsp+48h+var_18], xmm0\",\n  \"7FF88C8959F7: movss   xmm0, [rsp+48h+var_18]\",\n  \"7FF88C8959FD: comiss  xmm0, cs:dword_7FF88CA69F60\",\n  \"7FF88C895A04: jbe     short loc_7FF88C895A0E\",\n  \"7FF88C895A06: movss   xmm0, [rsp+48h+var_18]\",\n  \"7FF88C895A0C: jmp     short loc_7FF88C895A76\",\n  \"7FF88C895A0E: call    sub_7FF88C895900\",\n  \"7FF88C895A13: mulss   xmm0, cs:dword_7FF88CA771A4\",\n  \"7FF88C895A1B: addss   xmm0, cs:dword_7FF88CA69F70\",\n  \"7FF88C895A23: call    sub_7FF88C69F2B0\",\n  \"7FF88C895A28: divss   xmm0, cs:dword_7FF88CA771A4\",\n  \"7FF88C895A30: movss   [rsp+48h+var_14], xmm0\",\n  \"7FF88C895A36: movss   xmm0, cs:dword_7FF88CA57BA4\",\n  \"7FF88C895A3E: comiss  xmm0, [rsp+48h+var_14]\",\n  \"7FF88C895A43: jbe     short loc_7FF88C895A53\",\n  \"7FF88C895A45: movss   xmm0, cs:dword_7FF88CA57BA4\",\n  \"7FF88C895A4D: movss   [rsp+48h+var_14], xmm0\",\n  \"7FF88C895A53: movss   xmm0, [rsp+48h+var_14]\",\n  \"7FF88C895A59: comiss  xmm0, cs:dword_7FF88CA771A0\",\n  \"7FF88C895A60: jbe     short loc_7FF88C895A70\",\n  \"7FF88C895A62: movss   xmm0, cs:dword_7FF88CA771A0\",\n  \"7FF88C895A6A: movss   [rsp+48h+var_14], xmm0\",\n  \"7FF88C895A70: movss   xmm0, [rsp+48h+var_14]\",\n  \"7FF88C895A76: add     rsp, 40h\",\n  \"7FF88C895A7A: pop     rdi\",\n  \"7FF88C895A7B: retn\"\n ],\n \"0x7ff88c895900\": [\n  \"7FF88C895900: push    rdi\",\n  \"7FF88C895902: sub     rsp, 50h\",\n  \"7FF88C895906: lea     rcx, unk_7FF88CEB18E3\",\n  \"7FF88C89590D: call    __CheckForDebuggerJustMyCode\",\n  \"7FF88C895912: mov     [rsp+58h+var_28], 60h ; '`'\",\n  \"7FF88C89591A: xor     ecx, ecx; hWnd\",\n  \"7FF88C89591C: call    cs:__imp_GetDC; USER32\",\n  \"7FF88C895922: mov     [rsp+58h+hdc], rax\",\n  \"7FF88C895927: cmp     [rsp+58h+hdc], 0\",\n  \"7FF88C89592D: jz      short loc_7FF88C895960\",\n  \"7FF88C89592F: mov     edx, 58h ; 'X'; index\",\n  \"7FF88C895934: mov     rcx, [rsp+58h+hdc]; hdc\",\n  \"7FF88C895939: call    cs:__imp_GetDeviceCaps; GDI32\",\n  \"7FF88C89593F: mov     [rsp+58h+var_18], eax\",\n  \"7FF88C895943: mov     rdx, [rsp+58h+hdc]; hDC\",\n  \"7FF88C895948: xor     ecx, ecx; hWnd\",\n  \"7FF88C89594A: call    cs:__imp_ReleaseDC; USER32\",\n  \"7FF88C895950: nop\",\n  \"7FF88C895951: cmp     [rsp+58h+var_18], 0\",\n  \"7FF88C895956: jle     short loc_7FF88C895960\",\n  \"7FF88C895958: mov     eax, [rsp+58h+var_18]\",\n  \"7FF88C89595C: mov     [rsp+58h+var_28], eax\",\n  \"7FF88C895960: cvtsi2ss xmm0, [rsp+58h+var_28]\",\n  \"7FF88C895966: divss   xmm0, cs:dword_7FF88CABB52C\",\n  \"7FF88C89596E: add     rsp, 50h\",\n  \"7FF88C895972: pop     rdi\",\n  \"7FF88C895973: retn\"\n ],\n \"0x7ff88c69f2b0\": [\n  \"7FF88C69F2B0: movss   [rsp+X], xmm0\",\n  \"7FF88C69F2B6: push    rdi\",\n  \"7FF88C69F2B7: sub     rsp, 30h\",\n  \"7FF88C69F2BB: lea     rcx, unk_7FF88CEADFED\",\n  \"7FF88C69F2C2: call    __CheckForDebuggerJustMyCode\",\n  \"7FF88C69F2C7: movss   xmm0, [rsp+38h+X]; X\",\n  \"7FF88C69F2CD: call    floorf\",\n  \"7FF88C69F2D2: add     rsp, 30h\",\n  \"7FF88C69F2D6: pop     rdi\",\n  \"7FF88C69F2D7: retn\"\n ]\n}\n",
+    "stderr": ""
+  },
+  "isolation": {
+    "source": "C:\\work\\gs_imgui\\gs (1)_dump.dll.i64",
+    "opened": "C:\\Users\\hj4kleet\\AppData\\Local\\Temp\\ida-re-gs (1)_dump.dll-2joo0k8r\\gs (1)_dump.dll.i64",
+    "copied": [
+      "C:\\work\\gs_imgui\\gs (1)_dump.dll.i64"
+    ],
+    "ignored": [],
+    "master_unchanged": true,
+    "saved": false,
+    "kept_copy": false
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "06aa6bf42c7a",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\4a683cc18671.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "[\n {\n  \"ea\": \"0x7FF88CA5D9A0\",\n  \"s\": \"b|sc_cpen_k=\"\n },\n {\n  \"ea\": \"0x7FF88CA5DFD8\",\n  \"s\": \"b|sc_cpen_k=\"\n },\n {\n  \"ea\": \"0x7FF88CA5E6A8\",\n  \"s\": \"sc_cpen_k\"\n },\n {\n  \"ea\": \"0x7FF88CA5E6B8\",\n  \"s\": \"sc_cpen_k\"\n },\n {\n  \"ea\": \"0x7FF88CADDAA8\",\n  \"s\": \"Override skin colors\"\n },\n {\n  \"ea\": \"0x7FF88CAE1DD0\",\n  \"s\": \"##sc_cp1\"\n },\n {\n  \"ea\": \"0x7FF88CAE1DE0\",\n  \"s\": \"##sc_cp2\"\n },\n {\n  \"ea\": \"0x7FF88CAE1DF0\",\n  \"s\": \"##sc_cp3\"\n },\n {\n  \"ea\": \"0x7FF88CAE1E00\",\n  \"s\": \"##sc_cp4\"\n }\n]\n",
+    "stderr": ""
+  }
+}

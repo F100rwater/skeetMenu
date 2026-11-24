@@ -1,0 +1,23 @@
+
+/sessions/trusting-gallant-babbage/mnt/gs_imgui/gs (1)_dump.dll:     file format pei-x86-64
+
+Sections:
+Idx Name          Size      VMA               LMA               File off  Algn
+  0 .text         004d0600  00007ff88c581000  00007ff88c581000  00000400  2**4
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+  1 .rdata        0014fa00  00007ff88ca52000  00007ff88ca52000  004d0a00  2**4
+                  CONTENTS, ALLOC, LOAD, DATA
+  2 .data         002b4e00  00007ff88cba2000  00007ff88cba2000  00620400  2**4
+                  CONTENTS, ALLOC, LOAD, DATA
+  3 .pdata        00055800  00007ff88ce57000  00007ff88ce57000  008d5200  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  4 .msvcjmc      00007a00  00007ff88cead000  00007ff88cead000  0092aa00  2**2
+                  CONTENTS, ALLOC, LOAD, DATA
+  5 minATL        00000200  00007ff88ceb5000  00007ff88ceb5000  00932400  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  6 .ZHu          000aee00  00007ff88ceb6000  00007ff88ceb6000  00932600  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+  7 .rsrc         00067400  00007ff88cf65000  00007ff88cf65000  009e1400  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  8 .reloc        00006200  00007ff88cfcd000  00007ff88cfcd000  00a48800  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA

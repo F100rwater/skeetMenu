@@ -1,0 +1,60 @@
+0x7ff88c637420  mov     [rsp+arg_10], r8
+0x7ff88c637425  mov     [rsp+arg_8], rdx
+0x7ff88c63742a  mov     [rsp+arg_0], rcx
+0x7ff88c63742f  push    rdi
+0x7ff88c637430  sub     rsp, 20h
+0x7ff88c637434  lea     rcx, byte_7FF88CEAD49B
+0x7ff88c63743b  call    __CheckForDebuggerJustMyCode
+0x7ff88c637440  mov     rax, [rsp+28h+arg_0]
+0x7ff88c637445  mov     rcx, [rsp+28h+arg_10]
+0x7ff88c63744a  movss   xmm0, dword ptr [rax+4]
+0x7ff88c63744f  subss   xmm0, dword ptr [rcx+4]
+0x7ff88c637454  mov     rax, [rsp+28h+arg_0]
+0x7ff88c637459  mov     rcx, [rsp+28h+arg_10]
+0x7ff88c63745e  movss   xmm1, dword ptr [rax]
+0x7ff88c637462  subss   xmm1, dword ptr [rcx]
+0x7ff88c637466  movaps  xmm2, xmm0
+0x7ff88c637469  mov     rcx, [rsp+28h+arg_8]
+0x7ff88c63746e  call    sub_7FF88C6306F0
+0x7ff88c637473  mov     rax, [rsp+28h+arg_8]
+0x7ff88c637478  add     rsp, 20h
+0x7ff88c63747c  pop     rdi
+0x7ff88c63747d  retn
+0x7ff88c63747e  align 20h
+0x7ff88c637480  mov     [rsp+arg_10], r8
+0x7ff88c637485  mov     [rsp+arg_8], rdx
+0x7ff88c63748a  mov     [rsp+arg_0], rcx
+0x7ff88c63748f  push    rdi
+0x7ff88c637490  sub     rsp, 20h
+0x7ff88c637494  lea     rcx, byte_7FF88CEAD49B
+0x7ff88c63749b  call    __CheckForDebuggerJustMyCode
+0x7ff88c6374a0  mov     rax, [rsp+28h+arg_0]
+0x7ff88c6374a5  mov     rcx, [rsp+28h+arg_10]
+0x7ff88c6374aa  movss   xmm0, dword ptr [rax+4]
+0x7ff88c6374af  addss   xmm0, dword ptr [rcx+4]
+0x7ff88c6374b4  mov     rax, [rsp+28h+arg_0]
+0x7ff88c6374b9  mov     rcx, [rsp+28h+arg_10]
+0x7ff88c6374be  movss   xmm1, dword ptr [rax]
+0x7ff88c6374c2  addss   xmm1, dword ptr [rcx]
+0x7ff88c6374c6  movaps  xmm2, xmm0
+0x7ff88c6374c9  mov     rcx, [rsp+28h+arg_8]
+0x7ff88c6374ce  call    sub_7FF88C6306F0
+0x7ff88c6374d3  mov     rax, [rsp+28h+arg_8]
+0x7ff88c6374d8  add     rsp, 20h
+0x7ff88c6374dc  pop     rdi
+0x7ff88c6374dd  retn
+0x7ff88c6374de  align 20h
+0x7ff88c6374e0  mov     [rsp+arg_8], rdx
+0x7ff88c6374e5  mov     [rsp+arg_0], rcx
+0x7ff88c6374ea  push    rdi
+0x7ff88c6374eb  sub     rsp, 30h
+0x7ff88c6374ef  lea     rcx, unk_7FF88CEAD4DC
+0x7ff88c6374f6  call    __CheckForDebuggerJustMyCode
+0x7ff88c6374fb  mov     rax, [rsp+38h+arg_0]
+0x7ff88c637500  mov     rax, [rax]
+0x7ff88c637503  add     rax, 0A0h
+0x7ff88c637509  mov     [rsp+38h+var_18], rax
+0x7ff88c63750e  lea     rdx, [rsp+38h+arg_8]
+0x7ff88c637513  mov     rcx, [rsp+38h+var_18]
+0x7ff88c637518  call    sub_7FF88C652730
+0x7ff88c63751d  test    rax, rax

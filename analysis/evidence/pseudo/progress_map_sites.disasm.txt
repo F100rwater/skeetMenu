@@ -1,0 +1,47 @@
+combo 0x7ff88c7cddab  call    sub_7FF88C7AF320
+combo 0x7ff88c7cddac  mov     [rsp+0C18h+var_9A4], al
+combo 0x7ff88c7cddb3  mov     [rsp+0C18h+var_9A3], 0
+combo 0x7ff88c7cddbb  lea     rcx, unk_7FF88CE0D220
+combo 0x7ff88c7cddc2  call    sub_7FF88C593A30
+combo 0x7ff88c7cddc7  mov     rcx, rax
+combo 0x7ff88c7cddca  call    sub_7FF88C7AA260
+combo 0x7ff88c7cddcf  movss   [rsp+0C18h+var_9A0], xmm0
+combo 0x7ff88c7cddd8  mov     rax, [rsp+0C18h+var_BC8]
+combo 0x7ff88c7cdddd  add     rax, 2A0h
+combo 0x7ff88c7cdde3  mov     [rsp+0C18h+var_248], rax
+combo 0x7ff88c7cddeb  lea     rdx, [rsp+0C18h+var_A10]
+combo 0x7ff88c7cddf3  mov     rcx, [rsp+0C18h+var_248]
+combo 0x7ff88c7cddfb  call    sub_7FF88C5E80A0
+----
+slider 0x7ff88c7e1d10  lea     rcx, unk_7FF88CE0D220
+slider 0x7ff88c7e1d11  call    sub_7FF88C593A30
+slider 0x7ff88c7e1d16  mov     rcx, rax
+slider 0x7ff88c7e1d19  call    sub_7FF88C7AA260
+slider 0x7ff88c7e1d1e  movss   [rsp+0AF8h+var_904], xmm0
+slider 0x7ff88c7e1d27  mov     rdx, [rsp+0AF8h+Str]
+slider 0x7ff88c7e1d2f  lea     rcx, [rsp+0AF8h+var_8F0]
+slider 0x7ff88c7e1d37  call    sub_7FF88C7D6320
+slider 0x7ff88c7e1d3c  nop
+slider 0x7ff88c7e1d3d  mov     rax, [rsp+0AF8h+var_AA8]
+slider 0x7ff88c7e1d42  add     rax, 2A0h
+slider 0x7ff88c7e1d48  mov     [rsp+0AF8h+var_1B0], rax
+slider 0x7ff88c7e1d50  lea     rdx, [rsp+0AF8h+var_8F0]
+slider 0x7ff88c7e1d58  mov     rcx, [rsp+0AF8h+var_1B0]
+slider 0x7ff88c7e1d60  call    sub_7FF88C5E80A0
+----
+sliderf 0x7ff88c7e4069  lea     rcx, unk_7FF88CE0D220
+sliderf 0x7ff88c7e406a  call    sub_7FF88C593A30
+sliderf 0x7ff88c7e406f  mov     rcx, rax
+sliderf 0x7ff88c7e4072  call    sub_7FF88C7AA260
+sliderf 0x7ff88c7e4077  movss   [rsp+0AF8h+var_904], xmm0
+sliderf 0x7ff88c7e4080  mov     rdx, [rsp+0AF8h+Str]
+sliderf 0x7ff88c7e4088  lea     rcx, [rsp+0AF8h+var_8F0]
+sliderf 0x7ff88c7e4090  call    sub_7FF88C7D6320
+sliderf 0x7ff88c7e4095  nop
+sliderf 0x7ff88c7e4096  mov     rax, [rsp+0AF8h+var_AA8]
+sliderf 0x7ff88c7e409b  add     rax, 2A0h
+sliderf 0x7ff88c7e40a1  mov     [rsp+0AF8h+var_1B0], rax
+sliderf 0x7ff88c7e40a9  lea     rdx, [rsp+0AF8h+var_8F0]
+sliderf 0x7ff88c7e40b1  mov     rcx, [rsp+0AF8h+var_1B0]
+sliderf 0x7ff88c7e40b9  call    sub_7FF88C5E80A0
+----

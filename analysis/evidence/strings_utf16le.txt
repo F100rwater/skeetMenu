@@ -1,0 +1,440 @@
+00010203040506070809101112131415161718192021222324252627282930313233343536373839404142434445464748495051525354555657585960616263646566676869707172737475767778798081828384858687888990919293949596979899
+y:AM:am:PM:pm
+steam_api64.dll
+Mozilla/5.0 (Windows NT 10.0; Win64; x64) IdaLovesMe/1.0
+steamcommunity.com
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Backend\Network\support\json.hpp
+std::isfinite( value )
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Backend\Network\support\json.hpp
+value > 0
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Backend\Network\support\json.hpp
+std::isfinite( value )
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Backend\Network\support\json.hpp
+last - first >= std::numeric_limits<FloatType>::max_digits10
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Backend\Network\support\json.hpp
+len <= std::numeric_limits<FloatType>::max_digits10
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Backend\Network\support\json.hpp
+last - first >= kMaxExp + 2
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Backend\Network\support\json.hpp
+last - first >= 2 + ( -kMinExp - 1 ) + std::numeric_limits<FloatType>::max_digits10
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Backend\Network\support\json.hpp
+last - first >= std::numeric_limits<FloatType>::max_digits10 + 6
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Backend\Network\support\json.hpp
+std::isfinite( value )
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Backend\Network\support\json.hpp
+value > 0
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Backend\Network\support\json.hpp
+x.e == y.e
+x.f >= y.f
+x.f != 0
+delta >= 0
+( ( x.f << delta ) >> delta ) == x.f
+e >= -1500
+e <= 1500
+index >= 0
+static_cast< std::size_t >( index ) < kCachedPowers.size( )
+kAlpha <= cached.e + e + 64
+kGamma >= cached.e + e + 64
+len >= 1
+dist <= delta
+rest <= delta
+ten_k > 0
+buf[ len - 1 ] != '0'
+M_plus.e >= kAlpha
+M_plus.e <= kGamma
+p1 > 0
+d <= 9
+p2 > delta
+p2 <= ( std::numeric_limits<std::uint64_t>::max )( ) / 10
+m_plus.e == m_minus.e
+m_plus.e == v.e
+e > -1000
+e < 1000
+min_exp < 0
+max_exp > 0
+k > n
+m_object != nullptr
+m_it.object_iterator != m_object->m_data.m_value.object->end( )
+m_it.array_iterator != m_object->m_data.m_value.array->end( )
+obj != nullptr
+i != val.m_data.m_value.object->cend( )
+std::next( i ) == val.m_data.m_value.object->cend( )
+!val.m_data.m_value.array->empty( )
+false
+m_data.m_type != value_t::object || m_data.m_value.object != nullptr
+m_data.m_type != value_t::array || m_data.m_value.array != nullptr
+m_data.m_type != value_t::string || m_data.m_value.string != nullptr
+m_data.m_type != value_t::binary || m_data.m_value.binary != nullptr
+!states.empty( )
+n_chars < number_buffer.size( ) - 1
+!ref_stack.empty( )
+ref_stack.back( )->is_array( )
+ref_stack.back( )->is_object( )
+ !keep_stack.empty( )
+x < 0 && x < ( std::numeric_limits<number_integer_t>::max )( )
+byte < utf8d.size( )
+index < utf8d.size( )
+ref_stack.back( )->is_array( ) || ref_stack.back( )->is_object( )
+object_element
+!key_keep_stack.empty( )
+char_traits<char_type>::to_char_type( current ) == literal_text[ 0 ]
+endptr == token_buffer.data( ) + token_buffer.size( )
+'current == '\"'
+0x00 <= codepoint && codepoint <= 0x10FFFF
+loc != nullptr
+!token_string.empty( )
+ranges.size( ) == 2 || ranges.size( ) == 4 || ranges.size( ) == 6
+current == 'u'
+0x0000 <= codepoint && codepoint <= 0xFFFF
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Backend\Network\support\json.hpp
+std::isfinite( value )
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Backend\Network\support\json.hpp
+value > 0
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Backend\Network\support\json.hpp
+std::isfinite( value )
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Backend\Network\support\json.hpp
+last - first >= std::numeric_limits<FloatType>::max_digits10
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Backend\Network\support\json.hpp
+len <= std::numeric_limits<FloatType>::max_digits10
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Backend\Network\support\json.hpp
+last - first >= kMaxExp + 2
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Backend\Network\support\json.hpp
+last - first >= 2 + ( -kMinExp - 1 ) + std::numeric_limits<FloatType>::max_digits10
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Backend\Network\support\json.hpp
+last - first >= std::numeric_limits<FloatType>::max_digits10 + 6
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Backend\Network\support\json.hpp
+std::isfinite( value )
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Backend\Network\support\json.hpp
+value > 0
+SHA256
+ChainingModeGCM
+ChainingMode
+ObjectLength
+SHA256
+ObjectLength
+ProcessorNameString
+HARDWARE\DESCRIPTION\System\CentralProcessor\0
+Identifier
+HARDWARE\DESCRIPTION\System\CentralProcessor\0
+ \\.\PhysicalDrive%d
+.lua
+\lua51.dll
+ntdll.dll
+cs2.exe
+non verified session
+gamesense
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Backend\Misc\Textures\../../../Frontend/Renderer/stb_image.h
+ri.bits_per_channel == 8 || ri.bits_per_channel == 16
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Backend\Misc\Textures\../../../Frontend/Renderer/stb_image.h
+ri.bits_per_channel == 8 || ri.bits_per_channel == 16
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Backend\Misc\Textures\../../../Frontend/Renderer/stb_image.h
+req_comp >= 1 && req_comp <= 4
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Backend\Misc\Textures\../../../Frontend/Renderer/stb_image.h
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Backend\Misc\Textures\../../../Frontend/Renderer/stb_image.h
+req_comp >= 1 && req_comp <= 4
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Backend\Misc\Textures\../../../Frontend/Renderer/stb_image.h
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Backend\Misc\Textures\../../../Frontend/Renderer/stb_image.h
+(((j->code_buffer) >> (32 - h->size[c])) & stbi__bmask[h->size[c]]) == h->code[c]
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Backend\Misc\Textures\../../../Frontend/Renderer/stb_image.h
+bits <= 16
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Backend\Misc\Textures\../../../Frontend/Renderer/stb_image.h
+img_n == 3
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Backend\Misc\Textures\../../../Frontend/Renderer/stb_image.h
+out_n == s->img_n || out_n == s->img_n+1
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Backend\Misc\Textures\../../../Frontend/Renderer/stb_image.h
+depth == 1
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Backend\Misc\Textures\../../../Frontend/Renderer/stb_image.h
+img_n+1 == out_n
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Backend\Misc\Textures\../../../Frontend/Renderer/stb_image.h
+img_n == 3
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Backend\Misc\Textures\../../../Frontend/Renderer/stb_image.h
+out_n == 2 || out_n == 4
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Backend\Misc\Textures\../../../Frontend/Renderer/stb_image.h
+out_n == 2 || out_n == 4
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Backend\Misc\Textures\../../../Frontend/Renderer/stb_image.h
+s->img_out_n == 4
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Backend\Misc\Textures\../../../Frontend/Renderer/stb_image.h
+v < 256
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Backend\Misc\Textures\../../../Frontend/Renderer/stb_image.h
+bits >= 0 && bits <= 8
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Backend\Misc\Textures\../../../Frontend/Renderer/stb_image.h
+tga_comp == STBI_rgb
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Backend\Misc\Textures\../../../Frontend/Renderer/stb_image.h
+tga_comp == STBI_rgb
+Counter-Strike 2
+IdaLovesMe.TextInput.7AE26433-2297-4B4C-A9B6-B645BF248766
+Verdana
+IdaLovesMe/1.0
+ip-api.com
+/json/
+?fields=status,country,regionName,city,isp
+HARDWARE\DESCRIPTION\System\CentralProcessor\0
+~MHz
+\Processor Information(_Total)\% Processor Utility
+\Processor(_Total)\% Processor Time
+\Processor Information(_Total)\% Processor Performance
+\GPU Engine(*engtype_3D)\Utilization Percentage
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Frontend\Renderer\stb_truetype.h
+!info->cff.size
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Frontend\Renderer\stb_truetype.h
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Frontend\Renderer\stb_truetype.h
+output_ctx.num_vertices == count_ctx.num_vertices
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Frontend\Renderer\stb_truetype.h
+z != 0
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Frontend\Renderer\stb_truetype.h
+y0 < y1
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Frontend\Renderer\stb_truetype.h
+e->sy <= e->ey
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Frontend\Renderer\stb_truetype.h
+x1 <= x+1
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Frontend\Renderer\stb_truetype.h
+x1 >= x
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Frontend\Renderer\stb_truetype.h
+x1 <= x
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Frontend\Renderer\stb_truetype.h
+x1 >= x+1
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Frontend\Renderer\stb_truetype.h
+x1 >= x && x1 <= x+1
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Frontend\Renderer\stb_truetype.h
+x0 >= x && x0 <= x+1 && x1 >= x && x1 <= x+1
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Frontend\Renderer\stb_truetype.h
+top_width >= 0
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Frontend\Renderer\stb_truetype.h
+bottom_width >= 0
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Frontend\Renderer\stb_truetype.h
+e->ey >= y_top
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Frontend\Renderer\stb_truetype.h
+e->sy <= y_bottom && e->ey >= y_top
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Frontend\Renderer\stb_truetype.h
+x >= 0 && x < len
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Frontend\Renderer\stb_truetype.h
+dy >= 0
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Frontend\Renderer\stb_truetype.h
+dx >= 0
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Frontend\Renderer\stb_truetype.h
+fabs(area) <= 1.01f
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Frontend\Renderer\stb_truetype.h
+sy1 > y_final-0.01f
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Frontend\Renderer\stb_truetype.h
+z->direction
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Frontend\Renderer\stb_truetype.h
+z->ey >= scan_y_top
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Frontend\Renderer\stb_truetype.h
+x+gw < pw
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Frontend\Renderer\stb_truetype.h
+y+gh < ph
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Frontend\Renderer\stb_truetype.h
+h_oversample <= 8
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Frontend\Renderer\stb_truetype.h
+v_oversample <= 8
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Frontend\Renderer\stb_truetype.h
+pixels[i] == 0
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Frontend\Renderer\stb_truetype.h
+pixels[i*stride_in_bytes] == 0
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Frontend\Renderer\stb_truetype.h
+i != 0
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Frontend\Renderer\stb_truetype.h
+!(o > b->size || o < 0)
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Frontend\Renderer\stb_truetype.h
+n >= 1 && n <= 4
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Frontend\Renderer\stb_truetype.h
+size < 0x40000000
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Frontend\Renderer\stb_truetype.h
+offsize >= 1 && offsize <= 4
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Frontend\Renderer\stb_truetype.h
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Frontend\Renderer\stb_truetype.h
+b0 >= 28
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Frontend\Renderer\stb_truetype.h
+i >= 0 && i < count
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Frontend\Renderer\stb_truetype.h
+offsize >= 1 && offsize <= 4
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Frontend\Renderer\stb_truetype.h
+C:\project\gamesenseOwO-main\gamesenseOwO-main\IdaLovesMe\Frontend\Renderer\stb_truetype.h
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\winrt\wrl/client.h
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\winrt\wrl/implements.h
+en-US
+buffer_ == nullptr
+ref != 0 || ptr_ != other
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\DirectXMathConvert.inl
+pSource
+pDestination
+csgo
+csgo
+models
+characters
+\\?\
+\\?\UNC\
+\\?\GLOBALROOT
+resourcesystem.dll
+Counter-Strike 2
+skybox
+materials
+csgo
+game
+Runtime Check Error.
+ Unable to display RTC Message.
+Run-Time Check Failure #%d - %s
+bin\amd64\MSPDB140.DLL
+VCRUNTIME140D.dll
+api-ms-win-core-registry-l1-1-0.dll
+advapi32.dll
+SOFTWARE\Wow6432Node\Microsoft\VisualStudio\14.0\Setup\VC
+ProductDir
+MSPDB140
+MSPDB140
+!x-sys-default-locale
+\\?\GLOBALROOT
+kernel32.dll
+A]L]
+Q^W^
+ 9[]
+ 0A]
+-?Qap}
+@)Gf
+'/7?
+%1=IUam
+undefeated
+Regular
+FontForge 2.0 : undefeated : 3-3-2017
+undefeated
+Version 1.1
+undefeated
+$%&'()*+,-./0123456789:;<=>@DEFGHIJKLMNOPQRSTUVWX
+%2=Kt
+ $(9
+.:FYix
+HVam|
+;gamesense
+Regular
+FontForge 2.0 : gamesense : 26-10-2019
+gamesense
+Version 001.000
+gamesense
+Calligraphr
+Regular
+$%&'()*+
+ 9[]
+ 0A]
+-?Qap}
+@)Gf
+'/7?
+%1=IUam
+undefeated
+Regular
+FontForge 2.0 : undefeated : 3-3-2017
+undefeated
+Version 1.1
+undefeated
+$%&'()*+,-./0123456789:;<=>@DEFGHIJKLMNOPQRSTUVWX
+%5Tm
+#3@LUat
+ ,5EQ]p
+,8KXq{
+nicomoo
+0Version 1.
+nicomoo
+nicomoo
+rRegula
+nicomoo
+.Font generated by IcoMoon.
+#3@LUat
+nicomoo
+0Version 1.
+nicomoo
+nicomoo
+rRegula
+nicomoo
+.Font generated by IcoMoon.
+%5Tm
+#3@LUat
+ ,5EQ]p
+,8KXq{
+nicomoo
+0Version 1.
+nicomoo
+nicomoo
+rRegula
+nicomoo
+.Font generated by IcoMoon.
+%5Tm
+#3@LUat
+ ,5EQ]p
+,8KXq{
+nicomoo
+0Version 1.
+nicomoo
+nicomoo
+rRegula
+nicomoo
+.Font generated by IcoMoon.
+%5Tm
+#3@LUat
+ ,5EQ]p
+,8KXq{
+nicomoo
+0Version 1.
+nicomoo
+nicomoo
+rRegula
+nicomoo
+.Font generated by IcoMoon.
+(2?EXkw
+)2<EUht
+(5AN[n
+.ANZgs|
+nicomoo
+0Version 1.
+nicomoo
+nicomoo
+rRegula
+nicomoo
+.Font generated by IcoMoon.
+P`p0
+_0'Q'
+_@-d-
+_01Q1
+`@7i7
+`@8b8
+`09~9
+a0;Q;
+[-ISI
+[SIyI
+]@JfJ
+^&KLK
+^LKoK
+`)LOL
+`OLuL
+_ M9M
+_@MYM
+_`MyM
+PL6&
+tiny5 Regularhttps://openfontlicense.orgThis Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.orghttps://github.com/Gissio/font_tiny5http://www.kreativekorp.com/software/bitsnpicas/Stefan SchmidtMade with Bits'n'Picas by Kreative SoftwareTiny5-RegularVersion 1.002; ttfautohint (v1.8.4.7-5d5b)Tiny5 Regular1.002;KBnP;Tiny5-RegularRegularTiny5Copyright 2024 The tiny5 Project Authors (https://github.com/Gissio/font_tiny5)
+oooo
+!$&'(+,/2678DFGHKLORVWX
+ !"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^_`
+jikmln
+oqprsutvw
+xzy{}|
+ !"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^_`abcdefghijklmnopqrstuvwxyz{|}~
+VS_VERSION_INFO
+StringFileInfo
+040904b0
+Comments
+www.lua.org
+CompanyName
+Lua.org
+FileDescription
+Lua Language Run Time
+FileVersion
+5.1.5
+LegalCopyright
+Copyright 
+ 1994-2012 Lua.org, PUC-Rio.
+OriginalFilename
+lua5.1.dll
+ProductName
+Lua - The Programming Language
+ProductVersion
+5.1.5
+PrivateBuild
+Build by Tecgraf/PUC-Rio for LuaBinaries

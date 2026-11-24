@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "59d0a57e38ff",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\78d98e1cfaa0.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "[\n {\n  \"text\": \"Verdana\",\n  \"ea\": \"0x7ff88caefad0\",\n  \"refs\": [\n   \"0x7ff88c87aa60\"\n  ]\n },\n {\n  \"text\": \"Verdana\",\n  \"ea\": \"0x7ff88caefae8\",\n  \"refs\": [\n   \"0x7ff88c87aa60\"\n  ]\n },\n {\n  \"text\": \"Verdana\",\n  \"ea\": \"0x7ff88caf5738\",\n  \"refs\": [\n   \"0x7ff88c895bb0\"\n  ]\n },\n {\n  \"text\": \"Verdana\",\n  \"ea\": \"0x7ff88caf5740\",\n  \"refs\": [\n   \"0x7ff88c895bb0\"\n  ]\n },\n {\n  \"text\": \"Calibri\",\n  \"ea\": \"0x7ff88caf5748\",\n  \"refs\": [\n   \"0x7ff88c895bb0\"\n  ]\n },\n {\n  \"text\": \"Calibri\",\n  \"ea\": \"0x7ff88caf5750\",\n  \"refs\": [\n   \"0x7ff88c895bb0\"\n  ]\n },\n {\n  \"text\": \"Verdana\",\n  \"ea\": \"0x7ff88caf57b8\",\n  \"refs\": [\n   \"0x7ff88c895bb0\"\n  ]\n },\n {\n  \"text\": \"Calibri\",\n  \"ea\": \"0x7ff88caf59f8\",\n  \"refs\": [\n   \"0x7ff88c895bb0\"\n  ]\n },\n {\n  \"text\": \"Tahoma\",\n  \"ea\": \"0x7ff88caf5b2c\",\n  \"refs\": [\n   \"0x7ff88c895bb0\"\n  ]\n },\n {\n  \"text\": \"Segoe UI Symbol\",\n  \"ea\": \"0x7ff88caf5c88\",\n  \"refs\": [\n   \"0x7ff88c895bb0\"\n  ]\n },\n {\n  \"text\": \"Segoe UI Symbol\",\n  \"ea\": \"0x7ff88caf5cf8\",\n  \"refs\": [\n   \"0x7ff88c895bb0\"\n  ]\n },\n {\n  \"text\": \"Segoe UI Symbol\",\n  \"ea\": \"0x7ff88caf5d78\",\n  \"refs\": [\n   \"0x7ff88c895bb0\"\n  ]\n },\n {\n  \"text\": \"Segoe UI Symbol\",\n  \"ea\": \"0x7ff88caf5df0\",\n  \"refs\": [\n   \"0x7ff88c895bb0\"\n  ]\n },\n {\n  \"text\": \"Segoe UI Symbol\",\n  \"ea\": \"0x7ff88caf5e68\",\n  \"refs\": [\n   \"0x7ff88c895bb0\"\n  ]\n },\n {\n  \"text\": \"Calibri\",\n  \"ea\": \"0x7ff88caf61c0\",\n  \"refs\": [\n   \"0x7ff88c89b670\"\n  ]\n },\n {\n  \"text\": \"Calibri\",\n  \"ea\": \"0x7ff88caf61c8\",\n  \"refs\": [\n   \"0x7ff88c89c060\"\n  ]\n },\n {\n  \"text\": \"Tahoma\",\n  \"ea\": \"0x7ff88caf6280\",\n  \"refs\": [\n   \"0x7ff88c89c060\"\n  ]\n }\n]\n",
+    "stderr": ""
+  }
+}

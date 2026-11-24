@@ -1,0 +1,39 @@
+0x7ff88c81b2d0  call    sub_7FF88C7C8CD0
+0x7ff88c81b2d1  lea     rcx, aUnavailableInT; "Unavailable in this build: standing-sho"...
+0x7ff88c81b2d8  call    sub_7FF88C7BF2B0
+0x7ff88c81b2dd  lea     rdx, aRageLogMissed_0; "rage_log_missed"
+0x7ff88c81b2e4  lea     rcx, [rsp+9BE8h+var_99A0]
+0x7ff88c81b2ec  call    sub_7FF88C82CA60
+0x7ff88c81b2f1  movss   xmm3, cs:dword_7FF88CA771C0
+0x7ff88c81b2f9  xor     r8d, r8d
+0x7ff88c81b2fc  mov     rdx, rax
+0x7ff88c81b2ff  lea     rcx, aLogMissedShots; "Log missed shots"
+0x7ff88c81b306  call    sub_7FF88C7BE890
+0x7ff88c81b30b  lea     rcx, unk_7FF88CAE0620
+0x7ff88c81b312  call    sub_7FF88C7BF2B0
+0x7ff88c81b317  nop
+0x7ff88c81b318  mov     rax, [rsp+9BE8h+arg_0]
+0x7ff88c81b320  mov     rax, [rax]
+0x7ff88c81b323  mov     rax, [rax]
+0x7ff88c81b326  add     rax, 0F0h
+0x7ff88c81b32c  mov     [rsp+9BE8h+var_1230], rax
+0x7ff88c81b334  lea     rdx, aMiscLogMissCol_0; "misc_log_miss_color"
+0x7ff88c81b33b  lea     rcx, [rsp+9BE8h+var_9860]
+0x7ff88c81b343  call    sub_7FF88C591570
+0x7ff88c81b348  nop
+0x7ff88c81b349  lea     rdx, [rsp+9BE8h+var_9860]
+0x7ff88c81b351  mov     rcx, [rsp+9BE8h+var_1230]
+0x7ff88c81b359  call    sub_7FF88C5E7F20
+0x7ff88c81b35e  xor     r9d, r9d
+0x7ff88c81b361  xor     r8d, r8d
+0x7ff88c81b364  mov     rdx, rax
+0x7ff88c81b367  lea     rcx, aMiscLogMissCol_0; "misc_log_miss_color"
+0x7ff88c81b36e  call    sub_7FF88C7C6100
+0x7ff88c81b373  nop
+0x7ff88c81b374  lea     rcx, [rsp+9BE8h+var_9860]
+0x7ff88c81b37c  call    sub_7FF88C592D60
+0x7ff88c81b381  nop
+0x7ff88c81b382  xor     r8d, r8d
+0x7ff88c81b385  xor     edx, edx
+0x7ff88c81b387  lea     rcx, aMaximumFov; "Maximum FOV"
+0x7ff88c81b38e  call    sub_7FF88C7CA440

@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "0bf4888768e6",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\3d0f68ad7b45.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\"5CC090\": {\"ea\": \"0x7ff88c5cc090\", \"size\": 48, \"pseudo\": \"__int64 __fastcall sub_7FF88C5CC090(__int64 a1, __int64 a2)\\n{\\n  _CheckForDebuggerJustMyCode(byte_7FF88CEAD2DB);\\n  return sub_7FF88C5EE480(a1, a2);\\n}\\n\", \"disasm_path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\sub_7FF88C5CC090.disasm.txt\"}, \"font\": {\"ea\": \"0x7ff88cba5dc0\", \"size\": 47320, \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\extracted\\\\undefeated_weapons.ttf\", \"head\": \"00010000000d0080000300504646544d\"}}\n",
+    "stderr": ""
+  }
+}

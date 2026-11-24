@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "121cd8eb716c",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\791875fc40bf.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\n \"entries\": [\n  {\n   \"i\": 0,\n   \"ptr\": \"0x7ff88caca904\",\n   \"text\": \"G\"\n  },\n  {\n   \"i\": 1,\n   \"ptr\": \"0x7ff88caca900\",\n   \"text\": \"A\"\n  },\n  {\n   \"i\": 2,\n   \"ptr\": \"0x7ff88cadeb1c\",\n   \"text\": \"P\"\n  },\n  {\n   \"i\": 3,\n   \"ptr\": \"0x7ff88cadeb20\",\n   \"text\": \"W\"\n  },\n  {\n   \"i\": 4,\n   \"ptr\": \"0x7ff88caca8f8\",\n   \"text\": \"Z\"\n  },\n  {\n   \"i\": 5,\n   \"ptr\": \"0x7ff88caca8f4\",\n   \"text\": \"a\"\n  },\n  {\n   \"i\": 6,\n   \"ptr\": \"0x7ff88cadeb24\",\n   \"text\": \"d\"\n  },\n  {\n   \"i\": 7,\n   \"ptr\": \"0xffffffffffffffff\",\n   \"text\": null\n  },\n  {\n   \"i\": 8,\n   \"ptr\": \"0xffffffffffffffff\",\n   \"text\": null\n  }\n ],\n \"table\": \"0x7ff88cc46688\"\n}\n",
+    "stderr": ""
+  }
+}

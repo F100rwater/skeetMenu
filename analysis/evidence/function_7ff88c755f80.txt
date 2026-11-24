@@ -1,0 +1,358 @@
+
+/sessions/trusting-gallant-babbage/mnt/gs_imgui/gs (1)_dump.dll:     file format pei-x86-64
+
+
+Disassembly of section .text:
+
+00007ff88c755f80 <.text+0x1d4f80>:
+    7ff88c755f80:	4c 89 4c 24 20       	mov    QWORD PTR [rsp+0x20],r9
+    7ff88c755f85:	4c 89 44 24 18       	mov    QWORD PTR [rsp+0x18],r8
+    7ff88c755f8a:	89 54 24 10          	mov    DWORD PTR [rsp+0x10],edx
+    7ff88c755f8e:	48 89 4c 24 08       	mov    QWORD PTR [rsp+0x8],rcx
+    7ff88c755f93:	57                   	push   rdi
+    7ff88c755f94:	48 81 ec f0 00 00 00 	sub    rsp,0xf0
+    7ff88c755f9b:	48 8d 7c 24 30       	lea    rdi,[rsp+0x30]
+    7ff88c755fa0:	b9 30 00 00 00       	mov    ecx,0x30
+    7ff88c755fa5:	b8 cc cc cc cc       	mov    eax,0xcccccccc
+    7ff88c755faa:	f3 ab                	rep stos DWORD PTR es:[rdi],eax
+    7ff88c755fac:	48 8b 8c 24 00 01 00 	mov    rcx,QWORD PTR [rsp+0x100]
+    7ff88c755fb3:	00 
+    7ff88c755fb4:	48 8b 05 05 7a 4f 00 	mov    rax,QWORD PTR [rip+0x4f7a05]        # 0x7ff88cc4d9c0
+    7ff88c755fbb:	48 33 c4             	xor    rax,rsp
+    7ff88c755fbe:	48 89 84 24 e0 00 00 	mov    QWORD PTR [rsp+0xe0],rax
+    7ff88c755fc5:	00 
+    7ff88c755fc6:	c7 84 24 b8 00 00 00 	mov    DWORD PTR [rsp+0xb8],0x0
+    7ff88c755fcd:	00 00 00 00 
+    7ff88c755fd1:	48 8d 0d 10 96 75 00 	lea    rcx,[rip+0x759610]        # 0x7ff88ceaf5e8
+    7ff88c755fd8:	e8 d3 07 23 00       	call   0x7ff88c9867b0
+    7ff88c755fdd:	90                   	nop
+    7ff88c755fde:	48 8b 94 24 10 01 00 	mov    rdx,QWORD PTR [rsp+0x110]
+    7ff88c755fe5:	00 
+    7ff88c755fe6:	8b 8c 24 08 01 00 00 	mov    ecx,DWORD PTR [rsp+0x108]
+    7ff88c755fed:	e8 be 2f e3 ff       	call   0x7ff88c588fb0
+    7ff88c755ff2:	0f b6 c0             	movzx  eax,al
+    7ff88c755ff5:	85 c0                	test   eax,eax
+    7ff88c755ff7:	74 07                	je     0x7ff88c756000
+    7ff88c755ff9:	33 c0                	xor    eax,eax
+    7ff88c755ffb:	e9 aa 04 00 00       	jmp    0x7ff88c7564aa
+    7ff88c756000:	81 bc 24 08 01 00 00 	cmp    DWORD PTR [rsp+0x108],0x100
+    7ff88c756007:	00 01 00 00 
+    7ff88c75600b:	74 27                	je     0x7ff88c756034
+    7ff88c75600d:	81 bc 24 08 01 00 00 	cmp    DWORD PTR [rsp+0x108],0x101
+    7ff88c756014:	01 01 00 00 
+    7ff88c756018:	74 1a                	je     0x7ff88c756034
+    7ff88c75601a:	81 bc 24 08 01 00 00 	cmp    DWORD PTR [rsp+0x108],0x104
+    7ff88c756021:	04 01 00 00 
+    7ff88c756025:	74 0d                	je     0x7ff88c756034
+    7ff88c756027:	81 bc 24 08 01 00 00 	cmp    DWORD PTR [rsp+0x108],0x105
+    7ff88c75602e:	05 01 00 00 
+    7ff88c756032:	75 5e                	jne    0x7ff88c756092
+    7ff88c756034:	e8 b7 52 e4 ff       	call   0x7ff88c59b2f0
+    7ff88c756039:	48 83 c0 50          	add    rax,0x50
+    7ff88c75603d:	48 89 84 24 c0 00 00 	mov    QWORD PTR [rsp+0xc0],rax
+    7ff88c756044:	00 
+    7ff88c756045:	48 8d 15 44 7b 35 00 	lea    rdx,[rip+0x357b44]        # 0x7ff88caadb90
+    7ff88c75604c:	48 8d 4c 24 30       	lea    rcx,[rsp+0x30]
+    7ff88c756051:	e8 1a b5 e3 ff       	call   0x7ff88c591570
+    7ff88c756056:	90                   	nop
+    7ff88c756057:	8b 84 24 b8 00 00 00 	mov    eax,DWORD PTR [rsp+0xb8]
+    7ff88c75605e:	83 c8 01             	or     eax,0x1
+    7ff88c756061:	89 84 24 b8 00 00 00 	mov    DWORD PTR [rsp+0xb8],eax
+    7ff88c756068:	48 8d 54 24 30       	lea    rdx,[rsp+0x30]
+    7ff88c75606d:	48 8b 8c 24 c0 00 00 	mov    rcx,QWORD PTR [rsp+0xc0]
+    7ff88c756074:	00 
+    7ff88c756075:	e8 06 d8 e3 ff       	call   0x7ff88c593880
+    7ff88c75607a:	8b 00                	mov    eax,DWORD PTR [rax]
+    7ff88c75607c:	39 84 24 10 01 00 00 	cmp    DWORD PTR [rsp+0x110],eax
+    7ff88c756083:	75 0d                	jne    0x7ff88c756092
+    7ff88c756085:	c7 84 24 c8 00 00 00 	mov    DWORD PTR [rsp+0xc8],0x1
+    7ff88c75608c:	01 00 00 00 
+    7ff88c756090:	eb 0b                	jmp    0x7ff88c75609d
+    7ff88c756092:	c7 84 24 c8 00 00 00 	mov    DWORD PTR [rsp+0xc8],0x0
+    7ff88c756099:	00 00 00 00 
+    7ff88c75609d:	0f b6 84 24 c8 00 00 	movzx  eax,BYTE PTR [rsp+0xc8]
+    7ff88c7560a4:	00 
+    7ff88c7560a5:	88 84 24 a8 00 00 00 	mov    BYTE PTR [rsp+0xa8],al
+    7ff88c7560ac:	8b 84 24 b8 00 00 00 	mov    eax,DWORD PTR [rsp+0xb8]
+    7ff88c7560b3:	83 e0 01             	and    eax,0x1
+    7ff88c7560b6:	85 c0                	test   eax,eax
+    7ff88c7560b8:	74 13                	je     0x7ff88c7560cd
+    7ff88c7560ba:	83 a4 24 b8 00 00 00 	and    DWORD PTR [rsp+0xb8],0xfffffffe
+    7ff88c7560c1:	fe 
+    7ff88c7560c2:	48 8d 4c 24 30       	lea    rcx,[rsp+0x30]
+    7ff88c7560c7:	e8 94 cc e3 ff       	call   0x7ff88c592d60
+    7ff88c7560cc:	90                   	nop
+    7ff88c7560cd:	0f b6 84 24 a8 00 00 	movzx  eax,BYTE PTR [rsp+0xa8]
+    7ff88c7560d4:	00 
+    7ff88c7560d5:	85 c0                	test   eax,eax
+    7ff88c7560d7:	74 59                	je     0x7ff88c756132
+    7ff88c7560d9:	81 bc 24 08 01 00 00 	cmp    DWORD PTR [rsp+0x108],0x100
+    7ff88c7560e0:	00 01 00 00 
+    7ff88c7560e4:	74 0d                	je     0x7ff88c7560f3
+    7ff88c7560e6:	81 bc 24 08 01 00 00 	cmp    DWORD PTR [rsp+0x108],0x104
+    7ff88c7560ed:	04 01 00 00 
+    7ff88c7560f1:	75 38                	jne    0x7ff88c75612b
+    7ff88c7560f3:	48 8b 84 24 18 01 00 	mov    rax,QWORD PTR [rsp+0x118]
+    7ff88c7560fa:	00 
+    7ff88c7560fb:	48 25 00 00 00 40    	and    rax,0x40000000
+    7ff88c756101:	48 85 c0             	test   rax,rax
+    7ff88c756104:	75 25                	jne    0x7ff88c75612b
+    7ff88c756106:	e8 a5 28 f1 ff       	call   0x7ff88c6689b0
+    7ff88c75610b:	48 8b c8             	mov    rcx,rax
+    7ff88c75610e:	e8 bd 78 00 00       	call   0x7ff88c75d9d0
+    7ff88c756113:	e8 98 28 f1 ff       	call   0x7ff88c6689b0
+    7ff88c756118:	48 8b c8             	mov    rcx,rax
+    7ff88c75611b:	e8 70 01 0c 00       	call   0x7ff88c816290
+    7ff88c756120:	33 d2                	xor    edx,edx
+    7ff88c756122:	0f b6 c8             	movzx  ecx,al
+    7ff88c756125:	e8 56 de ff ff       	call   0x7ff88c753f80
+    7ff88c75612a:	90                   	nop
+    7ff88c75612b:	33 c0                	xor    eax,eax
+    7ff88c75612d:	e9 78 03 00 00       	jmp    0x7ff88c7564aa
+    7ff88c756132:	48 c7 44 24 68 00 00 	mov    QWORD PTR [rsp+0x68],0x0
+    7ff88c756139:	00 00 
+    7ff88c75613b:	e8 70 28 f1 ff       	call   0x7ff88c6689b0
+    7ff88c756140:	48 8b c8             	mov    rcx,rax
+    7ff88c756143:	e8 f8 ff 0b 00       	call   0x7ff88c816140
+    7ff88c756148:	0f b6 c0             	movzx  eax,al
+    7ff88c75614b:	85 c0                	test   eax,eax
+    7ff88c75614d:	0f 84 97 00 00 00    	je     0x7ff88c7561ea
+    7ff88c756153:	e8 98 51 e4 ff       	call   0x7ff88c59b2f0
+    7ff88c756158:	0f b6 80 e0 01 00 00 	movzx  eax,BYTE PTR [rax+0x1e0]
+    7ff88c75615f:	85 c0                	test   eax,eax
+    7ff88c756161:	0f 84 83 00 00 00    	je     0x7ff88c7561ea
+    7ff88c756167:	48 8d 0d 5a 03 6c 00 	lea    rcx,[rip+0x6c035a]        # 0x7ff88ce164c8
+    7ff88c75616e:	e8 6d f7 ed ff       	call   0x7ff88c6358e0
+    7ff88c756173:	0f b6 c0             	movzx  eax,al
+    7ff88c756176:	85 c0                	test   eax,eax
+    7ff88c756178:	74 70                	je     0x7ff88c7561ea
+    7ff88c75617a:	48 8d 0d 47 03 6c 00 	lea    rcx,[rip+0x6c0347]        # 0x7ff88ce164c8
+    7ff88c756181:	e8 3a fc ed ff       	call   0x7ff88c635dc0
+    7ff88c756186:	48 8b c8             	mov    rcx,rax
+    7ff88c756189:	e8 72 61 00 00       	call   0x7ff88c75c300
+    7ff88c75618e:	0f b6 c0             	movzx  eax,al
+    7ff88c756191:	85 c0                	test   eax,eax
+    7ff88c756193:	74 55                	je     0x7ff88c7561ea
+    7ff88c756195:	81 bc 24 08 01 00 00 	cmp    DWORD PTR [rsp+0x108],0x100
+    7ff88c75619c:	00 01 00 00 
+    7ff88c7561a0:	75 48                	jne    0x7ff88c7561ea
+    7ff88c7561a2:	48 83 bc 24 10 01 00 	cmp    QWORD PTR [rsp+0x110],0x24
+    7ff88c7561a9:	00 24 
+    7ff88c7561ab:	75 3d                	jne    0x7ff88c7561ea
+    7ff88c7561ad:	33 c9                	xor    ecx,ecx
+    7ff88c7561af:	e8 fc 49 0b 00       	call   0x7ff88c80abb0
+    7ff88c7561b4:	0f b6 c0             	movzx  eax,al
+    7ff88c7561b7:	85 c0                	test   eax,eax
+    7ff88c7561b9:	75 2f                	jne    0x7ff88c7561ea
+    7ff88c7561bb:	48 8b 84 24 18 01 00 	mov    rax,QWORD PTR [rsp+0x118]
+    7ff88c7561c2:	00 
+    7ff88c7561c3:	48 25 00 00 00 40    	and    rax,0x40000000
+    7ff88c7561c9:	48 85 c0             	test   rax,rax
+    7ff88c7561cc:	75 15                	jne    0x7ff88c7561e3
+    7ff88c7561ce:	48 8d 0d f3 02 6c 00 	lea    rcx,[rip+0x6c02f3]        # 0x7ff88ce164c8
+    7ff88c7561d5:	e8 e6 fb ed ff       	call   0x7ff88c635dc0
+    7ff88c7561da:	48 8b c8             	mov    rcx,rax
+    7ff88c7561dd:	e8 de 65 00 00       	call   0x7ff88c75c7c0
+    7ff88c7561e2:	90                   	nop
+    7ff88c7561e3:	33 c0                	xor    eax,eax
+    7ff88c7561e5:	e9 c0 02 00 00       	jmp    0x7ff88c7564aa
+    7ff88c7561ea:	e8 c1 27 f1 ff       	call   0x7ff88c6689b0
+    7ff88c7561ef:	48 8b c8             	mov    rcx,rax
+    7ff88c7561f2:	e8 79 ff 0b 00       	call   0x7ff88c816170
+    7ff88c7561f7:	0f b6 c0             	movzx  eax,al
+    7ff88c7561fa:	85 c0                	test   eax,eax
+    7ff88c7561fc:	74 3f                	je     0x7ff88c75623d
+    7ff88c7561fe:	48 8d 44 24 68       	lea    rax,[rsp+0x68]
+    7ff88c756203:	48 89 44 24 20       	mov    QWORD PTR [rsp+0x20],rax
+    7ff88c756208:	4c 8b 8c 24 18 01 00 	mov    r9,QWORD PTR [rsp+0x118]
+    7ff88c75620f:	00 
+    7ff88c756210:	4c 8b 84 24 10 01 00 	mov    r8,QWORD PTR [rsp+0x110]
+    7ff88c756217:	00 
+    7ff88c756218:	8b 94 24 08 01 00 00 	mov    edx,DWORD PTR [rsp+0x108]
+    7ff88c75621f:	48 8b 8c 24 00 01 00 	mov    rcx,QWORD PTR [rsp+0x100]
+    7ff88c756226:	00 
+    7ff88c756227:	e8 94 4d 0b 00       	call   0x7ff88c80afc0
+    7ff88c75622c:	0f b6 c0             	movzx  eax,al
+    7ff88c75622f:	85 c0                	test   eax,eax
+    7ff88c756231:	74 0a                	je     0x7ff88c75623d
+    7ff88c756233:	48 8b 44 24 68       	mov    rax,QWORD PTR [rsp+0x68]
+    7ff88c756238:	e9 6d 02 00 00       	jmp    0x7ff88c7564aa
+    7ff88c75623d:	e8 6e 27 f1 ff       	call   0x7ff88c6689b0
+    7ff88c756242:	48 8b c8             	mov    rcx,rax
+    7ff88c756245:	e8 26 ff 0b 00       	call   0x7ff88c816170
+    7ff88c75624a:	0f b6 c0             	movzx  eax,al
+    7ff88c75624d:	85 c0                	test   eax,eax
+    7ff88c75624f:	0f 84 80 01 00 00    	je     0x7ff88c7563d5
+    7ff88c756255:	83 bc 24 08 01 00 00 	cmp    DWORD PTR [rsp+0x108],0x20
+    7ff88c75625c:	20 
+    7ff88c75625d:	75 65                	jne    0x7ff88c7562c4
+    7ff88c75625f:	48 8b 84 24 18 01 00 	mov    rax,QWORD PTR [rsp+0x118]
+    7ff88c756266:	00 
+    7ff88c756267:	48 25 ff ff 00 00    	and    rax,0xffff
+    7ff88c75626d:	0f b7 c0             	movzx  eax,ax
+    7ff88c756270:	83 f8 01             	cmp    eax,0x1
+    7ff88c756273:	75 4f                	jne    0x7ff88c7562c4
+    7ff88c756275:	e8 36 27 f1 ff       	call   0x7ff88c6689b0
+    7ff88c75627a:	48 8b c8             	mov    rcx,rax
+    7ff88c75627d:	e8 0e 00 0c 00       	call   0x7ff88c816290
+    7ff88c756282:	0f b6 c0             	movzx  eax,al
+    7ff88c756285:	85 c0                	test   eax,eax
+    7ff88c756287:	74 17                	je     0x7ff88c7562a0
+    7ff88c756289:	ba 00 7f 00 00       	mov    edx,0x7f00
+    7ff88c75628e:	33 c9                	xor    ecx,ecx
+    7ff88c756290:	ff 15 9a c6 2f 00    	call   QWORD PTR [rip+0x2fc69a]        # 0x7ff88ca52930
+    7ff88c756296:	48 89 84 24 d0 00 00 	mov    QWORD PTR [rsp+0xd0],rax
+    7ff88c75629d:	00 
+    7ff88c75629e:	eb 0c                	jmp    0x7ff88c7562ac
+    7ff88c7562a0:	48 c7 84 24 d0 00 00 	mov    QWORD PTR [rsp+0xd0],0x0
+    7ff88c7562a7:	00 00 00 00 00 
+    7ff88c7562ac:	48 8b 8c 24 d0 00 00 	mov    rcx,QWORD PTR [rsp+0xd0]
+    7ff88c7562b3:	00 
+    7ff88c7562b4:	ff 15 5e c6 2f 00    	call   QWORD PTR [rip+0x2fc65e]        # 0x7ff88ca52918
+    7ff88c7562ba:	b8 01 00 00 00       	mov    eax,0x1
+    7ff88c7562bf:	e9 e6 01 00 00       	jmp    0x7ff88c7564aa
+    7ff88c7562c4:	81 bc 24 08 01 00 00 	cmp    DWORD PTR [rsp+0x108],0x20a
+    7ff88c7562cb:	0a 02 00 00 
+    7ff88c7562cf:	0f 85 8f 00 00 00    	jne    0x7ff88c756364
+    7ff88c7562d5:	48 8d 15 74 fd 4e 00 	lea    rdx,[rip+0x4efd74]        # 0x7ff88cc46050
+    7ff88c7562dc:	48 8d 8c 24 88 00 00 	lea    rcx,[rsp+0x88]
+    7ff88c7562e3:	00 
+    7ff88c7562e4:	e8 07 94 ed ff       	call   0x7ff88c62f6f0
+    7ff88c7562e9:	90                   	nop
+    7ff88c7562ea:	48 83 3d ce 6f 6b 00 	cmp    QWORD PTR [rip+0x6b6fce],0x0        # 0x7ff88ce0d2c0
+    7ff88c7562f1:	00 
+    7ff88c7562f2:	74 62                	je     0x7ff88c756356
+    7ff88c7562f4:	48 8b 84 24 10 01 00 	mov    rax,QWORD PTR [rsp+0x110]
+    7ff88c7562fb:	00 
+    7ff88c7562fc:	48 c1 e8 10          	shr    rax,0x10
+    7ff88c756300:	48 25 ff ff 00 00    	and    rax,0xffff
+    7ff88c756306:	98                   	cwde   
+    7ff88c756307:	f3 0f 2a c0          	cvtsi2ss xmm0,eax
+    7ff88c75630b:	f3 0f 5e 05 91 9a 35 	divss  xmm0,DWORD PTR [rip+0x359a91]        # 0x7ff88caafda4
+    7ff88c756312:	00 
+    7ff88c756313:	48 8b 05 a6 6f 6b 00 	mov    rax,QWORD PTR [rip+0x6b6fa6]        # 0x7ff88ce0d2c0
+    7ff88c75631a:	f3 0f 11 80 94 02 00 	movss  DWORD PTR [rax+0x294],xmm0
+    7ff88c756321:	00 
+    7ff88c756322:	33 c9                	xor    ecx,ecx
+    7ff88c756324:	e8 47 8e 05 00       	call   0x7ff88c7af170
+    7ff88c756329:	0f b6 c0             	movzx  eax,al
+    7ff88c75632c:	85 c0                	test   eax,eax
+    7ff88c75632e:	74 26                	je     0x7ff88c756356
+    7ff88c756330:	48 c7 84 24 b0 00 00 	mov    QWORD PTR [rsp+0xb0],0x1
+    7ff88c756337:	00 01 00 00 00 
+    7ff88c75633c:	48 8d 8c 24 88 00 00 	lea    rcx,[rsp+0x88]
+    7ff88c756343:	00 
+    7ff88c756344:	e8 67 ca ed ff       	call   0x7ff88c632db0
+    7ff88c756349:	48 8b 84 24 b0 00 00 	mov    rax,QWORD PTR [rsp+0xb0]
+    7ff88c756350:	00 
+    7ff88c756351:	e9 54 01 00 00       	jmp    0x7ff88c7564aa
+    7ff88c756356:	48 8d 8c 24 88 00 00 	lea    rcx,[rsp+0x88]
+    7ff88c75635d:	00 
+    7ff88c75635e:	e8 4d ca ed ff       	call   0x7ff88c632db0
+    7ff88c756363:	90                   	nop
+    7ff88c756364:	8b 84 24 08 01 00 00 	mov    eax,DWORD PTR [rsp+0x108]
+    7ff88c75636b:	89 84 24 d8 00 00 00 	mov    DWORD PTR [rsp+0xd8],eax
+    7ff88c756372:	8b 84 24 d8 00 00 00 	mov    eax,DWORD PTR [rsp+0xd8]
+    7ff88c756379:	2d 00 02 00 00       	sub    eax,0x200
+    7ff88c75637e:	89 84 24 d8 00 00 00 	mov    DWORD PTR [rsp+0xd8],eax
+    7ff88c756385:	83 bc 24 d8 00 00 00 	cmp    DWORD PTR [rsp+0xd8],0xd
+    7ff88c75638c:	0d 
+    7ff88c75638d:	77 46                	ja     0x7ff88c7563d5
+    7ff88c75638f:	8b 84 24 d8 00 00 00 	mov    eax,DWORD PTR [rsp+0xd8]
+    7ff88c756396:	48 8d 0d 63 9c e2 ff 	lea    rcx,[rip+0xffffffffffe29c63]        # 0x7ff88c580000
+    7ff88c75639d:	8b 84 81 d8 64 1d 00 	mov    eax,DWORD PTR [rcx+rax*4+0x1d64d8]
+    7ff88c7563a4:	48 03 c1             	add    rax,rcx
+    7ff88c7563a7:	ff e0                	jmp    rax
+    7ff88c7563a9:	33 c0                	xor    eax,eax
+    7ff88c7563ab:	e9 fa 00 00 00       	jmp    0x7ff88c7564aa
+    7ff88c7563b0:	b8 01 00 00 00       	mov    eax,0x1
+    7ff88c7563b5:	e9 f0 00 00 00       	jmp    0x7ff88c7564aa
+    7ff88c7563ba:	e8 f1 25 f1 ff       	call   0x7ff88c6689b0
+    7ff88c7563bf:	48 8b c8             	mov    rcx,rax
+    7ff88c7563c2:	e8 c9 fe 0b 00       	call   0x7ff88c816290
+    7ff88c7563c7:	0f b6 c0             	movzx  eax,al
+    7ff88c7563ca:	85 c0                	test   eax,eax
+    7ff88c7563cc:	74 07                	je     0x7ff88c7563d5
+    7ff88c7563ce:	33 c0                	xor    eax,eax
+    7ff88c7563d0:	e9 d5 00 00 00       	jmp    0x7ff88c7564aa
+    7ff88c7563d5:	83 bc 24 08 01 00 00 	cmp    DWORD PTR [rsp+0x108],0x8
+    7ff88c7563dc:	08 
+    7ff88c7563dd:	74 34                	je     0x7ff88c756413
+    7ff88c7563df:	83 bc 24 08 01 00 00 	cmp    DWORD PTR [rsp+0x108],0x1c
+    7ff88c7563e6:	1c 
+    7ff88c7563e7:	75 0b                	jne    0x7ff88c7563f4
+    7ff88c7563e9:	48 83 bc 24 10 01 00 	cmp    QWORD PTR [rsp+0x110],0x0
+    7ff88c7563f0:	00 00 
+    7ff88c7563f2:	74 1f                	je     0x7ff88c756413
+    7ff88c7563f4:	83 bc 24 08 01 00 00 	cmp    DWORD PTR [rsp+0x108],0x6
+    7ff88c7563fb:	06 
+    7ff88c7563fc:	75 2a                	jne    0x7ff88c756428
+    7ff88c7563fe:	48 8b 84 24 10 01 00 	mov    rax,QWORD PTR [rsp+0x110]
+    7ff88c756405:	00 
+    7ff88c756406:	48 25 ff ff 00 00    	and    rax,0xffff
+    7ff88c75640c:	0f b7 c0             	movzx  eax,ax
+    7ff88c75640f:	85 c0                	test   eax,eax
+    7ff88c756411:	75 15                	jne    0x7ff88c756428
+    7ff88c756413:	41 b8 03 00 00 00    	mov    r8d,0x3
+    7ff88c756419:	b2 01                	mov    dl,0x1
+    7ff88c75641b:	48 8d 0d 1e 6a 6b 00 	lea    rcx,[rip+0x6b6a1e]        # 0x7ff88ce0ce40
+    7ff88c756422:	e8 89 c1 ea ff       	call   0x7ff88c6025b0
+    7ff88c756427:	90                   	nop
+    7ff88c756428:	48 8b 84 24 18 01 00 	mov    rax,QWORD PTR [rsp+0x118]
+    7ff88c75642f:	00 
+    7ff88c756430:	48 89 44 24 20       	mov    QWORD PTR [rsp+0x20],rax
+    7ff88c756435:	4c 8b 8c 24 10 01 00 	mov    r9,QWORD PTR [rsp+0x110]
+    7ff88c75643c:	00 
+    7ff88c75643d:	44 8b 84 24 08 01 00 	mov    r8d,DWORD PTR [rsp+0x108]
+    7ff88c756444:	00 
+    7ff88c756445:	48 8b 94 24 00 01 00 	mov    rdx,QWORD PTR [rsp+0x100]
+    7ff88c75644c:	00 
+    7ff88c75644d:	48 8b 0d b4 69 6b 00 	mov    rcx,QWORD PTR [rip+0x6b69b4]        # 0x7ff88ce0ce08
+    7ff88c756454:	ff 15 ae c4 2f 00    	call   QWORD PTR [rip+0x2fc4ae]        # 0x7ff88ca52908
+    7ff88c75645a:	48 89 84 24 98 00 00 	mov    QWORD PTR [rsp+0x98],rax
+    7ff88c756461:	00 
+    7ff88c756462:	83 bc 24 08 01 00 00 	cmp    DWORD PTR [rsp+0x108],0x6
+    7ff88c756469:	06 
+    7ff88c75646a:	74 1e                	je     0x7ff88c75648a
+    7ff88c75646c:	83 bc 24 08 01 00 00 	cmp    DWORD PTR [rsp+0x108],0x1c
+    7ff88c756473:	1c 
+    7ff88c756474:	74 14                	je     0x7ff88c75648a
+    7ff88c756476:	83 bc 24 08 01 00 00 	cmp    DWORD PTR [rsp+0x108],0x7
+    7ff88c75647d:	07 
+    7ff88c75647e:	74 0a                	je     0x7ff88c75648a
+    7ff88c756480:	83 bc 24 08 01 00 00 	cmp    DWORD PTR [rsp+0x108],0x8
+    7ff88c756487:	08 
+    7ff88c756488:	75 18                	jne    0x7ff88c7564a2
+    7ff88c75648a:	e8 21 25 f1 ff       	call   0x7ff88c6689b0
+    7ff88c75648f:	48 8b c8             	mov    rcx,rax
+    7ff88c756492:	e8 f9 fd 0b 00       	call   0x7ff88c816290
+    7ff88c756497:	b2 01                	mov    dl,0x1
+    7ff88c756499:	0f b6 c8             	movzx  ecx,al
+    7ff88c75649c:	e8 df da ff ff       	call   0x7ff88c753f80
+    7ff88c7564a1:	90                   	nop
+    7ff88c7564a2:	48 8b 84 24 98 00 00 	mov    rax,QWORD PTR [rsp+0x98]
+    7ff88c7564a9:	00 
+    7ff88c7564aa:	48 8b f8             	mov    rdi,rax
+    7ff88c7564ad:	48 8b cc             	mov    rcx,rsp
+    7ff88c7564b0:	48 8d 15 99 87 35 00 	lea    rdx,[rip+0x358799]        # 0x7ff88caaec50
+    7ff88c7564b7:	e8 04 01 23 00       	call   0x7ff88c9865c0
+    7ff88c7564bc:	48 8b c7             	mov    rax,rdi
+    7ff88c7564bf:	48 8b 8c 24 e0 00 00 	mov    rcx,QWORD PTR [rsp+0xe0]
+    7ff88c7564c6:	00 
+    7ff88c7564c7:	48 33 cc             	xor    rcx,rsp
+    7ff88c7564ca:	e8 b1 08 23 00       	call   0x7ff88c986d80
+    7ff88c7564cf:	48 81 c4 f0 00 00 00 	add    rsp,0xf0
+    7ff88c7564d6:	5f                   	pop    rdi
+    7ff88c7564d7:	c3                   	ret    
+    7ff88c7564d8:	ba 63 1d 00 a9       	mov    edx,0xa9001d63
+    7ff88c7564dd:	63 1d 00 a9 63 1d    	movsxd ebx,DWORD PTR [rip+0x1d63a900]        # 0x7ff8a9d90de3
+    7ff88c7564e3:	00 a9 63 1d 00 a9    	add    BYTE PTR [rcx-0x56ffe29d],ch
+    7ff88c7564e9:	63 1d 00 a9 63 1d    	movsxd ebx,DWORD PTR [rip+0x1d63a900]        # 0x7ff8a9d90def
+    7ff88c7564ef:	00 a9 63 1d 00 a9    	add    BYTE PTR [rcx-0x56ffe29d],ch
+    7ff88c7564f5:	63 1d 00 a9 63 1d    	movsxd ebx,DWORD PTR [rip+0x1d63a900]        # 0x7ff8a9d90dfb
+    7ff88c7564fb:	00 a9 63 1d 00 d5    	add    BYTE PTR [rcx-0x2affe29d],ch
+    7ff88c756501:	63 1d 00 b0 63 1d    	movsxd ebx,DWORD PTR [rip+0x1d63b000]        # 0x7ff8a9d91507
+    7ff88c756507:	00 b0 63 1d 00 b0    	add    BYTE PTR [rax-0x4fffe29d],dh
+    7ff88c75650d:	63                   	.byte 0x63
+    7ff88c75650e:	1d                   	.byte 0x1d
+	...

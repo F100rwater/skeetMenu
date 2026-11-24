@@ -1,0 +1,12 @@
+0x7ff88c822000  nop
+0x7ff88c822001  lea     rdx, [rsp+9BE8h+var_7A70]
+0x7ff88c822009  mov     rcx, [rsp+9BE8h+var_990]
+0x7ff88c822011  call    sub_7FF88C593880
+0x7ff88c822016  mov     [rsp+9BE8h+var_988], rax
+0x7ff88c82201e  mov     rax, [rsp+9BE8h+arg_0]
+0x7ff88c822026  mov     rax, [rax]
+0x7ff88c822029  mov     rax, [rax]
+0x7ff88c82202c  add     rax, 50h ; 'P'
+0x7ff88c822030  mov     [rsp+9BE8h+var_980], rax
+0x7ff88c822038  lea     rdx, aMiscStopedgeKe_2; "misc_stopedge_key"
+0x7ff88c82203f  lea     rcx, [rsp+9BE8h+var_7A98]

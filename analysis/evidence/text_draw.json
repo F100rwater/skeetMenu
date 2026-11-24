@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "1e2179aa880e",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\80cf1e63aa0d.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\n \"dword_7FF88CACAC94\": 19.0,\n \"X\": 2.0,\n \"dword_7FF88CA57BA4\": 1.0,\n \"text_pseudo\": \"// Hidden C++ exception states: #wind=6\\n__m128 __fastcall sub_7FF88C8A0C90(\\n        __int64 a1,\\n        _BYTE *a2,\\n        float a3,\\n        float a4,\\n        int a5,\\n        __int64 a6,\\n        char a7,\\n        int a8,\\n        float a9)\\n{\\n  _DWORD *v9; // rdi\\n  __int64 i; // rcx\\n  __m128 result; // xmm0\\n  __m128 v12; // xmm1\\n  __m128 v13; // xmm1\\n  __int64 *v14; // rax\\n  __int64 *v15; // rax\\n  int v16; // r9d\\n  __int64 *v17; // rax\\n  __int64 *v18; // rax\\n  int v19; // r9d\\n  __int64 *v20; // rax\\n  __int64 *v21; // rax\\n  int v22; // r9d\\n  __int64 *v23; // rax\\n  __int64 *v24; // rax\\n  int v25; // r9d\\n  __int64 *v26; // rax\\n  __int64 *v27; // rax\\n  int v28; // r9d\\n  __int64 *v29; // rax\\n  __int64 *v30; // rax\\n  int v31; // r9d\\n  __int64 *v32; // rax\\n  __int64 *v33; // rax\\n  int v34; // r9d\\n  __int64 *v35; // rax\\n  __int64 *v36; // rax\\n  int v37; // r9d\\n  __int64 *v38; // rax\\n  __int64 *v39; // rax\\n  int v40; // r9d\\n  __m128 v41; // xmm1\\n  _BYTE *v42; // [rsp+60h] [rbp-768h] BYREF\\n  float v43[3]; // [rsp+78h] [rbp-750h] BYREF\\n  float v44; // [rsp+84h] [rbp-744h]\\n  float v45; // [rsp+88h] [rbp-740h]\\n  float v46; // [rsp+8Ch] [rbp-73Ch]\\n  float v47; // [rsp+90h] [rbp-738h]\\n  _BYTE *v48; // [rsp+A8h] [rbp-720h] BYREF\\n  unsigned int v49; // [rsp+B4h] [rbp-714h]\\n  __int64 v50; // [rsp+B8h] [rbp-710h]\\n  float v51; // [rsp+C0h] [rbp-708h]\\n  float v52; // [rsp+C4h] [rbp-704h]\\n  float v53; // [rsp+C8h] [rbp-700h]\\n  float v54; // [rsp+CCh] [rbp-6FCh]\\n  __int64 v55; // [rsp+D0h] [rbp-6F8h]\\n  int v56; // [rsp+D8h] [rbp-6F0h]\\n  _BYTE v57[40]; // [rsp+E0h] [rbp-6E8h] BYREF\\n  _BYTE v58[40]; // [rsp+108h] [rbp-6C0h] BYREF\\n  _BYTE v59[40]; // [rsp+130h] [rbp-698h] BYREF\\n  _BYTE v60[40]; // [rsp+158h] [rbp-670h] BYREF\\n  _BYTE v61[40]; // [rsp+180h] [rbp-648h] BYREF\\n  _BYTE v62[40]; // [rsp+1\"\n}\n",
+    "stderr": ""
+  }
+}

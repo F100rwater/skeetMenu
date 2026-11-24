@@ -1,0 +1,27 @@
+{
+  "database": {
+    "instance_id": "443e5475fffe",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\cb2b356b73aa.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "0x7ff88c80d290 sub_7FF88C80D290 -> C:\\work\\gs_imgui\\analysis\\evidence\\pseudo\\resize_7FF88C80D290.c (25377 bytes)\n0x7ff88c7b3710 sub_7FF88C7B3710 -> C:\\work\\gs_imgui\\analysis\\evidence\\pseudo\\resize_7FF88C7B3710.c (36983 bytes)\n0x7ff88c7b76d0 sub_7FF88C7B76D0 -> C:\\work\\gs_imgui\\analysis\\evidence\\pseudo\\resize_7FF88C7B76D0.c (27481 bytes)\n0x7ff88c5b07a0 sub_7FF88C5B07A0 -> C:\\work\\gs_imgui\\analysis\\evidence\\pseudo\\resize_7FF88C5B07A0.c (1922 bytes)\n0x7ff88c5b0af0 sub_7FF88C5B0AF0 -> C:\\work\\gs_imgui\\analysis\\evidence\\pseudo\\resize_7FF88C5B0AF0.c (2817 bytes)\n0x7ff88c7b36c0 sub_7FF88C7B36C0 -> C:\\work\\gs_imgui\\analysis\\evidence\\pseudo\\resize_7FF88C7B36C0.c (253 bytes)\n0x7ff88c7b3670 sub_7FF88C7B3670 -> C:\\work\\gs_imgui\\analysis\\evidence\\pseudo\\resize_7FF88C7B3670.c (253 bytes)\n0x7ff88c7b2a10 sub_7FF88C7B2A10 -> C:\\work\\gs_imgui\\analysis\\evidence\\pseudo\\resize_7FF88C7B2A10.c (1699 bytes)\n0x7ff88c8a2af0 sub_7FF88C8A2AF0 -> C:\\work\\gs_imgui\\analysis\\evidence\\pseudo\\resize_7FF88C8A2AF0.c (3720 bytes)\n0x7ff88c8a3130 sub_7FF88C8A3130 -> C:\\work\\gs_imgui\\analysis\\evidence\\pseudo\\resize_7FF88C8A3130.c (3496 bytes)\n0x7ff88c8a38e0 sub_7FF88C8A38E0 -> C:\\work\\gs_imgui\\analysis\\evidence\\pseudo\\resize_7FF88C8A38E0.c (2004 bytes)\n0x7ff88c8a27b0 sub_7FF88C8A27B0 -> C:\\work\\gs_imgui\\analysis\\evidence\\pseudo\\resize_7FF88C8A27B0.c (521 bytes)\n0x7ff88c7b0020 sub_7FF88C7B0020 -> C:\\work\\gs_imgui\\analysis\\evidence\\pseudo\\resize_7FF88C7B0020.c (7911 bytes)\n0x7ff88c7bb3f0 sub_7FF88C7BB3F0 -> C:\\work\\gs_imgui\\analysis\\evidence\\pseudo\\resize_7FF88C7BB3F0.c (29792 bytes)\n0x7ff88c7c6100 sub_7FF88C7C6100 -> C:\\work\\gs_imgui\\analysis\\evidence\\pseudo\\resize_7FF88C7C6100.c (31606 bytes)\n0x7ff88c7c8cd0 sub_7FF88C7C8CD0 -> C:\\work\\gs_imgui\\analysis\\evidence\\pseudo\\resize_7FF88C7C8CD0.c (8526 bytes)\n0x7ff88c7c9930 sub_7FF88C7C9930 -> C:\\work\\gs_imgui\\analysis\\evidence\\pseudo\\resize_7FF88C7C9930.c (7228 bytes)\n0x7ff88c7cb900 sub_7FF88C7CB900 -> C:\\work\\gs_imgui\\analysis\\evidence\\pseudo\\resize_7FF88C7CB900.c (7623 bytes)\n0x7ff88c7cd440 sub_7FF88C7CD440 -> C:\\work\\gs_imgui\\analysis\\evidence\\pseudo\\resize_7FF88C7CD440.c (30607 bytes)\n0x7ff88c7d3db0 sub_7FF88C7D3DB0 -> C:\\work\\gs_imgui\\analysis\\evidence\\pseudo\\resize_7FF88C7D3DB0.c (16498 bytes)\n0x7ff88c7dcab0 sub_7FF88C7DCAB0 -> C:\\work\\gs_imgui\\analysis\\evidence\\pseudo\\resize_7FF88C7DCAB0.c (17760 bytes)\n0x7ff88c872440 sub_7FF88C872440 -> C:\\work\\gs_imgui\\analysis\\evidence\\pseudo\\resize_7FF88C872440.c (10282 bytes)\n0x7ff88c59bd40 sub_7FF88C59BD40 -> C:\\work\\gs_imgui\\analysis\\evidence\\pseudo\\resize_7FF88C59BD40.c (163569 bytes)\n0x7ff88c899720 sub_7FF88C899720 -> C:\\work\\gs_imgui\\analysis\\evidence\\pseudo\\resize_7FF88C899720.c (15803 bytes)\n0x7ff88c8a8a00 sub_7FF88C8A8A00 -> C:\\work\\gs_imgui\\analysis\\evidence\\pseudo\\resize_7FF88C8A8A00.c (1979 bytes)\n0x7ff88c8b12a0 sub_7FF88C8B12A0 -> C:\\work\\gs_imgui\\analysis\\evidence\\pseudo\\resize_7FF88C8B12A0.c (1894 bytes)\n",
+    "stderr": ""
+  },
+  "isolation": {
+    "source": "C:\\work\\gs_imgui\\gs (1)_dump.dll.i64",
+    "opened": "C:\\Users\\hj4kleet\\AppData\\Local\\Temp\\ida-re-gs (1)_dump.dll-rovoc6tq\\gs (1)_dump.dll.i64",
+    "copied": [
+      "C:\\work\\gs_imgui\\gs (1)_dump.dll.i64"
+    ],
+    "ignored": [],
+    "master_unchanged": true,
+    "saved": false,
+    "kept_copy": false
+  }
+}

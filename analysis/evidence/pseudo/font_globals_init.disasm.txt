@@ -1,0 +1,103 @@
+0x7ff88c896f48  mov     ecx, 138h
+0x7ff88c896f4b  rep stosb
+0x7ff88c896f4d  mov     rcx, [rsp+1298h+var_7C0]
+0x7ff88c896f55  call    sub_7FF88C8B1690
+0x7ff88c896f5a  mov     [rsp+1298h+var_310], rax
+0x7ff88c896f62  jmp     short loc_7FF88C896F70
+0x7ff88c896f64  mov     [rsp+1298h+var_310], 0
+0x7ff88c896f70  mov     rax, [rsp+1298h+var_310]
+0x7ff88c896f78  mov     [rsp+1298h+var_7C8], rax
+0x7ff88c896f80  mov     rax, [rsp+1298h+var_7C8]
+0x7ff88c896f88  mov     cs:qword_7FF88CE16360, rax
+0x7ff88c896f8f  mov     [rsp+1298h+Flags1], 0
+0x7ff88c896f97  mov     byte ptr [rsp+1298h+pTarget], 1
+0x7ff88c896f9c  mov     byte ptr [rsp+1298h+pEntrypoint], 6
+0x7ff88c896fa1  mov     byte ptr [rsp+1298h+pInclude], 0
+0x7ff88c896fa6  mov     r9d, 9
+0x7ff88c896fac  lea     r8, aVerdana_2; "Verdana"
+0x7ff88c896fb3  mov     rax, [rsp+1298h+arg_0]
+----
+0x7ff88c896f7f  mov     [rsp+1298h+var_7C8], rax
+0x7ff88c896f80  mov     rax, [rsp+1298h+var_7C8]
+0x7ff88c896f88  mov     cs:qword_7FF88CE16360, rax
+0x7ff88c896f8f  mov     [rsp+1298h+Flags1], 0
+0x7ff88c896f97  mov     byte ptr [rsp+1298h+pTarget], 1
+0x7ff88c896f9c  mov     byte ptr [rsp+1298h+pEntrypoint], 6
+0x7ff88c896fa1  mov     byte ptr [rsp+1298h+pInclude], 0
+0x7ff88c896fa6  mov     r9d, 9
+0x7ff88c896fac  lea     r8, aVerdana_2; "Verdana"
+0x7ff88c896fb3  mov     rax, [rsp+1298h+arg_0]
+0x7ff88c896fbb  mov     rdx, [rax+18h]
+0x7ff88c896fbf  mov     rcx, cs:qword_7FF88CE16360
+0x7ff88c896fc6  call    sub_7FF88C87A7B0
+0x7ff88c896fcb  nop
+0x7ff88c896fcc  mov     ecx, 138h; unsigned __int64
+0x7ff88c896fd1  call    operator new(unsigned __int64)
+0x7ff88c896fd6  mov     [rsp+1298h+var_7B0], rax
+0x7ff88c896fde  cmp     [rsp+1298h+var_7B0], 0
+0x7ff88c896fe7  jz      short loc_7FF88C897023
+0x7ff88c896fe9  mov     edx, 138h
+0x7ff88c896fee  mov     rcx, [rsp+1298h+var_7B0]
+----
+0x7ff88c897007  mov     ecx, 138h
+0x7ff88c89700a  rep stosb
+0x7ff88c89700c  mov     rcx, [rsp+1298h+var_7B0]
+0x7ff88c897014  call    sub_7FF88C8B1690
+0x7ff88c897019  mov     [rsp+1298h+var_308], rax
+0x7ff88c897021  jmp     short loc_7FF88C89702F
+0x7ff88c897023  mov     [rsp+1298h+var_308], 0
+0x7ff88c89702f  mov     rax, [rsp+1298h+var_308]
+0x7ff88c897037  mov     [rsp+1298h+var_7B8], rax
+0x7ff88c89703f  mov     rax, [rsp+1298h+var_7B8]
+0x7ff88c897047  mov     cs:qword_7FF88CE16368, rax
+0x7ff88c89704e  mov     [rsp+1298h+Flags1], 0
+0x7ff88c897056  mov     byte ptr [rsp+1298h+pTarget], 1
+0x7ff88c89705b  mov     byte ptr [rsp+1298h+pEntrypoint], 6
+0x7ff88c897060  mov     byte ptr [rsp+1298h+pInclude], 1
+0x7ff88c897065  mov     r9d, 9
+0x7ff88c89706b  lea     r8, aVerdana_3; "Verdana"
+0x7ff88c897072  mov     rax, [rsp+1298h+arg_0]
+----
+0x7ff88c89703e  mov     [rsp+1298h+var_7B8], rax
+0x7ff88c89703f  mov     rax, [rsp+1298h+var_7B8]
+0x7ff88c897047  mov     cs:qword_7FF88CE16368, rax
+0x7ff88c89704e  mov     [rsp+1298h+Flags1], 0
+0x7ff88c897056  mov     byte ptr [rsp+1298h+pTarget], 1
+0x7ff88c89705b  mov     byte ptr [rsp+1298h+pEntrypoint], 6
+0x7ff88c897060  mov     byte ptr [rsp+1298h+pInclude], 1
+0x7ff88c897065  mov     r9d, 9
+0x7ff88c89706b  lea     r8, aVerdana_3; "Verdana"
+0x7ff88c897072  mov     rax, [rsp+1298h+arg_0]
+0x7ff88c89707a  mov     rdx, [rax+18h]
+0x7ff88c89707e  mov     rcx, cs:qword_7FF88CE16368
+0x7ff88c897085  call    sub_7FF88C87A7B0
+0x7ff88c89708a  nop
+0x7ff88c89708b  mov     ecx, 138h; unsigned __int64
+0x7ff88c897090  call    operator new(unsigned __int64)
+0x7ff88c897095  mov     [rsp+1298h+var_7A0], rax
+0x7ff88c89709d  cmp     [rsp+1298h+var_7A0], 0
+0x7ff88c8970a6  jz      short loc_7FF88C8970E2
+0x7ff88c8970a8  mov     edx, 138h
+0x7ff88c8970ad  mov     rcx, [rsp+1298h+var_7A0]
+----
+0x7ff88c898c5a  lea     rcx, [rsp+1298h+var_8F8]
+0x7ff88c898c62  call    sub_7FF88C8B6A90
+0x7ff88c898c67  nop
+0x7ff88c898c68  cmp     cs:qword_7FF88CE16408, 0
+0x7ff88c898c70  jnz     short loc_7FF88C898CA8
+0x7ff88c898c72  lea     rcx, unk_7FF88CE0D220
+0x7ff88c898c79  call    sub_7FF88C593A30
+0x7ff88c898c7e  mov     [rsp+1298h+var_F8], rax
+0x7ff88c898c86  lea     rdx, aErrorVerdanabT; "[error] verdanab.ttf / Tahoma-Bold.ttf "...
+0x7ff88c898c8d  mov     rcx, [rsp+1298h+var_F8]
+0x7ff88c898c95  call    sub_7FF88C7A9E10
+0x7ff88c898c9a  mov     rax, cs:qword_7FF88CE16368
+0x7ff88c898ca1  mov     cs:qword_7FF88CE16408, rax
+0x7ff88c898ca8  lea     rcx, [rsp+1298h+var_8F8]
+0x7ff88c898cb0  call    sub_7FF88C78B4D0
+0x7ff88c898cb5  nop
+0x7ff88c898cb6  lea     rcx, [rsp+1298h+var_960]
+0x7ff88c898cbe  call    sub_7FF88C592D60
+0x7ff88c898cc3  nop
+0x7ff88c898cc4  lea     rcx, [rsp+1298h+var_A98]
+----

@@ -1,0 +1,27 @@
+0x7ff88c7e2b28  mov     rax, [rsp+0AF8h+var_100]
+0x7ff88c7e2b29  mov     [rsp+0AF8h+var_AD0], rax
+0x7ff88c7e2b2e  mov     dword ptr [rsp+0AF8h+var_AD8], 0
+0x7ff88c7e2b36  movss   xmm3, [rsp+0AF8h+var_96C]
+0x7ff88c7e2b3f  movss   xmm2, [rsp+0AF8h+var_970]
+0x7ff88c7e2b48  mov     rdx, [rsp+0AF8h+var_9D0]
+0x7ff88c7e2b50  mov     rcx, [rsp+0AF8h+var_110]
+0x7ff88c7e2b58  call    sub_7FF88C8A0C90
+----
+0x7ff88c7e3a44  mov     rax, [rsp+0AF8h+var_48]
+0x7ff88c7e3a48  mov     [rsp+0AF8h+var_AD0], rax
+0x7ff88c7e3a4d  mov     dword ptr [rsp+0AF8h+var_AD8], 0
+0x7ff88c7e3a55  movss   xmm3, [rsp+0AF8h+var_40]
+0x7ff88c7e3a5e  movss   xmm2, [rsp+0AF8h+var_3C]
+0x7ff88c7e3a67  lea     rdx, [rsp+0AF8h+var_A88]
+0x7ff88c7e3a6c  mov     rcx, [rsp+0AF8h+var_50]
+0x7ff88c7e3a74  call    sub_7FF88C8A0C90
+----
+0x7ff88c7e3b08  mov     rax, [rsp+0AF8h+var_30]
+0x7ff88c7e3b0c  mov     [rsp+0AF8h+var_AD0], rax
+0x7ff88c7e3b11  mov     dword ptr [rsp+0AF8h+var_AD8], 0
+0x7ff88c7e3b19  movss   xmm3, [rsp+0AF8h+var_6E0]
+0x7ff88c7e3b22  movss   xmm2, [rsp+0AF8h+var_6E4]
+0x7ff88c7e3b2b  lea     rdx, [rsp+0AF8h+var_A88]
+0x7ff88c7e3b30  mov     rcx, [rsp+0AF8h+var_38]
+0x7ff88c7e3b38  call    sub_7FF88C8A0C90
+----

@@ -1,0 +1,46 @@
+0x7ff88c7e1d60  call    sub_7FF88C5E80A0
+0x7ff88c7e1d65  mov     [rsp+0AF8h+var_8C0], rax
+0x7ff88c7e1d6d  mov     eax, 1DC8h
+0x7ff88c7e1d72  mov     eax, eax
+0x7ff88c7e1d74  mov     ecx, cs:TlsIndex
+0x7ff88c7e1d7a  mov     rdx, gs:58h
+0x7ff88c7e1d83  mov     rcx, [rdx+rcx*8]
+0x7ff88c7e1d87  mov     eax, [rax+rcx]
+0x7ff88c7e1d8a  cmp     cs:dword_7FF88CE15840, eax
+0x7ff88c7e1d90  jle     short loc_7FF88C7E1DDE
+0x7ff88c7e1d92  lea     rcx, dword_7FF88CE15840
+0x7ff88c7e1d99  call    _Init_thread_header
+0x7ff88c7e1d9e  cmp     cs:dword_7FF88CE15840, 0FFFFFFFFh
+0x7ff88c7e1da5  jnz     short loc_7FF88C7E1DDE
+0x7ff88c7e1da7  mov     edx, 50h ; 'P'
+0x7ff88c7e1dac  lea     rcx, unk_7FF88CE157F0
+0x7ff88c7e1db3  call    sub_7FF88C806850
+0x7ff88c7e1db8  lea     rcx, unk_7FF88CE157F0
+0x7ff88c7e1dbf  call    sub_7FF88C7F4EC0
+0x7ff88c7e1dc4  lea     rcx, sub_7FF88CA4FD80; void (__cdecl *)()
+0x7ff88c7e1dcb  call    atexit
+0x7ff88c7e1dd0  nop
+0x7ff88c7e1dd1  lea     rcx, dword_7FF88CE15840
+0x7ff88c7e1dd8  call    _Init_thread_footer
+0x7ff88c7e1ddd  nop
+0x7ff88c7e1dde  call    cs:__imp_GetTickCount; KERNEL32
+0x7ff88c7e1de4  mov     [rsp+0AF8h+var_8B8], eax
+0x7ff88c7e1deb  lea     r8, [rsp+0AF8h+var_8F0]
+0x7ff88c7e1df3  lea     rdx, [rsp+0AF8h+var_668]
+0x7ff88c7e1dfb  lea     rcx, unk_7FF88CE157F0
+0x7ff88c7e1e02  call    sub_7FF88C809380
+0x7ff88c7e1e07  mov     [rsp+0AF8h+var_1A8], rax
+0x7ff88c7e1e0f  mov     rax, [rsp+0AF8h+var_1A8]
+0x7ff88c7e1e17  mov     [rsp+0AF8h+var_1A0], rax
+0x7ff88c7e1e1f  mov     eax, [rsp+0AF8h+var_208]
+0x7ff88c7e1e26  or      eax, 1
+0x7ff88c7e1e29  mov     [rsp+0AF8h+var_208], eax
+0x7ff88c7e1e30  mov     rax, [rsp+0AF8h+var_1A0]
+0x7ff88c7e1e38  mov     [rsp+0AF8h+var_198], rax
+0x7ff88c7e1e40  lea     rdx, [rsp+0AF8h+var_650]
+0x7ff88c7e1e48  lea     rcx, unk_7FF88CE157F0
+0x7ff88c7e1e4f  call    sub_7FF88C808F00
+0x7ff88c7e1e54  mov     [rsp+0AF8h+var_190], rax
+0x7ff88c7e1e5c  mov     rax, [rsp+0AF8h+var_190]
+0x7ff88c7e1e64  mov     [rsp+0AF8h+var_188], rax
+0x7ff88c7e1e6c  mov     eax, [rsp+0AF8h+var_208]

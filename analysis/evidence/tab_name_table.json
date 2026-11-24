@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "aa08febef077",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\0701e45d772d.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\n \"base\": \"0x7ff88cade060\",\n \"qwords\": [\n  {\n   \"ea\": \"0x7ff88cade060\",\n   \"qword\": \"0x736c6c\",\n   \"string\": null\n  },\n  {\n   \"ea\": \"0x7ff88cade068\",\n   \"qword\": \"0x6c6564206c6c696b\",\n   \"string\": null\n  },\n  {\n   \"ea\": \"0x7ff88cade070\",\n   \"qword\": \"0x72656d6974207961\",\n   \"string\": null\n  },\n  {\n   \"ea\": \"0x7ff88cade078\",\n   \"qword\": \"0x73646e6f63657320\",\n   \"string\": null\n  },\n  {\n   \"ea\": \"0x7ff88cade080\",\n   \"qword\": \"0x6567615200000000\",\n   \"string\": null\n  },\n  {\n   \"ea\": \"0x7ff88cade088\",\n   \"qword\": \"0x0\",\n   \"string\": null\n  },\n  {\n   \"ea\": \"0x7ff88cade090\",\n   \"qword\": \"0x6d69612d69746e41\",\n   \"string\": null\n  },\n  {\n   \"ea\": \"0x7ff88cade098\",\n   \"qword\": \"0x6967654c00000000\",\n   \"string\": null\n  },\n  {\n   \"ea\": \"0x7ff88cade0a0\",\n   \"qword\": \"0x74\",\n   \"string\": null\n  },\n  {\n   \"ea\": \"0x7ff88cade0a8\",\n   \"qword\": \"0x736c6175736956\",\n   \"string\": null\n  },\n  {\n   \"ea\": \"0x7ff88cade0b0\",\n   \"qword\": \"0x6373694d\",\n   \"string\": null\n  },\n  {\n   \"ea\": \"0x7ff88cade0b8\",\n   \"qword\": \"0x736e696b53\",\n   \"string\": null\n  },\n  {\n   \"ea\": \"0x7ff88cade0c0\",\n   \"qword\": \"0x73726579616c50\",\n   \"string\": null\n  },\n  {\n   \"ea\": \"0x7ff88cade0c8\",\n   \"qword\": \"0x6769666e6f43\",\n   \"string\": null\n  },\n  {\n   \"ea\": \"0x7ff88cade0d0\",\n   \"qword\": \"0x203e200061754c\",\n   \"string\": null\n  },\n  {\n   \"ea\": \"0x7ff88cade0d8\",\n   \"qword\": \"0x20\",\n   \"string\": null\n  },\n  {\n   \"ea\": \"0x7ff88cade0e0\",\n   \"qword\": \"0x8\",\n   \"string\": null\n  },\n  {\n   \"ea\": \"0x7ff88cade0e8\",\n   \"qword\": \"0x746c7561666544\",\n   \"string\": null\n  },\n  {\n   \"ea\": \"0x7ff88cade0f0\",\n   \"qword\": \"0x8\",\n   \"string\": null\n  },\n  {\n   \"ea\": \"0x7ff88cade0f8\",\n   \"qword\": \"0x75252e7525\",\n   \"string\": null\n  },\n  {\n   \"ea\": \"0x7ff88cade100\",\n   \"qword\": \"0x2200223a22\",\n   \"string\": null\n  },\n  {\n   \"ea\": \"0x7ff88cade108\",\n   \"qword\": \"0x796e616d726547\",\n   \"string\": null\n  },\n  {\n   \"ea\": \"0x7ff88cade110\",\n   \"qword\": \"0x65636e617246\",\n   \"string\": null\n  },\n  {\n   \"ea\": \"0x7ff88cade118\",\n   \"qword\": \"0x4b20646574696e55\",\n   \"string\": null\n  }\n ],\n \"xrefs\": []\n}\n",
+    "stderr": ""
+  }
+}

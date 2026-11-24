@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "c4ccd038f3d9",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\0ac6632d4972.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\color_tostring_5C1240.c\", \"len\": 2421, \"pseudo\": \"// Hidden C++ exception states: #wind=9\\n__int64 __fastcall sub_7FF88C5C1240(__int64 a1, unsigned int *a2)\\n{\\n  _BYTE v3[40]; // [rsp+20h] [rbp-238h] BYREF\\n  _BYTE v4[40]; // [rsp+48h] [rbp-210h] BYREF\\n  _BYTE v5[40]; // [rsp+70h] [rbp-1E8h] BYREF\\n  _BYTE v6[40]; // [rsp+98h] [rbp-1C0h] BYREF\\n  _BYTE v7[40]; // [rsp+C0h] [rbp-198h] BYREF\\n  _BYTE v8[40]; // [rsp+E8h] [rbp-170h] BYREF\\n  _BYTE v9[40]; // [rsp+110h] [rbp-148h] BYREF\\n  _BYTE v10[40]; // [rsp+138h] [rbp-120h] BYREF\\n  _BYTE v11[40]; // [rsp+160h] [rbp-F8h] BYREF\\n  int v12; // [rsp+188h] [rbp-D0h]\\n  __int64 v13; // [rsp+190h] [rbp-C8h]\\n  __int64 v14; // [rsp+198h] [rbp-C0h]\\n  __int64 v15; // [rsp+1A0h] [rbp-B8h]\\n  __int64 v16; // [rsp+1A8h] [rbp-B0h]\\n  __int64 v17; // [rsp+1B0h] [rbp-A8h]\\n  __int64 v18; // [rsp+1B8h] [rbp-A0h]\\n  __int64 v19; // [rsp+1C0h] [rbp-98h]\\n  __int64 v20; // [rsp+1C8h] [rbp-90h]\\n  __int64 v21; // [rsp+1D0h] [rbp-88h]\\n  __int64 v22; // [rsp+1D8h] [rbp-80h]\\n  __int64 v23; // [rsp+1E0h] [rbp-78h]\\n  __int64 v24; // [rsp+1E8h] [rbp-70h]\\n  __int64 v25; // [rsp+1F0h] [rbp-68h]\\n  __int64 v26; // [rsp+1F8h] [rbp-60h]\\n  __int64 v27; // [rsp+200h] [rbp-58h]\\n  __int64 v28; // [rsp+208h] [rbp-50h]\\n  __int64 v29; // [rsp+210h] [rbp-48h]\\n  __int64 v30; // [rsp+218h] [rbp-40h]\\n  __int64 v31; // [rsp+220h] [rbp-38h]\\n  __int64 v32; // [rsp+228h] [rbp-30h]\\n  __int64 v33; // [rsp+230h] [rbp-28h]\\n  __int64 v34; // [rsp+238h] [rbp-20h]\\n  __int64 v35; // [rsp+240h] [rbp-18h]\\n  __int64 v36; // [rsp+248h] [rbp-10h]\\n\\n  v12 = 0;\\n  _CheckForDebuggerJustMyCode(byte_7FF88CEAD358);\\n  v13 = sub_7FF88C602830(v11, a2[3]);\\n  v14 = v13;\\n  v15 = v13;\\n  v16 = sub_7FF88C602830(v8, a2[2]);\\n  v17 = v16;\\n  v18 = v16;\\n  v19 = sub_7FF88C602830(v5, a2[1]);\\n  v20 = v19;\\n  v21 = v19;\\n  v22 = sub_7FF88C602830(v3, *a2);\\n  v23 = v22;\\n  v24 = sub_7FF88C5CC2F0(v4, v22, asc_7FF88CA5893C);\\n  v25 = v24;\\n  v26 = v24;\\n  v27 = sub_7FF88C5CC1D0(v6, v24, v21);\\n  v28 = v27;\\n  v29 = sub_7FF88C5CC2F0(v7, v27, asc_7FF88CA58938);\\n  v30 = v29;\\n  v31 = v29;\\n  v32 = sub_7FF88C5CC1D0(v9, v29, v18);\\n  v33 = v32;\\n  v34 = sub_7FF88C5CC2F0(v10, v32, asc_7FF88CA58934);\\n  v35 = v34;\\n  v36 = v34;\\n  sub_7FF88C5CC1D0(a1, v34, v15);\\n  v12 |= 1u;\\n  sub_7FF88C592D60(v10);\\n  sub_7FF88C592D60(v9);\\n  sub_7FF88C592D60(v7);\\n  sub_7FF88C592D60(v6);\\n  sub_7FF88C592D60(v4);\\n  sub_7FF88C592D60(v3);\\n  sub_7FF88C592D60(v5);\\n  sub_7FF88C592D60(v8);\\n  sub_7FF88C592D60(v11);\\n  return a1;\\n}\\n\"}\n",
+    "stderr": ""
+  }
+}

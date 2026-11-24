@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "94686389a3eb",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\d0c04b10acc3.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "[\n {\n  \"ea\": \"0x7FF88C98612D\",\n  \"name\": \"D3D11CreateDeviceAndSwapChain\"\n },\n {\n  \"ea\": \"0x7FF88CA52C10\",\n  \"name\": \"__imp_D3D11CreateDeviceAndSwapChain\"\n }\n]\n",
+    "stderr": ""
+  }
+}

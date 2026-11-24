@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "aef363564808",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\3df5988feda3.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\n \"0\": {\n  \"ea\": \"0x7ff88cad9b10\",\n  \"len\": 112,\n  \"repr\": \"b'rage_active_weapon_cfg rage_active_weapon_cfg Global Auto Sniper SSG 08 AWP R8 Revolver Desert Eagle Pistol Zeus'\"\n },\n \"4\": {\n  \"ea\": \"0x7ff88cad9cb0\",\n  \"len\": 27,\n  \"repr\": \"b'rage_multi_point_scale %d%%'\"\n },\n \"19\": {\n  \"ea\": \"0x7ff88cad9fc0\",\n  \"len\": 56,\n  \"repr\": \"b' ##rage_accboost rage_accuracy_boost Off Low Medium High'\"\n },\n \"27\": {\n  \"ea\": \"0x7ff88cada0c8\",\n  \"len\": 39,\n  \"repr\": \"b'rage_double_tap_mode Aimbot only Always'\"\n },\n \"37\": {\n  \"ea\": \"0x7ff88cada1f8\",\n  \"len\": 12,\n  \"repr\": \"b'age_fov %d\\\\xc2\\\\xb0'\"\n },\n \"45\": {\n  \"ea\": \"0x7ff88cada480\",\n  \"len\": 85,\n  \"repr\": \"b' ##aa_disablers aa_disablers On shot On peek Slow motion In air Crouching Freeze time'\"\n },\n \"337\": {\n  \"ea\": \"0x7ff88cade030\",\n  \"len\": 24,\n  \"repr\": \"b'limit kills restrictions'\"\n },\n \"338\": {\n  \"ea\": \"0x7ff88cade068\",\n  \"len\": 24,\n  \"repr\": \"b'kill delay timer seconds'\"\n }\n}\n",
+    "stderr": ""
+  }
+}

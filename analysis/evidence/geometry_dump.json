@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "85e3ecb71468",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\aa7bf2a33b8d.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\n \"7B1960_advance\": {\n  \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\geo_7B1960_advance.c\",\n  \"len\": 2534\n },\n \"7F5BF0_rect\": {\n  \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\geo_7F5BF0_rect.c\",\n  \"len\": 167\n },\n \"7F5C40_rect2\": {\n  \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\geo_7F5C40_rect2.c\",\n  \"len\": 167\n },\n \"7F9AB0_cursor\": {\n  \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\geo_7F9AB0_cursor.c\",\n  \"len\": 168\n },\n \"7B3670_origin\": {\n  \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\geo_7B3670_origin.c\",\n  \"len\": 253\n },\n \"7B36C0_size\": {\n  \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\geo_7B36C0_size.c\",\n  \"len\": 253\n },\n \"7B3380_layout\": {\n  \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\geo_7B3380_layout.c\",\n  \"len\": 128\n },\n \"7CA440_group\": {\n  \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\geo_7CA440_group.c\",\n  \"len\": 2174\n },\n \"7BE890_checkbox\": {\n  \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\geo_7BE890_checkbox.c\",\n  \"len\": 7518\n },\n \"7E18A0_slider\": {\n  \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\geo_7E18A0_slider.c\",\n  \"len\": 26968\n },\n \"7E3BF0_sliderf\": {\n  \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\geo_7E3BF0_sliderf.c\",\n  \"len\": 26798\n },\n \"7C0A00_combo\": {\n  \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\geo_7C0A00_combo.c\",\n  \"len\": 2744\n },\n \"7C8CD0_keybind\": {\n  \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\geo_7C8CD0_keybind.c\",\n  \"len\": 8438\n },\n \"7C6100_color\": {\n  \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\geo_7C6100_color.c\",\n  \"len\": 31483\n }\n}\n",
+    "stderr": ""
+  }
+}

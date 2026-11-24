@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "61744a414d19",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\d5def625e995.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\n \"import\": {\n  \"head\": [\n   \"0x7ff88c5b7360  mov     [rsp+arg_8], edx\",\n   \"0x7ff88c5b7364  mov     [rsp+arg_0], rcx\",\n   \"0x7ff88c5b7369  push    rdi\",\n   \"0x7ff88c5b736a  sub     rsp, 660h\",\n   \"0x7ff88c5b7371  lea     rdi, [rsp+668h+var_648]\",\n   \"0x7ff88c5b7376  mov     ecx, 190h\",\n   \"0x7ff88c5b737b  mov     eax, 0CCCCCCCCh\",\n   \"0x7ff88c5b7380  rep stosd\"\n  ]\n },\n \"export\": {\n  \"head\": [\n   \"0x7ff88c5b2320  mov     [rsp+arg_8], edx\",\n   \"0x7ff88c5b2324  mov     [rsp+arg_0], rcx\",\n   \"0x7ff88c5b2329  push    rdi\",\n   \"0x7ff88c5b232a  mov     eax, 38A0h\",\n   \"0x7ff88c5b232f  call    __alloca_probe\",\n   \"0x7ff88c5b2334  sub     rsp, rax\",\n   \"0x7ff88c5b2337  lea     rdi, [rsp+38A8h+var_3868]\",\n   \"0x7ff88c5b233c  mov     ecx, 0E18h\"\n  ]\n },\n \"reset\": {\n  \"head\": [\n   \"0x7ff88c5b1750  mov     [rsp+arg_8], edx\",\n   \"0x7ff88c5b1754  mov     [rsp+arg_0], rcx\",\n   \"0x7ff88c5b1759  push    rsi\",\n   \"0x7ff88c5b175a  push    rdi\",\n   \"0x7ff88c5b175b  sub     rsp, 5C8h\",\n   \"0x7ff88c5b1762  lea     rdi, [rsp+5D8h+var_5B8]\",\n   \"0x7ff88c5b1767  mov     ecx, 16Ah\",\n   \"0x7ff88c5b176c  mov     eax, 0CCCCCCCCh\"\n  ]\n },\n \"sym\": \"0x7ff88ca5dd08\",\n \"bytes\": \"s|sc_agent_custom_t=\\u0000\\u0000\\u0000\\u0000GS+\\u0000GS+\\u00001\\u0000\\u0000\\u0000true\\u0000\\u0000\\u0000\\u00001\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000C:\\\\Program Files\\\\Microsoft Visual Studio\\\\18\\\\Insiders\\\\VC\\\\Tools\\\\MSVC\\\\14.51.36231\\\\include\\\\xlocale\\u0000\\u0000\\n\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\\u0000\"\n}\n",
+    "stderr": ""
+  }
+}

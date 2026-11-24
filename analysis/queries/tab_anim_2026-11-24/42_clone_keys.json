@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "01967f3484e9",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\c2087d40a03d.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\n \"sub_5C2EB0\": \"// Hidden C++ exception states: #wind=2\\n__int64 __fastcall sub_7FF88C5C2EB0(__int64 a1, __int64 a2, __int64 a3, __int64 a4)\\n{\\n  int *v4; // rdi\\n  __int64 i; // rcx\\n  __int64 v6; // rax\\n  __int64 v8; // rax\\n  int j; // [rsp+20h] [rbp-128h] BYREF\\n  _BYTE v10[40]; // [rsp+28h] [rbp-120h] BYREF\\n  _BYTE v11[56]; // [rsp+50h] [rbp-F8h] BYREF\\n  _BYTE v12[56]; // [rsp+88h] [rbp-C0h] BYREF\\n  _BYTE v13[16]; // [rsp+C0h] [rbp-88h] BYREF\\n  bool v14; // [rsp+D0h] [rbp-78h]\\n  __int128 v15; // [rsp+E0h] [rbp-68h] BYREF\\n  int v16; // [rsp+F0h] [rbp-58h]\\n  __int64 v17; // [rsp+F8h] [rbp-50h]\\n  __int64 v18; // [rsp+100h] [rbp-48h]\\n  __int64 v19; // [rsp+108h] [rbp-40h]\\n  __int64 v20; // [rsp+110h] [rbp-38h]\\n  __int64 v21; // [rsp+118h] [rbp-30h]\\n  BOOL v22; // [rsp+120h] [rbp-28h]\\n\\n  v4 = &j;\\n  for ( i = 70; i != 0; --i )\\n    *v4++ = -858993460;\\n  v16 = 0;\\n  _CheckForDebuggerJustMyCode(byte_7FF88CEAD358);\\n  if ( sub_7FF88C601720(a4, aRage, 0) != 0\\n    || (v15 = *(_OWORD *)sub_7FF88C5E81E0(a4, v13), (unsigned __int8)sub_7FF88C600CF0(&v15) != 0) )\\n  {\\nLABEL_10:\\n    sub_7FF88C5915E0(a2);\\n    v16 |= 1u;\\n    return a2;\\n  }\\n  else\\n  {\\n    for ( j = 1; j < 8; ++j )\\n    {\\n      v17 = sub_7FF88C6011E0((unsigned int)j);\\n      sub_7FF88C591570(v10, aRage);\\n      v18 = v6;\\n      v19 = v6;\\n      v20 = v6;\\n      v21 = sub_7FF88C5CC2F0(v11, v6, v17);\\n      v22 = sub_7FF88C601690(a4, v21, 0) == 0;\\n      v14 = v22;\\n      sub_7FF88C592D60(v11);\\n      sub_7FF88C592D60(v10);\\n      if ( v14 )\\n        goto LABEL_10;\\n    }\\n    sub_7FF88C591570(v12, aRage);\\n    sub_7FF88C5E9CD0(v12, a3);\\n    v8 = sub_7FF88C59A420(a4);\\n    sub_7FF88C5E9CD0(v12, v8 + 5);\\n    sub_7FF88C5914D0(a2, v12);\\n    v16 |= 1u;\\n    sub_7FF88C592D60(v12);\\n    return a2;\\n  }\\n}\\n\",\n \"sub_5FE420\": \"_BOOL8 __fastcall sub_7FF88C5FE420(__int64 a1)\\n{\\n  _CheckForDebuggerJustMyCode(byte_7FF88CEAD2DB);\\n  return *(_QWORD *)(a1 + 24) == 0;\\n}\\n\",\n \"sub_5E81A0\": \"__int64 __fastcall sub_7FF88C5E81A0(__int64 a1, __int64 a2)\\n{\\n  _BYTE v3[24]; // [rsp+20h] [rbp-18h] BYREF\\n\\n  _CheckForDebuggerJustMyCode(byte_7FF88CEAD301);\\n  return *(_QWORD *)sub_7FF88C5D6A30(a1, v3, a2) + 56LL;\\n}\\n\",\n \"sub_5E8020\": \"__int64 __fastcall sub_7FF88C5E8020(__int64 a1, __int64 a2)\\n{\\n  _BYTE v3[24]; // [rsp+20h] [rbp-18h] BYREF\\n\\n  _CheckForDebuggerJustMyCode(byte_7FF88CEAD301);\\n  return *(_QWORD *)sub_7FF88C5D60B0(a1, v3, a2) + 56LL;\\n}\\n\",\n \"sub_5E8160\": \"__int64 __fastcall sub_7FF88C5E8160(__int64 a1, __int64 a2)\\n{\\n  _BYTE v3[24]; // [rsp+20h] [rbp-18h] BYREF\\n\\n  _CheckForDebuggerJustMyCode(byte_7FF88CEAD301);\\n  return *(_QWORD *)sub_7FF88C5D67D0(a1, v3, a2) + 56LL;\\n}\\n\"\n}\n",
+    "stderr": ""
+  }
+}

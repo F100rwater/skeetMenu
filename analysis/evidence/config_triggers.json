@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "ee82bcf6f13a",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\53802d0c6c18.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\n \"fn_59BC10\": \"errno_t __fastcall sub_7FF88C59BC10(__int64 a1, char *a2, char a3)\\n{\\n  char *v3; // rdi\\n  __int64 i; // rcx\\n  char v6; // [rsp+20h] [rbp-3A8h] BYREF\\n  DWORD pcbBuffer[11]; // [rsp+24h] [rbp-3A4h] BYREF\\n  CHAR Buffer[288]; // [rsp+50h] [rbp-378h] BYREF\\n  CHAR Source[304]; // [rsp+170h] [rbp-258h] BYREF\\n  char v10[272]; // [rsp+2A0h] [rbp-128h] BYREF\\n\\n  v3 = &v6;\\n  for ( i = 232; i != 0; --i )\\n  {\\n    *(_DWORD *)v3 = -858993460;\\n    v3 += 4;\\n  }\\n  _CheckForDebuggerJustMyCode(byte_7FF88CEAD358);\\n  pcbBuffer[0] = 255;\\n  GetUserNameA(Buffer, pcbBuffer);\\n  sub_7FF88C59BB00(a1, v10, 0);\\n  GetCurrentDirectoryA(0x104u, Source);\\n  if ( a3 != 0 )\\n    sub_7FF88C5886E0(Source, \\\"%s\\\\\\\\cs2\\\\\\\\cfg\\\", Source);\\n  else\\n    sub_7FF88C5886E0(Source, \\\"%s\\\\\\\\cs2\\\\\\\\cfg\\\\\\\\%s.cfg\\\", Source, v10);\\n  return strcpy_s(a2, 0x104u, Source);\\n}\\n\",\n \"callers_59BC10\": [\n  \"0x7ff88c5aa3f0\",\n  \"0x7ff88c5ad3b0\",\n  \"0x7ff88c5b0fb0\",\n  \"0x7ff88c5b1050\"\n ],\n \"ctx_path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\config_save_ctx.disasm.txt\"\n}\n",
+    "stderr": ""
+  }
+}

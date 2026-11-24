@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "c5832a88e471",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\d9a3efea27c7.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "[\n {\n  \"ea\": \"0x7ff88ca5be90\",\n  \"text\": \"misc_afk_kick\"\n },\n {\n  \"ea\": \"0x7ff88ca5d138\",\n  \"text\": \"misc_log_votes\"\n },\n {\n  \"ea\": \"0x7ff88cadc9f8\",\n  \"text\": \"Prevent AFK kick\"\n },\n {\n  \"ea\": \"0x7ff88cadca20\",\n  \"text\": \"misc_afk_kick\"\n },\n {\n  \"ea\": \"0x7ff88cadd350\",\n  \"text\": \"Log votes\"\n },\n {\n  \"ea\": \"0x7ff88cadd360\",\n  \"text\": \"misc_log_votes\"\n },\n {\n  \"ea\": \"0x7ff88caddd70\",\n  \"text\": \"Steal player name\"\n },\n {\n  \"ea\": \"0x7ff88caddd98\",\n  \"text\": \"Vote kick\"\n },\n {\n  \"ea\": \"0x7ff88cb17790\",\n  \"text\": \"misc_log_votes\"\n },\n {\n  \"ea\": \"0x7ff88cb177a0\",\n  \"text\": \"vote_option\"\n },\n {\n  \"ea\": \"0x7ff88cb177d8\",\n  \"text\": \"Player %d voted %s\"\n },\n {\n  \"ea\": \"0x7ff88cb17b40\",\n  \"text\": \"vote_cast\"\n },\n {\n  \"ea\": \"0x7ff88cb17c18\",\n  \"text\": \"[events] vote_cast listener unavailable\"\n },\n {\n  \"ea\": \"0x7ff88cb17c40\",\n  \"text\": \"[events] vote_cast listener ready\"\n },\n {\n  \"ea\": \"0x7ff88cb1b948\",\n  \"text\": \"vote_cast\"\n },\n {\n  \"ea\": \"0x7ff88cb24998\",\n  \"text\": \"misc_afk_kick\"\n }\n]\n",
+    "stderr": ""
+  }
+}

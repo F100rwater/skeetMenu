@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "1f306d0ae4c9",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\ff326644c1a4.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\n \"imports\": {\n  \"GetPrivateProfileIntA\": [],\n  \"GetPrivateProfileStringA\": []\n },\n \"saver_callers\": [\n  {\n   \"from\": \"0x7ff88c752aea\",\n   \"fn\": \"0x7ff88c752ad0\"\n  },\n  {\n   \"from\": \"0x7ff88c75683d\",\n   \"fn\": \"0x7ff88c756600\"\n  },\n  {\n   \"from\": \"0x7ff88c80d74d\",\n   \"fn\": \"0x7ff88c80d290\"\n  },\n  {\n   \"from\": \"0x7ff88c819c31\",\n   \"fn\": \"0x7ff88c8199a0\"\n  },\n  {\n   \"from\": \"0x7ff88cf12818\",\n   \"fn\": null\n  }\n ]\n}\n",
+    "stderr": ""
+  }
+}

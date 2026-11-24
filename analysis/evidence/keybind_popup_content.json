@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "b2e358fcbae7",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\02a036a06664.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\n \"7DA1B0\": {\n  \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\sub_7FF88C7DA1B0.c\",\n  \"len\": 193,\n  \"head\": \"_QWORD *__fastcall sub_7FF88C7DA1B0(_QWORD *a1, _QWORD *a2, _QWORD *a3, __int64 a4)\\n{\\n  _CheckForDebuggerJustMyCode(byte_7FF88CEB0EEE);\\n  *a1 = *a2;\\n  a1[1] = *a3;\\n  a1[2] = a4;\\n  return a1;\\n}\\n\"\n },\n \"7D6FB0\": {\n  \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\sub_7FF88C7D6FB0.c\",\n  \"len\": 612,\n  \"head\": \"_DWORD *__fastcall sub_7FF88C7D6FB0(_DWORD *a1)\\n{\\n  __int64 v2; // rax\\n  __int64 v3; // [rsp+20h] [rbp-48h]\\n  float *v4; // [rsp+38h] [rbp-30h]\\n\\n  _CheckForDebuggerJustMyCode(byte_7FF88CEB0EEE);\\n  v3 = qword_7FF88CE0D2C0;\\n  if ( (unsigned __int8)sub_7FF88C808CE0(qword_7FF88CE0D2C0 + 8) != 0 )\\n  {\\n    *a1 = 0;\\n    a1[1] = 0;\\n    a1[2] = 0;\\n    a1[3] = 0;\\n  }\\n  else\\n  {\\n    v2 = sub_7FF88C75E530(v3 + 8, 0);\\n    v4 = *(float **)v2;\\n    *a1 = (int)*(float *)(*(_QWORD *)v2 + 44LL);\\n    a1[1] = (int)v4[12];\\n    a1[2] = (int)(float)(v4[11] + v4[13]);\\n    a1[3] = (int)(float)(v4[12] + v4[14]);\\n  }\\n  return a1;\\n}\\n\"\n }\n}\n",
+    "stderr": ""
+  }
+}

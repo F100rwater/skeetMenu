@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "26206eb19d45",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\24ca47cfdaca.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\n \"819C60\": {\n  \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\sub_7FF88C819C60.c\",\n  \"pseudo\": \"__int64 __fastcall sub_7FF88C819C60(__int64 a1)\\n{\\n  _CheckForDebuggerJustMyCode(byte_7FF88CEB102E);\\n  return sub_7FF88C842310(aKapSvg, 0, a1);\\n}\\n\"\n },\n \"819CA0\": {\n  \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\sub_7FF88C819CA0.c\",\n  \"pseudo\": \"__int64 __fastcall sub_7FF88C819CA0(__int64 a1)\\n{\\n  _CheckForDebuggerJustMyCode(byte_7FF88CEB102E);\\n  return sub_7FF88C842310(aLanguageLuaIco, 1, a1);\\n}\\n\"\n },\n \"8199A0\": {\n  \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\sub_7FF88C8199A0.c\",\n  \"pseudo\": \"__int64 __fastcall sub_7FF88C8199A0(__int64 a1, __int64 a2)\\n{\\n  char *v2; // rdi\\n  __int64 i; // rcx\\n  __int64 result; // rax\\n  char v5; // [rsp+20h] [rbp-58h] BYREF\\n  _DWORD v6[11]; // [rsp+28h] [rbp-50h]\\n  int m; // [rsp+54h] [rbp-24h]\\n  unsigned __int8 v8; // [rsp+58h] [rbp-20h]\\n  int j; // [rsp+5Ch] [rbp-1Ch]\\n  ULONGLONG TickCount64; // [rsp+60h] [rbp-18h]\\n  int k; // [rsp+68h] [rbp-10h]\\n  BOOL v12; // [rsp+6Ch] [rbp-Ch]\\n\\n  v2 = &v5;\\n  for ( i = 20; i != 0; --i )\\n  {\\n    *(_DWORD *)v2 = -858993460;\\n    v2 += 4;\\n  }\\n  _CheckForDebuggerJustMyCode(byte_7FF88CEB102E);\\n  if ( a2 == 0\\n    || (result = *(unsigned __int8 *)(a2 + 201), *(_BYTE *)(a2 + 201) == 0)\\n    && (result = *(unsigned __int8 *)(a2 + 202), *(_BYTE *)(a2 + 202) == 0) )\\n  {\\n    v6[0] = *(_DWORD *)(a1 + 488);\\n    v6[1] = *(_DWORD *)(a1 + 492);\\n    v6[2] = *(_DWORD *)(a1 + 496);\\n    v6[3] = *(_DWORD *)(a1 + 500);\\n    v6[4] = *(_DWORD *)(a1 + 484);\\n    v6[5] = *(_DWORD *)(a1 + 504);\\n    v6[6] = *(_DWORD *)(a1 + 508);\\n    v6[7] = *(_DWORD *)(a1 + 512);\\n    v6[8] = *(_DWORD *)(a1 + 516);\\n    v12 = *(_BYTE *)(a1 + 480) != 0;\\n    v6[9] = v12;\\n    result = (unsigned __int8)byte_7FF88CE15B60;\\n    if ( byte_7FF88CE15B60 != 0 )\\n    {\\n      v8 = 0;\\n      for ( j = 0; j < 10; ++j )\\n      {\\n        if ( v6[j] != dword_7FF88CE15B38[j] )\\n        {\\n          v8 = 1;\\n          break;\\n        }\\n      }\\n      result = v8;\\n      if ( v8 != 0 )\\n      {\\n        TickCount64 = GetTickCount64();\\n        if ( qword_7FF88CE15B68 != 0 )\\n        {\\n          result = TickCount64 - qword_7FF88CE15B68;\\n          if ( TickCount64 - qword_7FF88\"\n }\n}\n",
+    "stderr": ""
+  }
+}

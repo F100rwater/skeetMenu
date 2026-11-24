@@ -1,0 +1,16 @@
+{
+  "database": {
+    "instance_id": "cf485e203da4",
+    "backend": "idat",
+    "status": "current",
+    "recovery": "none",
+    "log_path": "C:\\Users\\hj4kleet\\AppData\\Roaming\\Hex-Rays\\IDA Pro\\mcp\\sessions\\5ee3f5a14251.jsonl",
+    "mcp_id": null,
+    "hint": "Call reference(query) to inspect the IDA Domain API before using execute_python; `db` and `ida_domain` are available globally."
+  },
+  "result": {
+    "result": null,
+    "stdout": "{\n \"6583F0\": \"float __fastcall sub_7FF88C6583F0(float a1)\\n{\\n  _CheckForDebuggerJustMyCode(&unk_7FF88CEAD45E);\\n  return roundf(a1);\\n}\\n\",\n \"path\": \"C:\\\\work\\\\gs_imgui\\\\analysis\\\\evidence\\\\pseudo\\\\slider_mark_anchor.disasm.txt\"\n}\n",
+    "stderr": ""
+  }
+}

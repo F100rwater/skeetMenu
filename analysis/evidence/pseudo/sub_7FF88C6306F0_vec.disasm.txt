@@ -1,0 +1,59 @@
+0x7ff88c6306f0  movss   [rsp+arg_10], xmm2
+0x7ff88c6306f6  movss   [rsp+arg_8], xmm1
+0x7ff88c6306fc  mov     [rsp+arg_0], rcx
+0x7ff88c630701  push    rdi
+0x7ff88c630702  sub     rsp, 20h
+0x7ff88c630706  lea     rcx, byte_7FF88CEAD49B
+0x7ff88c63070d  call    __CheckForDebuggerJustMyCode
+0x7ff88c630712  mov     rax, [rsp+28h+arg_0]
+0x7ff88c630717  movss   xmm0, [rsp+28h+arg_8]
+0x7ff88c63071d  movss   dword ptr [rax], xmm0
+0x7ff88c630721  mov     rax, [rsp+28h+arg_0]
+0x7ff88c630726  movss   xmm0, [rsp+28h+arg_10]
+0x7ff88c63072c  movss   dword ptr [rax+4], xmm0
+0x7ff88c630731  mov     rax, [rsp+28h+arg_0]
+0x7ff88c630736  add     rsp, 20h
+0x7ff88c63073a  pop     rdi
+0x7ff88c63073b  retn
+0x7ff88c63073c  align 20h
+0x7ff88c630740  mov     [rsp+arg_0], rcx
+0x7ff88c630745  push    rdi
+0x7ff88c630746  sub     rsp, 20h
+0x7ff88c63074a  lea     rcx, byte_7FF88CEAD49B
+0x7ff88c630751  call    __CheckForDebuggerJustMyCode
+0x7ff88c630756  mov     rax, [rsp+28h+arg_0]
+0x7ff88c63075b  xorps   xmm0, xmm0
+0x7ff88c63075e  movss   dword ptr [rax+4], xmm0
+0x7ff88c630763  mov     rax, [rsp+28h+arg_0]
+0x7ff88c630768  xorps   xmm0, xmm0
+0x7ff88c63076b  movss   dword ptr [rax], xmm0
+0x7ff88c63076f  mov     rax, [rsp+28h+arg_0]
+0x7ff88c630774  add     rsp, 20h
+0x7ff88c630778  pop     rdi
+0x7ff88c630779  retn
+0x7ff88c63077a  align 20h
+0x7ff88c630780  mov     [rsp+arg_10], r8
+0x7ff88c630785  mov     [rsp+arg_8], rdx
+0x7ff88c63078a  mov     [rsp+arg_0], rcx
+0x7ff88c63078f  push    rdi
+0x7ff88c630790  sub     rsp, 20h
+0x7ff88c630794  lea     rcx, unk_7FF88CEAD462
+0x7ff88c63079b  call    __CheckForDebuggerJustMyCode
+0x7ff88c6307a0  mov     rax, [rsp+28h+arg_0]
+0x7ff88c6307a5  mov     rcx, [rsp+28h+arg_8]
+0x7ff88c6307aa  mov     [rax], rcx
+0x7ff88c6307ad  mov     rax, [rsp+28h+arg_0]
+0x7ff88c6307b2  mov     rcx, [rsp+28h+arg_10]
+0x7ff88c6307b7  mov     [rax+8], rcx
+0x7ff88c6307bb  mov     rax, [rsp+28h+arg_0]
+0x7ff88c6307c0  mov     rcx, [rsp+28h+arg_10]
+0x7ff88c6307c5  mov     [rax+10h], rcx
+0x7ff88c6307c9  mov     rax, [rsp+28h+arg_0]
+0x7ff88c6307ce  add     rsp, 20h
+0x7ff88c6307d2  pop     rdi
+0x7ff88c6307d3  retn
+0x7ff88c6307d4  align 20h
+0x7ff88c6307e0  mov     [rsp+arg_10], r8
+0x7ff88c6307e5  mov     [rsp+arg_8], rdx
+0x7ff88c6307ea  mov     [rsp+arg_0], rcx
+0x7ff88c6307ef  push    rdi

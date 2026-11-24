@@ -1,0 +1,540 @@
+0x7ff88c7bf2b0  mov     [rsp+arg_0], rcx
+0x7ff88c7bf2b5  push    rdi
+0x7ff88c7bf2b6  sub     rsp, 1E0h
+0x7ff88c7bf2bd  lea     rdi, [rsp+1E8h+var_1A8]
+0x7ff88c7bf2c2  mov     ecx, 68h ; 'h'
+0x7ff88c7bf2c7  mov     eax, 0CCCCCCCCh
+0x7ff88c7bf2cc  rep stosd
+0x7ff88c7bf2ce  mov     rcx, [rsp+1E8h+arg_0]
+0x7ff88c7bf2d6  mov     rax, cs:__security_cookie
+0x7ff88c7bf2dd  xor     rax, rsp
+0x7ff88c7bf2e0  mov     [rsp+1E8h+var_10], rax
+0x7ff88c7bf2e8  lea     rcx, byte_7FF88CEB0EEE
+0x7ff88c7bf2ef  call    __CheckForDebuggerJustMyCode
+0x7ff88c7bf2f4  mov     rax, cs:qword_7FF88CE0D2C0
+0x7ff88c7bf2fb  mov     [rsp+1E8h+var_1A8], rax
+0x7ff88c7bf300  call    sub_7FF88C7B3380
+0x7ff88c7bf305  mov     [rsp+1E8h+var_1A0], rax
+0x7ff88c7bf30a  movss   xmm3, cs:dword_7FF88CA771B8
+0x7ff88c7bf312  movss   xmm2, cs:dword_7FF88CA69FA4
+0x7ff88c7bf31a  mov     rax, [rsp+1E8h+var_1A0]
+0x7ff88c7bf31f  movss   xmm1, dword ptr [rax+48h]
+0x7ff88c7bf324  mov     rax, [rsp+1E8h+var_1A0]
+0x7ff88c7bf329  movss   xmm0, dword ptr [rax+44h]
+0x7ff88c7bf32e  call    sub_7FF88C7AF0B0
+0x7ff88c7bf333  mov     [rsp+1E8h+var_198], al
+0x7ff88c7bf337  movzx   eax, [rsp+1E8h+var_198]
+0x7ff88c7bf33c  test    eax, eax
+0x7ff88c7bf33e  jz      loc_7FF88C7BFE4D
+0x7ff88c7bf344  mov     rax, [rsp+1E8h+arg_0]
+0x7ff88c7bf34c  cmp     cs:qword_7FF88CE0D528, rax
+0x7ff88c7bf353  jz      short loc_7FF88C7BF36F
+0x7ff88c7bf355  xorps   xmm0, xmm0
+0x7ff88c7bf358  movss   cs:dword_7FF88CE0D520, xmm0
+0x7ff88c7bf360  mov     rax, [rsp+1E8h+arg_0]
+0x7ff88c7bf368  mov     cs:qword_7FF88CE0D528, rax
+0x7ff88c7bf36f  lea     rcx, unk_7FF88CE0D220
+0x7ff88c7bf376  call    sub_7FF88C593A30
+0x7ff88c7bf37b  mov     rcx, rax
+0x7ff88c7bf37e  call    sub_7FF88C7AA260
+0x7ff88c7bf383  movss   [rsp+1E8h+var_58], xmm0
+0x7ff88c7bf38c  movss   xmm0, cs:dword_7FF88CE0D520
+0x7ff88c7bf394  movss   [rsp+1E8h+var_54], xmm0
+0x7ff88c7bf39d  movss   xmm0, [rsp+1E8h+var_54]
+0x7ff88c7bf3a6  addss   xmm0, [rsp+1E8h+var_58]
+0x7ff88c7bf3af  movss   cs:dword_7FF88CE0D520, xmm0
+0x7ff88c7bf3b7  movss   xmm0, cs:dword_7FF88CE0D520
+0x7ff88c7bf3bf  comiss  xmm0, cs:dword_7FF88CA69F88
+0x7ff88c7bf3c6  jbe     loc_7FF88C7BFE4B
+0x7ff88c7bf3cc  mov     [rsp+1E8h+var_194], 0Ch
+0x7ff88c7bf3d4  mov     [rsp+1E8h+var_190], 0
+0x7ff88c7bf3dc  mov     rax, [rsp+1E8h+arg_0]
+0x7ff88c7bf3e4  mov     [rsp+1E8h+Str], rax
+0x7ff88c7bf3e9  cmp     [rsp+1E8h+Str], 0
+0x7ff88c7bf3ef  jz      loc_7FF88C7BF508
+0x7ff88c7bf3f5  mov     rax, [rsp+1E8h+Str]
+0x7ff88c7bf3fa  movsx   eax, byte ptr [rax]
+0x7ff88c7bf3fd  test    eax, eax
+0x7ff88c7bf3ff  jz      loc_7FF88C7BF508
+0x7ff88c7bf405  cmp     [rsp+1E8h+var_190], 0Ch
+0x7ff88c7bf40a  jge     loc_7FF88C7BF508
+0x7ff88c7bf410  mov     edx, 0Ah; Val
+0x7ff88c7bf415  mov     rcx, [rsp+1E8h+Str]; Str
+0x7ff88c7bf41a  call    strchr
+0x7ff88c7bf41f  mov     [rsp+1E8h+var_180], rax
+0x7ff88c7bf424  cmp     [rsp+1E8h+var_180], 0
+0x7ff88c7bf42a  jz      short loc_7FF88C7BF446
+0x7ff88c7bf42c  mov     rax, [rsp+1E8h+Str]
+0x7ff88c7bf431  mov     rcx, [rsp+1E8h+var_180]
+0x7ff88c7bf436  sub     rcx, rax
+0x7ff88c7bf439  mov     rax, rcx
+0x7ff88c7bf43c  mov     [rsp+1E8h+var_50], rax
+0x7ff88c7bf444  jmp     short loc_7FF88C7BF458
+0x7ff88c7bf446  mov     rcx, [rsp+1E8h+Str]; Str
+0x7ff88c7bf44b  call    strlen
+0x7ff88c7bf450  mov     [rsp+1E8h+var_50], rax
+0x7ff88c7bf458  mov     rax, [rsp+1E8h+var_50]
+0x7ff88c7bf460  mov     [rsp+1E8h+Size], rax
+0x7ff88c7bf465  cmp     [rsp+1E8h+Size], 12Ch
+0x7ff88c7bf46e  jb      short loc_7FF88C7BF479
+0x7ff88c7bf470  mov     [rsp+1E8h+Size], 12Bh
+0x7ff88c7bf479  movsxd  rax, [rsp+1E8h+var_190]
+0x7ff88c7bf47e  imul    rax, 12Ch
+0x7ff88c7bf485  lea     rcx, aRemovesTheWeap; "Removes the weapon accuracy penalty whe"...
+0x7ff88c7bf48c  add     rcx, rax
+0x7ff88c7bf48f  mov     rax, rcx
+0x7ff88c7bf492  mov     r8, [rsp+1E8h+Size]; Size
+0x7ff88c7bf497  mov     rdx, [rsp+1E8h+Str]; Src
+0x7ff88c7bf49c  mov     rcx, rax; void *
+0x7ff88c7bf49f  call    memcpy
+0x7ff88c7bf4a4  movsxd  rax, [rsp+1E8h+var_190]
+0x7ff88c7bf4a9  imul    rax, 12Ch
+0x7ff88c7bf4b0  lea     rcx, aRemovesTheWeap; "Removes the weapon accuracy penalty whe"...
+0x7ff88c7bf4b7  add     rcx, rax
+0x7ff88c7bf4ba  mov     rax, rcx
+0x7ff88c7bf4bd  mov     rcx, [rsp+1E8h+Size]
+0x7ff88c7bf4c2  mov     byte ptr [rax+rcx], 0
+0x7ff88c7bf4c6  mov     eax, [rsp+1E8h+var_190]
+0x7ff88c7bf4ca  inc     eax
+0x7ff88c7bf4cc  mov     [rsp+1E8h+var_190], eax
+0x7ff88c7bf4d0  cmp     [rsp+1E8h+var_180], 0
+0x7ff88c7bf4d6  jz      short loc_7FF88C7BF4EA
+0x7ff88c7bf4d8  mov     rax, [rsp+1E8h+var_180]
+0x7ff88c7bf4dd  inc     rax
+0x7ff88c7bf4e0  mov     [rsp+1E8h+var_48], rax
+0x7ff88c7bf4e8  jmp     short loc_7FF88C7BF4F6
+0x7ff88c7bf4ea  mov     [rsp+1E8h+var_48], 0
+0x7ff88c7bf4f6  mov     rax, [rsp+1E8h+var_48]
+0x7ff88c7bf4fe  mov     [rsp+1E8h+Str], rax
+0x7ff88c7bf503  jmp     loc_7FF88C7BF3E9
+0x7ff88c7bf508  cmp     [rsp+1E8h+var_190], 0
+0x7ff88c7bf50d  jnz     short loc_7FF88C7BF514
+0x7ff88c7bf50f  jmp     loc_7FF88C7BFE74
+0x7ff88c7bf514  mov     [rsp+1E8h+var_170], 8
+0x7ff88c7bf51c  mov     [rsp+1E8h+var_16C], 0
+0x7ff88c7bf524  jmp     short loc_7FF88C7BF530
+0x7ff88c7bf526  mov     eax, [rsp+1E8h+var_16C]
+0x7ff88c7bf52a  inc     eax
+0x7ff88c7bf52c  mov     [rsp+1E8h+var_16C], eax
+0x7ff88c7bf530  mov     eax, [rsp+1E8h+var_190]
+0x7ff88c7bf534  cmp     [rsp+1E8h+var_16C], eax
+0x7ff88c7bf538  jge     loc_7FF88C7BF821
+0x7ff88c7bf53e  mov     [rsp+1E8h+var_168], 0
+0x7ff88c7bf549  movsxd  rax, [rsp+1E8h+var_16C]
+0x7ff88c7bf54e  imul    rax, 12Ch
+0x7ff88c7bf555  lea     rcx, aRemovesTheWeap; "Removes the weapon accuracy penalty whe"...
+0x7ff88c7bf55c  add     rcx, rax
+0x7ff88c7bf55f  mov     rax, rcx
+0x7ff88c7bf562  mov     [rsp+1E8h+var_160], rax
+0x7ff88c7bf56a  mov     rax, [rsp+1E8h+var_160]
+0x7ff88c7bf572  movsx   eax, byte ptr [rax]
+0x7ff88c7bf575  test    eax, eax
+0x7ff88c7bf577  jz      loc_7FF88C7BF806
+0x7ff88c7bf57d  cmp     [rsp+1E8h+var_168], 8
+0x7ff88c7bf585  jge     loc_7FF88C7BF806
+0x7ff88c7bf58b  mov     [rsp+1E8h+var_158], 0
+0x7ff88c7bf593  mov     [rsp+1E8h+var_157], 0
+0x7ff88c7bf59b  mov     rax, [rsp+1E8h+var_160]
+0x7ff88c7bf5a3  movsx   eax, byte ptr [rax]
+0x7ff88c7bf5a6  cmp     eax, 1
+0x7ff88c7bf5a9  jz      short loc_7FF88C7BF5DB
+0x7ff88c7bf5ab  mov     rax, [rsp+1E8h+var_160]
+0x7ff88c7bf5b3  movsx   eax, byte ptr [rax]
+0x7ff88c7bf5b6  cmp     eax, 2
+0x7ff88c7bf5b9  jz      short loc_7FF88C7BF5DB
+0x7ff88c7bf5bb  mov     rax, [rsp+1E8h+var_160]
+0x7ff88c7bf5c3  movsx   eax, byte ptr [rax]
+0x7ff88c7bf5c6  cmp     eax, 3
+0x7ff88c7bf5c9  jz      short loc_7FF88C7BF5DB
+0x7ff88c7bf5cb  mov     rax, [rsp+1E8h+var_160]
+0x7ff88c7bf5d3  movsx   eax, byte ptr [rax]
+0x7ff88c7bf5d6  cmp     eax, 4
+0x7ff88c7bf5d9  jnz     short loc_7FF88C7BF649
+0x7ff88c7bf5db  mov     rax, [rsp+1E8h+var_160]
+0x7ff88c7bf5e3  movsx   eax, byte ptr [rax]
+0x7ff88c7bf5e6  cmp     eax, 1
+0x7ff88c7bf5e9  jnz     short loc_7FF88C7BF5F5
+0x7ff88c7bf5eb  mov     [rsp+1E8h+var_158], 1
+0x7ff88c7bf5f3  jmp     short loc_7FF88C7BF631
+0x7ff88c7bf5f5  mov     rax, [rsp+1E8h+var_160]
+0x7ff88c7bf5fd  movsx   eax, byte ptr [rax]
+0x7ff88c7bf600  cmp     eax, 2
+0x7ff88c7bf603  jnz     short loc_7FF88C7BF60F
+0x7ff88c7bf605  mov     [rsp+1E8h+var_158], 0
+0x7ff88c7bf60d  jmp     short loc_7FF88C7BF631
+0x7ff88c7bf60f  mov     rax, [rsp+1E8h+var_160]
+0x7ff88c7bf617  movsx   eax, byte ptr [rax]
+0x7ff88c7bf61a  cmp     eax, 3
+0x7ff88c7bf61d  jnz     short loc_7FF88C7BF629
+0x7ff88c7bf61f  mov     [rsp+1E8h+var_157], 1
+0x7ff88c7bf627  jmp     short loc_7FF88C7BF631
+0x7ff88c7bf629  mov     [rsp+1E8h+var_157], 0
+0x7ff88c7bf631  mov     rax, [rsp+1E8h+var_160]
+0x7ff88c7bf639  inc     rax
+0x7ff88c7bf63c  mov     [rsp+1E8h+var_160], rax
+0x7ff88c7bf644  jmp     loc_7FF88C7BF59B
+0x7ff88c7bf649  mov     rax, [rsp+1E8h+var_160]
+0x7ff88c7bf651  movsx   eax, byte ptr [rax]
+0x7ff88c7bf654  test    eax, eax
+0x7ff88c7bf656  jnz     short loc_7FF88C7BF65D
+0x7ff88c7bf658  jmp     loc_7FF88C7BF806
+0x7ff88c7bf65d  mov     rax, [rsp+1E8h+var_160]
+0x7ff88c7bf665  mov     [rsp+1E8h+Src], rax
+0x7ff88c7bf66d  mov     rax, [rsp+1E8h+var_160]
+0x7ff88c7bf675  movsx   eax, byte ptr [rax]
+0x7ff88c7bf678  test    eax, eax
+0x7ff88c7bf67a  jz      short loc_7FF88C7BF6D1
+0x7ff88c7bf67c  mov     rax, [rsp+1E8h+var_160]
+0x7ff88c7bf684  movsx   eax, byte ptr [rax]
+0x7ff88c7bf687  cmp     eax, 1
+0x7ff88c7bf68a  jz      short loc_7FF88C7BF6D1
+0x7ff88c7bf68c  mov     rax, [rsp+1E8h+var_160]
+0x7ff88c7bf694  movsx   eax, byte ptr [rax]
+0x7ff88c7bf697  cmp     eax, 2
+0x7ff88c7bf69a  jz      short loc_7FF88C7BF6D1
+0x7ff88c7bf69c  mov     rax, [rsp+1E8h+var_160]
+0x7ff88c7bf6a4  movsx   eax, byte ptr [rax]
+0x7ff88c7bf6a7  cmp     eax, 3
+0x7ff88c7bf6aa  jz      short loc_7FF88C7BF6D1
+0x7ff88c7bf6ac  mov     rax, [rsp+1E8h+var_160]
+0x7ff88c7bf6b4  movsx   eax, byte ptr [rax]
+0x7ff88c7bf6b7  cmp     eax, 4
+0x7ff88c7bf6ba  jz      short loc_7FF88C7BF6D1
+0x7ff88c7bf6bc  mov     rax, [rsp+1E8h+var_160]
+0x7ff88c7bf6c4  inc     rax
+0x7ff88c7bf6c7  mov     [rsp+1E8h+var_160], rax
+0x7ff88c7bf6cf  jmp     short loc_7FF88C7BF66D
+0x7ff88c7bf6d1  mov     rax, [rsp+1E8h+Src]
+0x7ff88c7bf6d9  mov     rcx, [rsp+1E8h+var_160]
+0x7ff88c7bf6e1  sub     rcx, rax
+0x7ff88c7bf6e4  mov     rax, rcx
+0x7ff88c7bf6e7  mov     [rsp+1E8h+var_148], rax
+0x7ff88c7bf6ef  cmp     [rsp+1E8h+var_148], 12Ch
+0x7ff88c7bf6fb  jb      short loc_7FF88C7BF709
+0x7ff88c7bf6fd  mov     [rsp+1E8h+var_148], 12Bh
+0x7ff88c7bf709  movsxd  rax, [rsp+1E8h+var_16C]
+0x7ff88c7bf70e  imul    rax, 970h
+0x7ff88c7bf715  lea     rcx, aRemovesTheWeap_0; "Removes the weapon accuracy penalty whe"...
+0x7ff88c7bf71c  add     rcx, rax
+0x7ff88c7bf71f  mov     rax, rcx
+0x7ff88c7bf722  movsxd  rcx, [rsp+1E8h+var_168]
+0x7ff88c7bf72a  imul    rcx, 12Eh
+0x7ff88c7bf731  add     rax, rcx
+0x7ff88c7bf734  mov     r8, [rsp+1E8h+var_148]; Size
+0x7ff88c7bf73c  mov     rdx, [rsp+1E8h+Src]; Src
+0x7ff88c7bf744  mov     rcx, rax; void *
+0x7ff88c7bf747  call    memcpy
+0x7ff88c7bf74c  movsxd  rax, [rsp+1E8h+var_16C]
+0x7ff88c7bf751  imul    rax, 970h
+0x7ff88c7bf758  lea     rcx, aRemovesTheWeap_0; "Removes the weapon accuracy penalty whe"...
+0x7ff88c7bf75f  add     rcx, rax
+0x7ff88c7bf762  mov     rax, rcx
+0x7ff88c7bf765  movsxd  rcx, [rsp+1E8h+var_168]
+0x7ff88c7bf76d  imul    rcx, 12Eh
+0x7ff88c7bf774  add     rax, rcx
+0x7ff88c7bf777  mov     rcx, [rsp+1E8h+var_148]
+0x7ff88c7bf77f  mov     byte ptr [rax+rcx], 0
+0x7ff88c7bf783  movsxd  rax, [rsp+1E8h+var_16C]
+0x7ff88c7bf788  imul    rax, 970h
+0x7ff88c7bf78f  lea     rcx, aRemovesTheWeap_0; "Removes the weapon accuracy penalty whe"...
+0x7ff88c7bf796  add     rcx, rax
+0x7ff88c7bf799  mov     rax, rcx
+0x7ff88c7bf79c  movsxd  rcx, [rsp+1E8h+var_168]
+0x7ff88c7bf7a4  imul    rcx, 12Eh
+0x7ff88c7bf7ab  movzx   edx, [rsp+1E8h+var_158]
+0x7ff88c7bf7b3  mov     [rax+rcx+12Ch], dl
+0x7ff88c7bf7ba  movsxd  rax, [rsp+1E8h+var_16C]
+0x7ff88c7bf7bf  imul    rax, 970h
+0x7ff88c7bf7c6  lea     rcx, aRemovesTheWeap_0; "Removes the weapon accuracy penalty whe"...
+0x7ff88c7bf7cd  add     rcx, rax
+0x7ff88c7bf7d0  mov     rax, rcx
+0x7ff88c7bf7d3  movsxd  rcx, [rsp+1E8h+var_168]
+0x7ff88c7bf7db  imul    rcx, 12Eh
+0x7ff88c7bf7e2  movzx   edx, [rsp+1E8h+var_157]
+0x7ff88c7bf7ea  mov     [rax+rcx+12Dh], dl
+0x7ff88c7bf7f1  mov     eax, [rsp+1E8h+var_168]
+0x7ff88c7bf7f8  inc     eax
+0x7ff88c7bf7fa  mov     [rsp+1E8h+var_168], eax
+0x7ff88c7bf801  jmp     loc_7FF88C7BF56A
+0x7ff88c7bf806  movsxd  rax, [rsp+1E8h+var_16C]
+0x7ff88c7bf80b  lea     rcx, dword_7FF88CE15480
+0x7ff88c7bf812  mov     edx, [rsp+1E8h+var_168]
+0x7ff88c7bf819  mov     [rcx+rax*4], edx
+0x7ff88c7bf81c  jmp     loc_7FF88C7BF526
+0x7ff88c7bf821  mov     rax, [rsp+1E8h+var_1A8]
+0x7ff88c7bf826  mov     rax, [rax+27Ch]
+0x7ff88c7bf82d  mov     [rsp+1E8h+var_130], rax
+0x7ff88c7bf835  movss   xmm2, cs:dword_7FF88CA69F94
+0x7ff88c7bf83d  movss   xmm1, cs:dword_7FF88CA69F94
+0x7ff88c7bf845  lea     rcx, [rsp+1E8h+var_A0]
+0x7ff88c7bf84d  call    sub_7FF88C6306F0
+0x7ff88c7bf852  mov     r8, rax
+0x7ff88c7bf855  lea     rdx, [rsp+1E8h+var_110]
+0x7ff88c7bf85d  lea     rcx, [rsp+1E8h+var_130]
+0x7ff88c7bf865  call    sub_7FF88C637480
+0x7ff88c7bf86a  nop
+0x7ff88c7bf86b  xorps   xmm0, xmm0
+0x7ff88c7bf86e  movss   [rsp+1E8h+var_104], xmm0
+0x7ff88c7bf877  xorps   xmm0, xmm0
+0x7ff88c7bf87a  movss   [rsp+1E8h+var_100], xmm0
+0x7ff88c7bf883  mov     [rsp+1E8h+var_FC], 0
+0x7ff88c7bf88e  jmp     short loc_7FF88C7BF8A0
+0x7ff88c7bf890  mov     eax, [rsp+1E8h+var_FC]
+0x7ff88c7bf897  inc     eax
+0x7ff88c7bf899  mov     [rsp+1E8h+var_FC], eax
+0x7ff88c7bf8a0  mov     eax, [rsp+1E8h+var_190]
+0x7ff88c7bf8a4  cmp     [rsp+1E8h+var_FC], eax
+0x7ff88c7bf8ab  jge     loc_7FF88C7BFA31
+0x7ff88c7bf8b1  xorps   xmm0, xmm0
+0x7ff88c7bf8b4  movss   [rsp+1E8h+var_F8], xmm0
+0x7ff88c7bf8bd  mov     [rsp+1E8h+var_F4], 0
+0x7ff88c7bf8c8  jmp     short loc_7FF88C7BF8DA
+0x7ff88c7bf8ca  mov     eax, [rsp+1E8h+var_F4]
+0x7ff88c7bf8d1  inc     eax
+0x7ff88c7bf8d3  mov     [rsp+1E8h+var_F4], eax
+0x7ff88c7bf8da  movsxd  rax, [rsp+1E8h+var_FC]
+0x7ff88c7bf8e2  lea     rcx, dword_7FF88CE15480
+0x7ff88c7bf8e9  mov     eax, [rcx+rax*4]
+0x7ff88c7bf8ec  cmp     [rsp+1E8h+var_F4], eax
+0x7ff88c7bf8f3  jge     loc_7FF88C7BFA07
+0x7ff88c7bf8f9  movsxd  rax, [rsp+1E8h+var_FC]
+0x7ff88c7bf901  imul    rax, 970h
+0x7ff88c7bf908  lea     rcx, aRemovesTheWeap_0; "Removes the weapon accuracy penalty whe"...
+0x7ff88c7bf90f  add     rcx, rax
+0x7ff88c7bf912  mov     rax, rcx
+0x7ff88c7bf915  movsxd  rcx, [rsp+1E8h+var_F4]
+0x7ff88c7bf91d  imul    rcx, 12Eh
+0x7ff88c7bf924  movzx   eax, byte ptr [rax+rcx+12Ch]
+0x7ff88c7bf92c  test    eax, eax
+0x7ff88c7bf92e  jz      short loc_7FF88C7BF941
+0x7ff88c7bf930  mov     rax, cs:qword_7FF88CE16368
+0x7ff88c7bf937  mov     [rsp+1E8h+var_40], rax
+0x7ff88c7bf93f  jmp     short loc_7FF88C7BF950
+0x7ff88c7bf941  mov     rax, cs:qword_7FF88CE16360
+0x7ff88c7bf948  mov     [rsp+1E8h+var_40], rax
+0x7ff88c7bf950  mov     rax, [rsp+1E8h+var_40]
+0x7ff88c7bf958  mov     [rsp+1E8h+var_F0], rax
+0x7ff88c7bf960  lea     rcx, unk_7FF88CE164C8
+0x7ff88c7bf967  call    sub_7FF88C635DC0
+0x7ff88c7bf96c  mov     [rsp+1E8h+var_38], rax
+0x7ff88c7bf974  movsxd  rax, [rsp+1E8h+var_FC]
+0x7ff88c7bf97c  imul    rax, 970h
+0x7ff88c7bf983  lea     rcx, aRemovesTheWeap_0; "Removes the weapon accuracy penalty whe"...
+0x7ff88c7bf98a  add     rcx, rax
+0x7ff88c7bf98d  mov     rax, rcx
+0x7ff88c7bf990  movsxd  rcx, [rsp+1E8h+var_F4]
+0x7ff88c7bf998  imul    rcx, 12Eh
+0x7ff88c7bf99f  add     rax, rcx
+0x7ff88c7bf9a2  mov     r9, rax
+0x7ff88c7bf9a5  mov     r8, [rsp+1E8h+var_F0]
+0x7ff88c7bf9ad  lea     rdx, [rsp+1E8h+var_E0]
+0x7ff88c7bf9b5  mov     rcx, [rsp+1E8h+var_38]
+0x7ff88c7bf9bd  call    sub_7FF88C8A2610
+0x7ff88c7bf9c2  movss   xmm0, [rsp+1E8h+var_F8]
+0x7ff88c7bf9cb  addss   xmm0, [rsp+1E8h+var_E0]
+0x7ff88c7bf9d4  movss   [rsp+1E8h+var_F8], xmm0
+0x7ff88c7bf9dd  movss   xmm0, [rsp+1E8h+var_DC]
+0x7ff88c7bf9e6  comiss  xmm0, [rsp+1E8h+var_100]
+0x7ff88c7bf9ee  jbe     short loc_7FF88C7BFA02
+0x7ff88c7bf9f0  movss   xmm0, [rsp+1E8h+var_DC]
+0x7ff88c7bf9f9  movss   [rsp+1E8h+var_100], xmm0
+0x7ff88c7bfa02  jmp     loc_7FF88C7BF8CA
+0x7ff88c7bfa07  movss   xmm0, [rsp+1E8h+var_F8]
+0x7ff88c7bfa10  comiss  xmm0, [rsp+1E8h+var_104]
+0x7ff88c7bfa18  jbe     short loc_7FF88C7BFA2C
+0x7ff88c7bfa1a  movss   xmm0, [rsp+1E8h+var_F8]
+0x7ff88c7bfa23  movss   [rsp+1E8h+var_104], xmm0
+0x7ff88c7bfa2c  jmp     loc_7FF88C7BF890
+0x7ff88c7bfa31  movss   xmm0, [rsp+1E8h+var_104]
+0x7ff88c7bfa3a  addss   xmm0, cs:dword_7FF88CA69F90
+0x7ff88c7bfa42  movss   [rsp+1E8h+var_104], xmm0
+0x7ff88c7bfa4b  cvtsi2ss xmm0, [rsp+1E8h+var_190]
+0x7ff88c7bfa51  movss   xmm1, [rsp+1E8h+var_100]
+0x7ff88c7bfa5a  mulss   xmm1, xmm0
+0x7ff88c7bfa5e  movaps  xmm0, xmm1
+0x7ff88c7bfa61  mov     eax, [rsp+1E8h+var_190]
+0x7ff88c7bfa65  dec     eax
+0x7ff88c7bfa67  cvtsi2ss xmm1, eax
+0x7ff88c7bfa6b  mulss   xmm1, cs:X
+0x7ff88c7bfa73  addss   xmm0, xmm1
+0x7ff88c7bfa77  addss   xmm0, cs:dword_7FF88CA69F90
+0x7ff88c7bfa7f  movss   [rsp+1E8h+var_D4], xmm0
+0x7ff88c7bfa88  mov     rax, [rsp+1E8h+var_1A8]
+0x7ff88c7bfa8d  mov     eax, [rax+6Ch]
+0x7ff88c7bfa90  mov     [rsp+1E8h+var_D0], eax
+0x7ff88c7bfa97  movss   xmm2, [rsp+1E8h+var_D4]
+0x7ff88c7bfaa0  movss   xmm1, [rsp+1E8h+var_104]
+0x7ff88c7bfaa9  lea     rcx, [rsp+1E8h+var_98]
+0x7ff88c7bfab1  call    sub_7FF88C6306F0
+0x7ff88c7bfab6  mov     rax, [rax]
+0x7ff88c7bfab9  mov     [rsp+1E8h+var_88], rax
+0x7ff88c7bfac1  mov     rax, qword ptr [rsp+1E8h+var_110]
+0x7ff88c7bfac9  mov     [rsp+1E8h+var_90], rax
+0x7ff88c7bfad1  mov     eax, [rsp+1E8h+var_D0]
+0x7ff88c7bfad8  and     eax, 0FFh
+0x7ff88c7bfadd  shl     eax, 18h
+0x7ff88c7bfae0  or      eax, 230000h
+0x7ff88c7bfae5  or      eax, 2300h
+0x7ff88c7bfaea  or      eax, 23h
+0x7ff88c7bfaed  mov     r8d, eax
+0x7ff88c7bfaf0  mov     rdx, [rsp+1E8h+var_88]
+0x7ff88c7bfaf8  mov     rcx, [rsp+1E8h+var_90]
+0x7ff88c7bfb00  call    sub_7FF88C7AE1B0
+0x7ff88c7bfb05  nop
+0x7ff88c7bfb06  movss   xmm2, [rsp+1E8h+var_D4]
+0x7ff88c7bfb0f  movss   xmm1, [rsp+1E8h+var_104]
+0x7ff88c7bfb18  lea     rcx, [rsp+1E8h+var_80]
+0x7ff88c7bfb20  call    sub_7FF88C6306F0
+0x7ff88c7bfb25  mov     rax, [rax]
+0x7ff88c7bfb28  mov     [rsp+1E8h+var_70], rax
+0x7ff88c7bfb30  mov     rax, qword ptr [rsp+1E8h+var_110]
+0x7ff88c7bfb38  mov     [rsp+1E8h+var_78], rax
+0x7ff88c7bfb40  mov     eax, [rsp+1E8h+var_D0]
+0x7ff88c7bfb47  and     eax, 0FFh
+0x7ff88c7bfb4c  shl     eax, 18h
+0x7ff88c7bfb4f  or      eax, 3C0000h
+0x7ff88c7bfb54  or      eax, 3C00h
+0x7ff88c7bfb59  or      eax, 3Ch
+0x7ff88c7bfb5c  xor     r9d, r9d
+0x7ff88c7bfb5f  mov     r8d, eax
+0x7ff88c7bfb62  mov     rdx, [rsp+1E8h+var_70]
+0x7ff88c7bfb6a  mov     rcx, [rsp+1E8h+var_78]
+0x7ff88c7bfb72  call    sub_7FF88C7AE320
+0x7ff88c7bfb77  nop
+0x7ff88c7bfb78  movss   xmm0, [rsp+1E8h+var_110+4]
+0x7ff88c7bfb81  addss   xmm0, cs:dword_7FF88CA69F8C
+0x7ff88c7bfb89  movss   [rsp+1E8h+var_CC], xmm0
+0x7ff88c7bfb92  mov     [rsp+1E8h+var_C8], 0
+0x7ff88c7bfb9d  jmp     short loc_7FF88C7BFBAF
+0x7ff88c7bfb9f  mov     eax, [rsp+1E8h+var_C8]
+0x7ff88c7bfba6  inc     eax
+0x7ff88c7bfba8  mov     [rsp+1E8h+var_C8], eax
+0x7ff88c7bfbaf  mov     eax, [rsp+1E8h+var_190]
+0x7ff88c7bfbb3  cmp     [rsp+1E8h+var_C8], eax
+0x7ff88c7bfbba  jge     loc_7FF88C7BFE4B
+0x7ff88c7bfbc0  movss   xmm0, [rsp+1E8h+var_110]
+0x7ff88c7bfbc9  addss   xmm0, cs:dword_7FF88CA69F8C
+0x7ff88c7bfbd1  movss   [rsp+1E8h+var_C4], xmm0
+0x7ff88c7bfbda  mov     [rsp+1E8h+var_C0], 0
+0x7ff88c7bfbe5  jmp     short loc_7FF88C7BFBF7
+0x7ff88c7bfbe7  mov     eax, [rsp+1E8h+var_C0]
+0x7ff88c7bfbee  inc     eax
+0x7ff88c7bfbf0  mov     [rsp+1E8h+var_C0], eax
+0x7ff88c7bfbf7  movsxd  rax, [rsp+1E8h+var_C8]
+0x7ff88c7bfbff  lea     rcx, dword_7FF88CE15480
+0x7ff88c7bfc06  mov     eax, [rcx+rax*4]
+0x7ff88c7bfc09  cmp     [rsp+1E8h+var_C0], eax
+0x7ff88c7bfc10  jge     loc_7FF88C7BFE1C
+0x7ff88c7bfc16  movsxd  rax, [rsp+1E8h+var_C8]
+0x7ff88c7bfc1e  imul    rax, 970h
+0x7ff88c7bfc25  lea     rcx, aRemovesTheWeap_0; "Removes the weapon accuracy penalty whe"...
+0x7ff88c7bfc2c  add     rcx, rax
+0x7ff88c7bfc2f  mov     rax, rcx
+0x7ff88c7bfc32  movsxd  rcx, [rsp+1E8h+var_C0]
+0x7ff88c7bfc3a  imul    rcx, 12Eh
+0x7ff88c7bfc41  movzx   eax, byte ptr [rax+rcx+12Ch]
+0x7ff88c7bfc49  test    eax, eax
+0x7ff88c7bfc4b  jz      short loc_7FF88C7BFC5E
+0x7ff88c7bfc4d  mov     rax, cs:qword_7FF88CE16368
+0x7ff88c7bfc54  mov     [rsp+1E8h+var_30], rax
+0x7ff88c7bfc5c  jmp     short loc_7FF88C7BFC6D
+0x7ff88c7bfc5e  mov     rax, cs:qword_7FF88CE16360
+0x7ff88c7bfc65  mov     [rsp+1E8h+var_30], rax
+0x7ff88c7bfc6d  mov     rax, [rsp+1E8h+var_30]
+0x7ff88c7bfc75  mov     [rsp+1E8h+var_B8], rax
+0x7ff88c7bfc7d  movsxd  rax, [rsp+1E8h+var_C8]
+0x7ff88c7bfc85  imul    rax, 970h
+0x7ff88c7bfc8c  lea     rcx, aRemovesTheWeap_0; "Removes the weapon accuracy penalty whe"...
+0x7ff88c7bfc93  add     rcx, rax
+0x7ff88c7bfc96  mov     rax, rcx
+0x7ff88c7bfc99  movsxd  rcx, [rsp+1E8h+var_C0]
+0x7ff88c7bfca1  imul    rcx, 12Eh
+0x7ff88c7bfca8  movzx   eax, byte ptr [rax+rcx+12Dh]
+0x7ff88c7bfcb0  test    eax, eax
+0x7ff88c7bfcb2  jz      short loc_7FF88C7BFCDB
+0x7ff88c7bfcb4  mov     eax, [rsp+1E8h+var_D0]
+0x7ff88c7bfcbb  and     eax, 0FFh
+0x7ff88c7bfcc0  shl     eax, 18h
+0x7ff88c7bfcc3  or      eax, 900000h
+0x7ff88c7bfcc8  or      eax, 0D200h
+0x7ff88c7bfccd  or      eax, 9Ch
+0x7ff88c7bfcd2  mov     [rsp+1E8h+var_28], eax
+0x7ff88c7bfcd9  jmp     short loc_7FF88C7BFD00
+0x7ff88c7bfcdb  mov     eax, [rsp+1E8h+var_D0]
+0x7ff88c7bfce2  and     eax, 0FFh
+0x7ff88c7bfce7  shl     eax, 18h
+0x7ff88c7bfcea  or      eax, 0CD0000h
+0x7ff88c7bfcef  or      eax, 0CD00h
+0x7ff88c7bfcf4  or      eax, 0CDh
+0x7ff88c7bfcf9  mov     [rsp+1E8h+var_28], eax
+0x7ff88c7bfd00  mov     eax, [rsp+1E8h+var_28]
+0x7ff88c7bfd07  mov     [rsp+1E8h+var_B0], eax
+0x7ff88c7bfd0e  xorps   xmm2, xmm2
+0x7ff88c7bfd11  xorps   xmm1, xmm1
+0x7ff88c7bfd14  lea     rcx, [rsp+1E8h+var_68]
+0x7ff88c7bfd1c  call    sub_7FF88C6306F0
+0x7ff88c7bfd21  cvttss2si ecx, [rsp+1E8h+var_CC]
+0x7ff88c7bfd2a  cvttss2si edx, [rsp+1E8h+var_C4]
+0x7ff88c7bfd33  movsxd  r8, [rsp+1E8h+var_C8]
+0x7ff88c7bfd3b  imul    r8, 970h
+0x7ff88c7bfd42  lea     r9, aRemovesTheWeap_0; "Removes the weapon accuracy penalty whe"...
+0x7ff88c7bfd49  add     r9, r8
+0x7ff88c7bfd4c  mov     r8, r9
+0x7ff88c7bfd4f  movsxd  r9, [rsp+1E8h+var_C0]
+0x7ff88c7bfd57  imul    r9, 12Eh
+0x7ff88c7bfd5e  add     r8, r9
+0x7ff88c7bfd61  mov     [rsp+1E8h+var_20], r8
+0x7ff88c7bfd69  mov     rax, [rax]
+0x7ff88c7bfd6c  mov     [rsp+1E8h+var_1B8], rax
+0x7ff88c7bfd71  mov     [rsp+1E8h+var_1C0], 0
+0x7ff88c7bfd76  mov     rax, [rsp+1E8h+var_B8]
+0x7ff88c7bfd7e  mov     [rsp+1E8h+var_1C8], rax
+0x7ff88c7bfd83  mov     r9d, [rsp+1E8h+var_B0]
+0x7ff88c7bfd8b  mov     r8d, ecx
+0x7ff88c7bfd8e  mov     rax, [rsp+1E8h+var_20]
+0x7ff88c7bfd96  mov     rcx, rax
+0x7ff88c7bfd99  call    sub_7FF88C7ADFE0
+0x7ff88c7bfd9e  nop
+0x7ff88c7bfd9f  lea     rcx, unk_7FF88CE164C8
+0x7ff88c7bfda6  call    sub_7FF88C635DC0
+0x7ff88c7bfdab  mov     [rsp+1E8h+var_18], rax
+0x7ff88c7bfdb3  movsxd  rax, [rsp+1E8h+var_C8]
+0x7ff88c7bfdbb  imul    rax, 970h
+0x7ff88c7bfdc2  lea     rcx, aRemovesTheWeap_0; "Removes the weapon accuracy penalty whe"...
+0x7ff88c7bfdc9  add     rcx, rax
+0x7ff88c7bfdcc  mov     rax, rcx
+0x7ff88c7bfdcf  movsxd  rcx, [rsp+1E8h+var_C0]
+0x7ff88c7bfdd7  imul    rcx, 12Eh
+0x7ff88c7bfdde  add     rax, rcx
+0x7ff88c7bfde1  mov     r9, rax
+0x7ff88c7bfde4  mov     r8, [rsp+1E8h+var_B8]
+0x7ff88c7bfdec  lea     rdx, [rsp+1E8h+var_60]
+0x7ff88c7bfdf4  mov     rcx, [rsp+1E8h+var_18]
+0x7ff88c7bfdfc  call    sub_7FF88C8A2610
+0x7ff88c7bfe01  movss   xmm0, [rsp+1E8h+var_C4]
+0x7ff88c7bfe0a  addss   xmm0, dword ptr [rax]
+0x7ff88c7bfe0e  movss   [rsp+1E8h+var_C4], xmm0
+0x7ff88c7bfe17  jmp     loc_7FF88C7BFBE7
+0x7ff88c7bfe1c  movss   xmm0, [rsp+1E8h+var_100]
+0x7ff88c7bfe25  addss   xmm0, cs:X
+0x7ff88c7bfe2d  movss   xmm1, [rsp+1E8h+var_CC]
+0x7ff88c7bfe36  addss   xmm1, xmm0
+0x7ff88c7bfe3a  movaps  xmm0, xmm1
+0x7ff88c7bfe3d  movss   [rsp+1E8h+var_CC], xmm0
+0x7ff88c7bfe46  jmp     loc_7FF88C7BFB9F
+0x7ff88c7bfe4b  jmp     short loc_7FF88C7BFE74
+0x7ff88c7bfe4d  mov     rax, [rsp+1E8h+arg_0]
+0x7ff88c7bfe55  cmp     cs:qword_7FF88CE0D528, rax
+0x7ff88c7bfe5c  jnz     short loc_7FF88C7BFE74
+0x7ff88c7bfe5e  mov     cs:qword_7FF88CE0D528, 0
+0x7ff88c7bfe69  xorps   xmm0, xmm0
+0x7ff88c7bfe6c  movss   cs:dword_7FF88CE0D520, xmm0
+0x7ff88c7bfe74  mov     rcx, rsp; Esp
+0x7ff88c7bfe77  lea     rdx, stru_7FF88CABFA50; Fd
+0x7ff88c7bfe7e  call    _RTC_CheckStackVars
+0x7ff88c7bfe83  mov     rcx, [rsp+1E8h+var_10]
+0x7ff88c7bfe8b  xor     rcx, rsp; StackCookie
+0x7ff88c7bfe8e  call    __security_check_cookie
+0x7ff88c7bfe93  add     rsp, 1E0h
+0x7ff88c7bfe9a  pop     rdi
+0x7ff88c7bfe9b  retn

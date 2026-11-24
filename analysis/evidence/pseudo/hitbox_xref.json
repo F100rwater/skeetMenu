@@ -1,0 +1,53 @@
+{
+ "strings": [
+  {
+   "ea": "0x7ff88ca593a8",
+   "len": 19
+  }
+ ],
+ "context": [
+  {
+   "from": "0x7ff88c59c47b",
+   "type": 1,
+   "fn": "0x7ff88c59bd40"
+  }
+ ],
+ "disasm": [
+  [
+   "0x7ff88c59c41b  lea     rdx, [rsp+7BD8h+var_78E8]",
+   "0x7ff88c59c423  mov     rcx, [rsp+7BD8h+var_14D0]",
+   "0x7ff88c59c42b  call    sub_7FF88C5938C0",
+   "0x7ff88c59c430  mov     byte ptr [rax], 1",
+   "0x7ff88c59c433  lea     rcx, [rsp+7BD8h+var_78E8]",
+   "0x7ff88c59c43b  call    sub_7FF88C592D60",
+   "0x7ff88c59c440  nop",
+   "0x7ff88c59c441  mov     [rsp+7BD8h+var_78B4], 0",
+   "0x7ff88c59c44c  jmp     short loc_7FF88C59C45E",
+   "0x7ff88c59c44e  mov     eax, [rsp+7BD8h+var_78B4]",
+   "0x7ff88c59c455  inc     eax",
+   "0x7ff88c59c457  mov     [rsp+7BD8h+var_78B4], eax",
+   "0x7ff88c59c45e  cmp     [rsp+7BD8h+var_78B4], 8",
+   "0x7ff88c59c466  jge     short loc_7FF88C59C4D8",
+   "0x7ff88c59c468  mov     rax, [rsp+7BD8h+var_7BA0]",
+   "0x7ff88c59c46d  add     rax, 140h",
+   "0x7ff88c59c473  mov     [rsp+7BD8h+var_14C8], rax",
+   "0x7ff88c59c47b  lea     rdx, aRageTargetHitb; \"rage_target_hitbox\"",
+   "0x7ff88c59c482  lea     rcx, [rsp+7BD8h+var_78A0]",
+   "0x7ff88c59c48a  call    sub_7FF88C591570",
+   "0x7ff88c59c48f  nop",
+   "0x7ff88c59c490  lea     rdx, [rsp+7BD8h+var_78A0]",
+   "0x7ff88c59c498  mov     rcx, [rsp+7BD8h+var_14C8]",
+   "0x7ff88c59c4a0  call    sub_7FF88C5E8120",
+   "0x7ff88c59c4a5  mov     [rsp+7BD8h+var_14C0], rax",
+   "0x7ff88c59c4ad  lea     rdx, [rsp+7BD8h+var_78B4]",
+   "0x7ff88c59c4b5  mov     rcx, [rsp+7BD8h+var_14C0]",
+   "0x7ff88c59c4bd  call    sub_7FF88C5E7EE0",
+   "0x7ff88c59c4c2  mov     byte ptr [rax], 0",
+   "0x7ff88c59c4c5  lea     rcx, [rsp+7BD8h+var_78A0]",
+   "0x7ff88c59c4cd  call    sub_7FF88C592D60",
+   "0x7ff88c59c4d2  nop",
+   "0x7ff88c59c4d3  jmp     loc_7FF88C59C44E",
+   "0x7ff88c59c4d8  mov     rax, [rsp+7BD8h+var_7BA0]"
+  ]
+ ]
+}
